@@ -1,0 +1,530 @@
+[
+  {
+    "type": "golf-693",
+    "id": "kilo-983-pk0",
+    "ticket_id": "november-745",
+    "category": "papa-686",
+    "ticket_attributes": {},
+    "ticket_state": {
+      "type": "oscar-134",
+      "id": "charlie-244",
+      "category": "november-310",
+      "internal_label": "juliet-846",
+      "external_label": "foxtrot-654",
+      "archived": true
+    },
+    "ticket_type": {
+      "type": "delta-117",
+      "id": "alpha-208",
+      "name": "bravo-615",
+      "description": "quebec-909",
+      "icon": "mike-800",
+      "category": "quebec-273",
+      "workspace_id": "tango-210",
+      "archived": true
+    },
+    "contacts": {
+      "type": "quebec-356",
+      "contacts": [
+        {
+          "type": "uniform-993",
+          "id": "mike-147",
+          "url": "xray-371"
+        },
+        {
+          "type": "juliet-508",
+          "id": "romeo-175",
+          "url": "whiskey-186"
+        }
+      ],
+      "total_count": 11708,
+      "has_more": true,
+      "url": "uniform-986"
+    },
+    "admin_assignee_id": 33941,
+    "team_assignee_id": 29758,
+    "created_at": 47915,
+    "updated_at": 1704067200,
+    "open": false,
+    "snoozed_until": 52403,
+    "linked_objects": {
+      "type": "november-812",
+      "data": [
+        {
+          "type": "sierra-180",
+          "id": "charlie-491",
+          "category": "quebec-915"
+        },
+        {
+          "type": "zulu-988",
+          "id": "bravo-632",
+          "category": "quebec-805"
+        }
+      ],
+      "total_count": 90720,
+      "has_more": false,
+      "url": "india-761"
+    },
+    "ticket_parts": {
+      "type": "quebec-287",
+      "ticket_parts": [
+        {
+          "type": "xray-740",
+          "id": "sierra-803",
+          "part_type": "november-669",
+          "body": "romeo-373",
+          "previous_ticket_state": "mike-446",
+          "ticket_state": "uniform-515",
+          "created_at": 77777,
+          "updated_at": 51715,
+          "notified_at": 63409,
+          "assigned_to": {
+            "type": "kilo-602",
+            "id": "xray-690",
+            "url": "xray-412"
+          },
+          "author": {
+            "type": "whiskey-679",
+            "id": "echo-559",
+            "name": "november-859",
+            "email": "lima-568"
+          },
+          "attachments": [
+            {
+              "type": "kilo-195",
+              "name": "yankee-860",
+              "url": "juliet-288",
+              "content_type": "uniform-577",
+              "filesize": 32544,
+              "width": 90471,
+              "height": 73874
+            },
+            {
+              "type": "foxtrot-268",
+              "name": "charlie-137",
+              "url": "uniform-163",
+              "content_type": "echo-278",
+              "filesize": 9459,
+              "width": 14638,
+              "height": 89564
+            }
+          ],
+          "external_id": "quebec-716",
+          "redacted": true
+        }
+      ],
+      "total_count": 51090,
+      "has_more": true,
+      "url": "quebec-385"
+    },
+    "is_shared": false,
+    "previous_ticket_state_id": "alpha-617"
+  },
+  {
+    "type": "tango-427",
+    "id": "golf-966-pk1",
+    "ticket_id": "golf-646",
+    "category": "alpha-368",
+    "ticket_attributes": {
+      "key_0": "victor-592",
+      "key_1": "mike-204"
+    },
+    "ticket_state": {
+      "type": "xray-720",
+      "id": "charlie-951",
+      "category": "hotel-701",
+      "internal_label": "xray-877",
+      "external_label": "zulu-905",
+      "archived": true
+    },
+    "ticket_type": {
+      "type": "juliet-943",
+      "id": "uniform-174",
+      "name": "whiskey-958",
+      "description": "sierra-123",
+      "icon": "alpha-608",
+      "category": "xray-945",
+      "workspace_id": "uniform-133",
+      "archived": false
+    },
+    "contacts": {
+      "type": "juliet-172",
+      "contacts": [
+        {
+          "type": "yankee-961",
+          "id": "romeo-256",
+          "url": "uniform-720"
+        },
+        {
+          "type": "papa-350",
+          "id": "sierra-770",
+          "url": "charlie-716"
+        }
+      ],
+      "total_count": 2726,
+      "has_more": false,
+      "url": "xray-969"
+    },
+    "admin_assignee_id": 89082,
+    "team_assignee_id": 87982,
+    "created_at": 3719,
+    "updated_at": 1704070800,
+    "open": false,
+    "snoozed_until": 71334,
+    "linked_objects": {
+      "type": "juliet-714",
+      "data": [
+        {
+          "type": "quebec-611",
+          "id": "hotel-876",
+          "category": "uniform-521"
+        }
+      ],
+      "total_count": 85574,
+      "has_more": false,
+      "url": "xray-663"
+    },
+    "ticket_parts": {
+      "type": "oscar-567",
+      "ticket_parts": [
+        {
+          "type": "hotel-789",
+          "id": "charlie-985",
+          "part_type": "charlie-342",
+          "body": "hotel-883",
+          "previous_ticket_state": "alpha-867",
+          "ticket_state": "mike-867",
+          "created_at": 47701,
+          "updated_at": 5803,
+          "notified_at": 25526,
+          "assigned_to": {
+            "type": "delta-346",
+            "id": "foxtrot-299",
+            "url": "alpha-576"
+          },
+          "author": {
+            "type": "mike-130",
+            "id": "echo-547",
+            "name": "hotel-460",
+            "email": "uniform-868"
+          },
+          "attachments": [
+            {
+              "type": "romeo-878",
+              "name": "echo-733",
+              "url": "kilo-285",
+              "content_type": "mike-288",
+              "filesize": 12605,
+              "width": 4445,
+              "height": 55955
+            },
+            {
+              "type": "alpha-952",
+              "name": "zulu-599",
+              "url": "tango-136",
+              "content_type": "victor-862",
+              "filesize": 54563,
+              "width": 34826,
+              "height": 22148
+            }
+          ],
+          "external_id": "kilo-400",
+          "redacted": true
+        }
+      ],
+      "total_count": 43782,
+      "has_more": false,
+      "url": "xray-369"
+    },
+    "is_shared": false,
+    "previous_ticket_state_id": "oscar-898"
+  },
+  {
+    "type": "echo-239",
+    "id": "tango-17-pk2",
+    "ticket_id": "alpha-908",
+    "category": "charlie-695",
+    "ticket_attributes": {
+      "key_0": "quebec-827",
+      "key_1": "kilo-202"
+    },
+    "ticket_state": {
+      "type": "kilo-819",
+      "id": "sierra-268",
+      "category": "juliet-566",
+      "internal_label": "golf-496",
+      "external_label": "whiskey-424",
+      "archived": true
+    },
+    "ticket_type": {
+      "type": "whiskey-650",
+      "id": "papa-323",
+      "name": "foxtrot-852",
+      "description": "zulu-775",
+      "icon": "foxtrot-373",
+      "category": "alpha-467",
+      "workspace_id": "foxtrot-322",
+      "archived": false
+    },
+    "contacts": {
+      "type": "victor-765",
+      "contacts": [
+        {
+          "type": "charlie-594",
+          "id": "delta-575",
+          "url": "echo-965"
+        }
+      ],
+      "total_count": 85439,
+      "has_more": false,
+      "url": "zulu-986"
+    },
+    "admin_assignee_id": 19984,
+    "team_assignee_id": 23166,
+    "created_at": 79356,
+    "updated_at": 1704074400,
+    "open": true,
+    "snoozed_until": 48872,
+    "linked_objects": {
+      "type": "echo-381",
+      "data": [],
+      "total_count": 46807,
+      "has_more": true,
+      "url": "xray-365"
+    },
+    "ticket_parts": {
+      "type": "november-798",
+      "ticket_parts": [],
+      "total_count": 90496,
+      "has_more": true,
+      "url": "sierra-103"
+    },
+    "is_shared": true,
+    "previous_ticket_state_id": "bravo-228"
+  },
+  {
+    "type": "xray-884",
+    "id": "juliet-3-pk3",
+    "ticket_id": "india-326",
+    "category": "india-339",
+    "ticket_attributes": {},
+    "ticket_state": {
+      "type": "hotel-548",
+      "id": "tango-538",
+      "category": "echo-118",
+      "internal_label": "foxtrot-282",
+      "external_label": "yankee-896",
+      "archived": true
+    },
+    "ticket_type": {
+      "type": "kilo-212",
+      "id": "delta-974",
+      "name": "uniform-614",
+      "description": "papa-903",
+      "icon": "zulu-735",
+      "category": "tango-882",
+      "workspace_id": "zulu-915",
+      "archived": true
+    },
+    "contacts": {
+      "type": "xray-879",
+      "contacts": [
+        {
+          "type": "juliet-966",
+          "id": "uniform-519",
+          "url": "kilo-282"
+        },
+        {
+          "type": "xray-298",
+          "id": "hotel-106",
+          "url": "delta-800"
+        }
+      ],
+      "total_count": 7148,
+      "has_more": true,
+      "url": "hotel-855"
+    },
+    "admin_assignee_id": 24172,
+    "team_assignee_id": 46318,
+    "created_at": 90292,
+    "updated_at": 1704078000,
+    "open": false,
+    "snoozed_until": 37417,
+    "linked_objects": {
+      "type": "xray-241",
+      "data": [],
+      "total_count": 35726,
+      "has_more": true,
+      "url": "romeo-271"
+    },
+    "ticket_parts": {
+      "type": "mike-500",
+      "ticket_parts": [
+        {
+          "type": "sierra-622",
+          "id": "yankee-323",
+          "part_type": "juliet-581",
+          "body": "quebec-904",
+          "previous_ticket_state": "mike-225",
+          "ticket_state": "yankee-517",
+          "created_at": 1312,
+          "updated_at": 61721,
+          "notified_at": 19292,
+          "assigned_to": {
+            "type": "echo-661",
+            "id": "bravo-510",
+            "url": "echo-996"
+          },
+          "author": {
+            "type": "yankee-261",
+            "id": "oscar-860",
+            "name": "victor-324",
+            "email": "foxtrot-128"
+          },
+          "attachments": [
+            {
+              "type": "oscar-863",
+              "name": "quebec-180",
+              "url": "bravo-363",
+              "content_type": "golf-783",
+              "filesize": 1141,
+              "width": 15153,
+              "height": 76775
+            },
+            {
+              "type": "echo-743",
+              "name": "bravo-517",
+              "url": "delta-455",
+              "content_type": "mike-563",
+              "filesize": 74805,
+              "width": 41153,
+              "height": 29096
+            }
+          ],
+          "external_id": "mike-861",
+          "redacted": true
+        },
+        {
+          "type": "oscar-357",
+          "id": "zulu-570",
+          "part_type": "alpha-468",
+          "body": "uniform-832",
+          "previous_ticket_state": "romeo-800",
+          "ticket_state": "papa-133",
+          "created_at": 36248,
+          "updated_at": 13224,
+          "notified_at": 49327,
+          "assigned_to": {
+            "type": "romeo-232",
+            "id": "quebec-947",
+            "url": "lima-390"
+          },
+          "author": {
+            "type": "quebec-140",
+            "id": "kilo-545",
+            "name": "romeo-958",
+            "email": "foxtrot-551"
+          },
+          "attachments": [
+            {
+              "type": "whiskey-605",
+              "name": "alpha-739",
+              "url": "quebec-565",
+              "content_type": "delta-425",
+              "filesize": 34947,
+              "width": 57691,
+              "height": 24336
+            },
+            {
+              "type": "echo-109",
+              "name": "victor-306",
+              "url": "foxtrot-476",
+              "content_type": "victor-559",
+              "filesize": 60419,
+              "width": 63472,
+              "height": 8611
+            }
+          ],
+          "external_id": "juliet-535",
+          "redacted": false
+        }
+      ],
+      "total_count": 74300,
+      "has_more": true,
+      "url": "yankee-785"
+    },
+    "is_shared": true,
+    "previous_ticket_state_id": "delta-603"
+  },
+  {
+    "type": "quebec-660",
+    "id": "sierra-8-pk4",
+    "ticket_id": "lima-731",
+    "category": "sierra-856",
+    "ticket_attributes": {},
+    "ticket_state": {
+      "type": "kilo-434",
+      "id": "zulu-795",
+      "category": "november-552",
+      "internal_label": "lima-750",
+      "external_label": "golf-551",
+      "archived": false
+    },
+    "ticket_type": {
+      "type": "romeo-417",
+      "id": "lima-286",
+      "name": "november-138",
+      "description": "november-362",
+      "icon": "bravo-739",
+      "category": "victor-928",
+      "workspace_id": "bravo-173",
+      "archived": true
+    },
+    "contacts": {
+      "type": "november-599",
+      "contacts": [
+        {
+          "type": "foxtrot-909",
+          "id": "mike-712",
+          "url": "romeo-686"
+        },
+        {
+          "type": "yankee-998",
+          "id": "xray-383",
+          "url": "hotel-637"
+        }
+      ],
+      "total_count": 3543,
+      "has_more": true,
+      "url": "uniform-782"
+    },
+    "admin_assignee_id": 56188,
+    "team_assignee_id": 64036,
+    "created_at": 24786,
+    "updated_at": 1704081600,
+    "open": true,
+    "snoozed_until": 42380,
+    "linked_objects": {
+      "type": "romeo-674",
+      "data": [
+        {
+          "type": "juliet-712",
+          "id": "kilo-473",
+          "category": "xray-891"
+        }
+      ],
+      "total_count": 45277,
+      "has_more": false,
+      "url": "uniform-864"
+    },
+    "ticket_parts": {
+      "type": "uniform-847",
+      "ticket_parts": [],
+      "total_count": 14618,
+      "has_more": false,
+      "url": "tango-733"
+    },
+    "is_shared": false,
+    "previous_ticket_state_id": "uniform-336"
+  }
+]

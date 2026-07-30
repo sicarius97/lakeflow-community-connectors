@@ -1,0 +1,983 @@
+[
+  {
+    "type": "india-836",
+    "id": "lima-455-pk0",
+    "title": "zulu-925",
+    "created_at": 73972,
+    "updated_at": 1704067200,
+    "waiting_since": 46851,
+    "snoozed_until": 61991,
+    "open": true,
+    "state": "romeo-585",
+    "read": false,
+    "priority": "tango-319",
+    "admin_assignee_id": 66142,
+    "team_assignee_id": 57058,
+    "company": {
+      "type": "alpha-174",
+      "id": "yankee-427",
+      "company_id": "golf-252",
+      "name": "bravo-105"
+    },
+    "tags": {
+      "type": "bravo-902",
+      "tags": [
+        {
+          "type": "whiskey-902",
+          "id": "oscar-539",
+          "name": "quebec-150",
+          "applied_at": 32532,
+          "applied_by": {
+            "type": "hotel-968",
+            "id": "tango-350",
+            "url": "sierra-238"
+          }
+        }
+      ],
+      "total_count": 53281,
+      "has_more": false,
+      "url": "golf-870"
+    },
+    "conversation_rating": {
+      "rating": 84705,
+      "remark": "alpha-665",
+      "created_at": 26918,
+      "contact": {
+        "type": "india-348",
+        "id": "quebec-480",
+        "url": "echo-967"
+      },
+      "teammate": {
+        "type": "delta-524",
+        "id": "quebec-684",
+        "url": "kilo-189"
+      }
+    },
+    "source": {
+      "type": "xray-841",
+      "id": "echo-236",
+      "delivered_as": "india-835",
+      "subject": "echo-269",
+      "body": "foxtrot-286",
+      "author": {
+        "type": "quebec-399",
+        "id": "zulu-922",
+        "name": "india-666",
+        "email": "zulu-465"
+      },
+      "attachments": [
+        {
+          "type": "india-933",
+          "name": "victor-970",
+          "url": "quebec-494",
+          "content_type": "foxtrot-930",
+          "filesize": 26997,
+          "width": 90515,
+          "height": 89236
+        }
+      ],
+      "url": "echo-289",
+      "redacted": true
+    },
+    "contacts": {
+      "type": "delta-274",
+      "contacts": [
+        {
+          "type": "tango-112",
+          "id": "oscar-901",
+          "url": "golf-421"
+        },
+        {
+          "type": "quebec-894",
+          "id": "delta-998",
+          "url": "mike-488"
+        }
+      ],
+      "total_count": 34667,
+      "has_more": false,
+      "url": "charlie-660"
+    },
+    "teammates": {
+      "type": "mike-694",
+      "teammates": [
+        {
+          "type": "juliet-277",
+          "id": "alpha-386",
+          "url": "alpha-469"
+        }
+      ],
+      "total_count": 78522,
+      "has_more": false,
+      "url": "quebec-208"
+    },
+    "custom_attributes": {},
+    "first_contact_reply": {
+      "created_at": 25217,
+      "type": "xray-355",
+      "url": "sierra-428"
+    },
+    "sla_applied": {
+      "type": "papa-612",
+      "sla_name": "zulu-866",
+      "sla_status": "victor-482"
+    },
+    "statistics": {
+      "type": "november-705",
+      "time_to_assignment": 56472,
+      "time_to_admin_reply": 65488,
+      "time_to_first_close": 7705,
+      "time_to_last_close": 73920,
+      "median_time_to_reply": 20926,
+      "first_contact_reply_at": 20663,
+      "first_assignment_at": 3625,
+      "first_admin_reply_at": 42293,
+      "first_close_at": 68718,
+      "last_assignment_at": 31238,
+      "last_assignment_admin_reply_at": 43853,
+      "last_contact_reply_at": 59208,
+      "last_admin_reply_at": 30556,
+      "last_close_at": 14970,
+      "last_closed_by_id": "kilo-394",
+      "count_reopens": 88728,
+      "count_assignments": 14651,
+      "count_conversation_parts": 90249
+    },
+    "linked_objects": {
+      "type": "sierra-548",
+      "data": [
+        {
+          "type": "lima-802",
+          "id": "yankee-220",
+          "category": "papa-600"
+        }
+      ],
+      "total_count": 45108,
+      "has_more": true,
+      "url": "foxtrot-268"
+    },
+    "ai_agent_participated": true,
+    "ai_agent": {
+      "source_type": "victor-506",
+      "source_title": "kilo-185",
+      "last_answer_type": "tango-359",
+      "resolution_state": "oscar-297",
+      "rating": 82737,
+      "rating_remark": "whiskey-810"
+    },
+    "sales_agent_participated": true,
+    "sales_agent": {
+      "source_type": "charlie-125",
+      "source_title": "tango-792",
+      "last_answer_type": "juliet-707"
+    },
+    "channel": {
+      "initiated_via": "whiskey-255",
+      "current": "bravo-494"
+    },
+    "external_references": [
+      {
+        "type": "zulu-790",
+        "external_id": "yankee-202"
+      },
+      {
+        "type": "golf-530",
+        "external_id": "sierra-330"
+      }
+    ],
+    "monitor_evaluations": [],
+    "scorecards": [
+      {
+        "id": "juliet-618",
+        "name": "charlie-142",
+        "score": 786.24
+      }
+    ]
+  },
+  {
+    "type": "lima-567",
+    "id": "lima-997-pk1",
+    "title": "quebec-348",
+    "created_at": 30771,
+    "updated_at": 1704070800,
+    "waiting_since": 26275,
+    "snoozed_until": 42014,
+    "open": true,
+    "state": "oscar-801",
+    "read": true,
+    "priority": "charlie-740",
+    "admin_assignee_id": 40737,
+    "team_assignee_id": 2524,
+    "company": {
+      "type": "hotel-100",
+      "id": "kilo-685",
+      "company_id": "echo-297",
+      "name": "lima-552"
+    },
+    "tags": {
+      "type": "lima-781",
+      "tags": [
+        {
+          "type": "lima-661",
+          "id": "yankee-513",
+          "name": "charlie-485",
+          "applied_at": 28732,
+          "applied_by": {
+            "type": "juliet-279",
+            "id": "bravo-702",
+            "url": "golf-738"
+          }
+        },
+        {
+          "type": "tango-198",
+          "id": "whiskey-322",
+          "name": "victor-115",
+          "applied_at": 90205,
+          "applied_by": {
+            "type": "lima-861",
+            "id": "mike-835",
+            "url": "papa-237"
+          }
+        }
+      ],
+      "total_count": 69420,
+      "has_more": false,
+      "url": "oscar-722"
+    },
+    "conversation_rating": {
+      "rating": 58001,
+      "remark": "xray-299",
+      "created_at": 34543,
+      "contact": {
+        "type": "november-493",
+        "id": "bravo-220",
+        "url": "sierra-696"
+      },
+      "teammate": {
+        "type": "xray-451",
+        "id": "mike-778",
+        "url": "papa-225"
+      }
+    },
+    "source": {
+      "type": "quebec-772",
+      "id": "foxtrot-781",
+      "delivered_as": "november-741",
+      "subject": "papa-179",
+      "body": "zulu-755",
+      "author": {
+        "type": "tango-378",
+        "id": "oscar-652",
+        "name": "romeo-417",
+        "email": "mike-406"
+      },
+      "attachments": [
+        {
+          "type": "charlie-597",
+          "name": "delta-915",
+          "url": "bravo-306",
+          "content_type": "bravo-247",
+          "filesize": 36691,
+          "width": 29502,
+          "height": 74727
+        }
+      ],
+      "url": "alpha-517",
+      "redacted": false
+    },
+    "contacts": {
+      "type": "papa-295",
+      "contacts": [],
+      "total_count": 49910,
+      "has_more": true,
+      "url": "kilo-939"
+    },
+    "teammates": {
+      "type": "lima-968",
+      "teammates": [
+        {
+          "type": "india-975",
+          "id": "xray-173",
+          "url": "india-731"
+        }
+      ],
+      "total_count": 16995,
+      "has_more": false,
+      "url": "xray-638"
+    },
+    "custom_attributes": {
+      "key_0": "golf-640"
+    },
+    "first_contact_reply": {
+      "created_at": 98172,
+      "type": "sierra-852",
+      "url": "lima-246"
+    },
+    "sla_applied": {
+      "type": "yankee-781",
+      "sla_name": "lima-420",
+      "sla_status": "foxtrot-511"
+    },
+    "statistics": {
+      "type": "kilo-657",
+      "time_to_assignment": 67747,
+      "time_to_admin_reply": 52,
+      "time_to_first_close": 3060,
+      "time_to_last_close": 79273,
+      "median_time_to_reply": 24953,
+      "first_contact_reply_at": 12883,
+      "first_assignment_at": 60223,
+      "first_admin_reply_at": 90496,
+      "first_close_at": 69491,
+      "last_assignment_at": 57999,
+      "last_assignment_admin_reply_at": 55807,
+      "last_contact_reply_at": 38553,
+      "last_admin_reply_at": 21533,
+      "last_close_at": 29644,
+      "last_closed_by_id": "kilo-940",
+      "count_reopens": 19672,
+      "count_assignments": 81459,
+      "count_conversation_parts": 54012
+    },
+    "linked_objects": {
+      "type": "papa-921",
+      "data": [],
+      "total_count": 64068,
+      "has_more": true,
+      "url": "uniform-750"
+    },
+    "ai_agent_participated": true,
+    "ai_agent": {
+      "source_type": "hotel-457",
+      "source_title": "delta-460",
+      "last_answer_type": "lima-881",
+      "resolution_state": "foxtrot-251",
+      "rating": 50714,
+      "rating_remark": "mike-104"
+    },
+    "sales_agent_participated": true,
+    "sales_agent": {
+      "source_type": "quebec-154",
+      "source_title": "whiskey-510",
+      "last_answer_type": "uniform-870"
+    },
+    "channel": {
+      "initiated_via": "yankee-241",
+      "current": "golf-325"
+    },
+    "external_references": [],
+    "monitor_evaluations": [
+      {
+        "id": "alpha-658",
+        "monitor_id": "delta-525",
+        "result": "quebec-740"
+      }
+    ],
+    "scorecards": [
+      {
+        "id": "uniform-402",
+        "name": "sierra-231",
+        "score": 83.83
+      }
+    ]
+  },
+  {
+    "type": "charlie-853",
+    "id": "oscar-86-pk2",
+    "title": "papa-518",
+    "created_at": 68545,
+    "updated_at": 1704074400,
+    "waiting_since": 76033,
+    "snoozed_until": 40978,
+    "open": false,
+    "state": "india-953",
+    "read": false,
+    "priority": "delta-717",
+    "admin_assignee_id": 96623,
+    "team_assignee_id": 34839,
+    "company": {
+      "type": "juliet-190",
+      "id": "romeo-250",
+      "company_id": "victor-606",
+      "name": "lima-669"
+    },
+    "tags": {
+      "type": "india-467",
+      "tags": [],
+      "total_count": 73846,
+      "has_more": true,
+      "url": "quebec-740"
+    },
+    "conversation_rating": {
+      "rating": 72828,
+      "remark": "delta-719",
+      "created_at": 45887,
+      "contact": {
+        "type": "november-562",
+        "id": "xray-652",
+        "url": "victor-311"
+      },
+      "teammate": {
+        "type": "bravo-208",
+        "id": "lima-114",
+        "url": "bravo-578"
+      }
+    },
+    "source": {
+      "type": "foxtrot-468",
+      "id": "oscar-514",
+      "delivered_as": "kilo-955",
+      "subject": "sierra-821",
+      "body": "golf-962",
+      "author": {
+        "type": "sierra-248",
+        "id": "sierra-476",
+        "name": "zulu-821",
+        "email": "quebec-545"
+      },
+      "attachments": [
+        {
+          "type": "whiskey-869",
+          "name": "golf-674",
+          "url": "alpha-839",
+          "content_type": "mike-372",
+          "filesize": 58801,
+          "width": 35534,
+          "height": 74126
+        }
+      ],
+      "url": "india-301",
+      "redacted": false
+    },
+    "contacts": {
+      "type": "yankee-982",
+      "contacts": [
+        {
+          "type": "juliet-769",
+          "id": "romeo-815",
+          "url": "whiskey-499"
+        }
+      ],
+      "total_count": 87185,
+      "has_more": true,
+      "url": "mike-775"
+    },
+    "teammates": {
+      "type": "golf-170",
+      "teammates": [
+        {
+          "type": "xray-837",
+          "id": "yankee-412",
+          "url": "mike-924"
+        },
+        {
+          "type": "papa-211",
+          "id": "delta-626",
+          "url": "oscar-313"
+        }
+      ],
+      "total_count": 95985,
+      "has_more": false,
+      "url": "delta-555"
+    },
+    "custom_attributes": {},
+    "first_contact_reply": {
+      "created_at": 20686,
+      "type": "charlie-710",
+      "url": "juliet-986"
+    },
+    "sla_applied": {
+      "type": "uniform-232",
+      "sla_name": "quebec-631",
+      "sla_status": "whiskey-832"
+    },
+    "statistics": {
+      "type": "victor-347",
+      "time_to_assignment": 34678,
+      "time_to_admin_reply": 17871,
+      "time_to_first_close": 13928,
+      "time_to_last_close": 45935,
+      "median_time_to_reply": 49014,
+      "first_contact_reply_at": 53527,
+      "first_assignment_at": 35731,
+      "first_admin_reply_at": 28562,
+      "first_close_at": 85246,
+      "last_assignment_at": 11345,
+      "last_assignment_admin_reply_at": 84635,
+      "last_contact_reply_at": 87556,
+      "last_admin_reply_at": 48788,
+      "last_close_at": 71075,
+      "last_closed_by_id": "romeo-128",
+      "count_reopens": 79393,
+      "count_assignments": 87352,
+      "count_conversation_parts": 56424
+    },
+    "linked_objects": {
+      "type": "echo-983",
+      "data": [
+        {
+          "type": "mike-399",
+          "id": "november-715",
+          "category": "alpha-850"
+        },
+        {
+          "type": "golf-912",
+          "id": "delta-831",
+          "category": "alpha-407"
+        }
+      ],
+      "total_count": 21895,
+      "has_more": false,
+      "url": "sierra-701"
+    },
+    "ai_agent_participated": true,
+    "ai_agent": {
+      "source_type": "whiskey-558",
+      "source_title": "delta-327",
+      "last_answer_type": "romeo-408",
+      "resolution_state": "papa-506",
+      "rating": 43092,
+      "rating_remark": "oscar-262"
+    },
+    "sales_agent_participated": true,
+    "sales_agent": {
+      "source_type": "sierra-272",
+      "source_title": "sierra-777",
+      "last_answer_type": "zulu-569"
+    },
+    "channel": {
+      "initiated_via": "oscar-842",
+      "current": "lima-806"
+    },
+    "external_references": [
+      {
+        "type": "delta-869",
+        "external_id": "romeo-524"
+      },
+      {
+        "type": "alpha-340",
+        "external_id": "romeo-416"
+      }
+    ],
+    "monitor_evaluations": [
+      {
+        "id": "november-562",
+        "monitor_id": "romeo-926",
+        "result": "zulu-596"
+      },
+      {
+        "id": "whiskey-198",
+        "monitor_id": "zulu-963",
+        "result": "oscar-540"
+      }
+    ],
+    "scorecards": [
+      {
+        "id": "whiskey-456",
+        "name": "november-496",
+        "score": 149.24
+      }
+    ]
+  },
+  {
+    "type": "echo-827",
+    "id": "lima-910-pk3",
+    "title": "oscar-525",
+    "created_at": 23242,
+    "updated_at": 1704078000,
+    "waiting_since": 88311,
+    "snoozed_until": 49224,
+    "open": false,
+    "state": "bravo-764",
+    "read": false,
+    "priority": "quebec-267",
+    "admin_assignee_id": 59837,
+    "team_assignee_id": 18312,
+    "company": {
+      "type": "quebec-258",
+      "id": "oscar-515",
+      "company_id": "mike-691",
+      "name": "hotel-633"
+    },
+    "tags": {
+      "type": "november-713",
+      "tags": [
+        {
+          "type": "kilo-918",
+          "id": "tango-698",
+          "name": "bravo-999",
+          "applied_at": 64591,
+          "applied_by": {
+            "type": "quebec-204",
+            "id": "zulu-259",
+            "url": "delta-903"
+          }
+        },
+        {
+          "type": "quebec-161",
+          "id": "india-124",
+          "name": "hotel-244",
+          "applied_at": 93462,
+          "applied_by": {
+            "type": "golf-142",
+            "id": "hotel-429",
+            "url": "juliet-912"
+          }
+        }
+      ],
+      "total_count": 52929,
+      "has_more": true,
+      "url": "tango-278"
+    },
+    "conversation_rating": {
+      "rating": 59276,
+      "remark": "xray-771",
+      "created_at": 75372,
+      "contact": {
+        "type": "romeo-420",
+        "id": "uniform-308",
+        "url": "kilo-562"
+      },
+      "teammate": {
+        "type": "golf-967",
+        "id": "charlie-122",
+        "url": "charlie-947"
+      }
+    },
+    "source": {
+      "type": "mike-114",
+      "id": "xray-935",
+      "delivered_as": "foxtrot-319",
+      "subject": "victor-745",
+      "body": "uniform-237",
+      "author": {
+        "type": "bravo-458",
+        "id": "yankee-672",
+        "name": "zulu-108",
+        "email": "romeo-879"
+      },
+      "attachments": [
+        {
+          "type": "tango-923",
+          "name": "lima-149",
+          "url": "zulu-766",
+          "content_type": "mike-850",
+          "filesize": 90765,
+          "width": 89498,
+          "height": 36246
+        }
+      ],
+      "url": "zulu-176",
+      "redacted": false
+    },
+    "contacts": {
+      "type": "echo-169",
+      "contacts": [
+        {
+          "type": "xray-967",
+          "id": "uniform-140",
+          "url": "romeo-351"
+        }
+      ],
+      "total_count": 82346,
+      "has_more": true,
+      "url": "papa-329"
+    },
+    "teammates": {
+      "type": "sierra-319",
+      "teammates": [
+        {
+          "type": "sierra-181",
+          "id": "golf-701",
+          "url": "xray-926"
+        },
+        {
+          "type": "sierra-784",
+          "id": "romeo-453",
+          "url": "golf-604"
+        }
+      ],
+      "total_count": 78033,
+      "has_more": false,
+      "url": "echo-844"
+    },
+    "custom_attributes": {
+      "key_0": "alpha-647",
+      "key_1": "quebec-586"
+    },
+    "first_contact_reply": {
+      "created_at": 69969,
+      "type": "juliet-974",
+      "url": "alpha-819"
+    },
+    "sla_applied": {
+      "type": "sierra-707",
+      "sla_name": "hotel-129",
+      "sla_status": "papa-285"
+    },
+    "statistics": {
+      "type": "sierra-560",
+      "time_to_assignment": 95603,
+      "time_to_admin_reply": 46873,
+      "time_to_first_close": 88001,
+      "time_to_last_close": 44426,
+      "median_time_to_reply": 98671,
+      "first_contact_reply_at": 99488,
+      "first_assignment_at": 85208,
+      "first_admin_reply_at": 38115,
+      "first_close_at": 71090,
+      "last_assignment_at": 56275,
+      "last_assignment_admin_reply_at": 5160,
+      "last_contact_reply_at": 31080,
+      "last_admin_reply_at": 26316,
+      "last_close_at": 69228,
+      "last_closed_by_id": "oscar-679",
+      "count_reopens": 80763,
+      "count_assignments": 36603,
+      "count_conversation_parts": 55793
+    },
+    "linked_objects": {
+      "type": "mike-894",
+      "data": [],
+      "total_count": 72867,
+      "has_more": true,
+      "url": "mike-728"
+    },
+    "ai_agent_participated": true,
+    "ai_agent": {
+      "source_type": "juliet-618",
+      "source_title": "delta-383",
+      "last_answer_type": "echo-741",
+      "resolution_state": "charlie-839",
+      "rating": 31694,
+      "rating_remark": "tango-482"
+    },
+    "sales_agent_participated": true,
+    "sales_agent": {
+      "source_type": "delta-917",
+      "source_title": "golf-176",
+      "last_answer_type": "delta-556"
+    },
+    "channel": {
+      "initiated_via": "xray-286",
+      "current": "delta-941"
+    },
+    "external_references": [],
+    "monitor_evaluations": [
+      {
+        "id": "mike-850",
+        "monitor_id": "tango-195",
+        "result": "xray-172"
+      }
+    ],
+    "scorecards": [
+      {
+        "id": "romeo-880",
+        "name": "bravo-975",
+        "score": 767.55
+      },
+      {
+        "id": "juliet-146",
+        "name": "bravo-505",
+        "score": 966.88
+      }
+    ]
+  },
+  {
+    "type": "juliet-659",
+    "id": "lima-300-pk4",
+    "title": "yankee-611",
+    "created_at": 23071,
+    "updated_at": 1704081600,
+    "waiting_since": 8058,
+    "snoozed_until": 14611,
+    "open": true,
+    "state": "papa-189",
+    "read": false,
+    "priority": "echo-877",
+    "admin_assignee_id": 15602,
+    "team_assignee_id": 92472,
+    "company": {
+      "type": "mike-162",
+      "id": "alpha-857",
+      "company_id": "yankee-346",
+      "name": "foxtrot-379"
+    },
+    "tags": {
+      "type": "papa-705",
+      "tags": [
+        {
+          "type": "foxtrot-832",
+          "id": "kilo-369",
+          "name": "xray-766",
+          "applied_at": 14753,
+          "applied_by": {
+            "type": "charlie-639",
+            "id": "sierra-196",
+            "url": "uniform-784"
+          }
+        }
+      ],
+      "total_count": 53668,
+      "has_more": true,
+      "url": "india-201"
+    },
+    "conversation_rating": {
+      "rating": 6442,
+      "remark": "sierra-813",
+      "created_at": 65493,
+      "contact": {
+        "type": "quebec-245",
+        "id": "tango-383",
+        "url": "uniform-741"
+      },
+      "teammate": {
+        "type": "kilo-622",
+        "id": "papa-806",
+        "url": "charlie-482"
+      }
+    },
+    "source": {
+      "type": "uniform-840",
+      "id": "victor-718",
+      "delivered_as": "golf-516",
+      "subject": "lima-284",
+      "body": "alpha-318",
+      "author": {
+        "type": "lima-343",
+        "id": "bravo-228",
+        "name": "tango-294",
+        "email": "uniform-252"
+      },
+      "attachments": [
+        {
+          "type": "uniform-608",
+          "name": "charlie-230",
+          "url": "yankee-899",
+          "content_type": "golf-736",
+          "filesize": 63033,
+          "width": 74692,
+          "height": 34894
+        },
+        {
+          "type": "golf-901",
+          "name": "whiskey-882",
+          "url": "quebec-323",
+          "content_type": "golf-354",
+          "filesize": 84010,
+          "width": 85940,
+          "height": 15090
+        }
+      ],
+      "url": "mike-925",
+      "redacted": true
+    },
+    "contacts": {
+      "type": "whiskey-346",
+      "contacts": [
+        {
+          "type": "yankee-824",
+          "id": "kilo-233",
+          "url": "bravo-825"
+        }
+      ],
+      "total_count": 44526,
+      "has_more": false,
+      "url": "lima-724"
+    },
+    "teammates": {
+      "type": "alpha-675",
+      "teammates": [],
+      "total_count": 37124,
+      "has_more": false,
+      "url": "papa-937"
+    },
+    "custom_attributes": {},
+    "first_contact_reply": {
+      "created_at": 56837,
+      "type": "mike-974",
+      "url": "foxtrot-540"
+    },
+    "sla_applied": {
+      "type": "echo-163",
+      "sla_name": "foxtrot-298",
+      "sla_status": "mike-391"
+    },
+    "statistics": {
+      "type": "bravo-177",
+      "time_to_assignment": 5731,
+      "time_to_admin_reply": 21871,
+      "time_to_first_close": 67447,
+      "time_to_last_close": 92377,
+      "median_time_to_reply": 54606,
+      "first_contact_reply_at": 21983,
+      "first_assignment_at": 27096,
+      "first_admin_reply_at": 77499,
+      "first_close_at": 95370,
+      "last_assignment_at": 92552,
+      "last_assignment_admin_reply_at": 13669,
+      "last_contact_reply_at": 82044,
+      "last_admin_reply_at": 15614,
+      "last_close_at": 97561,
+      "last_closed_by_id": "echo-637",
+      "count_reopens": 15492,
+      "count_assignments": 46558,
+      "count_conversation_parts": 13116
+    },
+    "linked_objects": {
+      "type": "bravo-473",
+      "data": [
+        {
+          "type": "november-212",
+          "id": "juliet-206",
+          "category": "whiskey-866"
+        }
+      ],
+      "total_count": 55908,
+      "has_more": true,
+      "url": "juliet-582"
+    },
+    "ai_agent_participated": false,
+    "ai_agent": {
+      "source_type": "tango-135",
+      "source_title": "charlie-590",
+      "last_answer_type": "alpha-653",
+      "resolution_state": "lima-228",
+      "rating": 37964,
+      "rating_remark": "uniform-418"
+    },
+    "sales_agent_participated": true,
+    "sales_agent": {
+      "source_type": "xray-338",
+      "source_title": "papa-486",
+      "last_answer_type": "whiskey-942"
+    },
+    "channel": {
+      "initiated_via": "alpha-806",
+      "current": "november-986"
+    },
+    "external_references": [
+      {
+        "type": "echo-322",
+        "external_id": "alpha-233"
+      },
+      {
+        "type": "juliet-815",
+        "external_id": "bravo-222"
+      }
+    ],
+    "monitor_evaluations": [
+      {
+        "id": "november-185",
+        "monitor_id": "november-164",
+        "result": "xray-411"
+      }
+    ],
+    "scorecards": [
+      {
+        "id": "tango-681",
+        "name": "sierra-464",
+        "score": 547.59
+      }
+    ]
+  }
+]

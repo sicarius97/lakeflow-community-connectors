@@ -1,0 +1,57 @@
+# Intercom Community Connector Spec
+# This file defines the specification for the connector including
+# connection parameters and allowlist options.
+
+# ============================================================================
+# Connection Parameters
+# These are provided when creating the Unity Catalog connection.
+# ============================================================================
+display_name: Intercom
+connection:
+  parameters:
+    - name: access_token
+      type: string
+      required: true
+      secret: true
+      description: >
+        Intercom access token used for API authentication.
+        Supports Developer Hub app tokens and personal access tokens.
+        May also be provided as 'token' or 'api_token'.
+
+    - name: region
+      type: string
+      required: false
+      description: >
+        Intercom region for the API endpoint: 'us' (default), 'eu', or 'au'.
+        Tokens are region-scoped and the region cannot be inferred from the token,
+        so it must be explicitly declared if not 'us'.
+
+    - name: base_url
+      type: string
+      required: false
+      description: >
+        Full API host override (e.g., https://api.eu.intercom.io).
+        When provided, takes precedence over the 'region' parameter.
+
+    - name: api_version
+      type: string
+      required: false
+      description: >
+        Intercom API version header value (default: 2.16).
+        Without this header, Intercom may silently change the response shape
+        server-side based on the version configured on the token.
+
+    - name: per_page
+      type: string
+      required: false
+      description: >
+        Page size for list and search API calls (default and max: 150).
+        Connector always sets this explicitly to override endpoint defaults.
+
+# ============================================================================
+# External Options Allowlist
+# These table-specific options must be included in the externalOptionsAllowList
+# parameter of the UC connection to allow them to be passed through.
+# Use a comma-separated string of option names.
+# ============================================================================
+external_options_allowlist: "window_days,window_seconds,max_partitions_per_batch,max_pages,start_timestamp,lookback_seconds,max_records_per_batch,use_scroll,models"

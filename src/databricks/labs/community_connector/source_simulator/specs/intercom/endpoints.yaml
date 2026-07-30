@@ -1,0 +1,274 @@
+# Intercom REST API (v2.16) — every endpoint the connector can reach.
+#
+# Auth is a static Bearer token plus an ``Intercom-Version`` header; there is
+# no token exchange, so no auth endpoint needs modelling.
+#
+# Three response families:
+#
+# 1. Search / body-paginated endpoints (POST /contacts/search,
+#    /conversations/search, /tickets/search, /companies/list, and the
+#    GET /companies/scroll Scroll API). Their filters *and* their pagination
+#    live in the request body (or in an opaque scroll token), which the
+#    declarative param-role pipeline cannot read, so they use the custom
+#    handlers in ``handlers/search.py``. That matters here: the connector is
+#    a partitioned stream that issues one search per time window, and real
+#    body-filter evaluation is what keeps those windows disjoint.
+#
+# 2. Cursor-paginated GET lists (articles, help center collections,
+#    activity logs). Intercom pages these with ``pages.next.starting_after``.
+#    The simulator has no declarative cursor style, so ``articles`` and the
+#    help-center collections use the ``cursor_list`` handler (which renders a
+#    real ``pages.next.starting_after`` chain); ``activity_logs`` serves a
+#    single page and advertises ``pages.next: null``, which is the
+#    connector's normal "last page" stop condition.
+#
+# 3. Unpaginated GET lists (admins, teams, tags, segments, data_attributes,
+#    ticket_types). The live API returns these complete in one response with
+#    no ``pages`` object at all, so none is emitted here either.
+#
+# Cap validation: the connector caps every returned offset at its init time.
+# ``articles`` / ``help_center_collections`` / ``companies`` derive their
+# offset from record cursors, so post-now rows are seeded for them — rows a
+# correct implementation must not checkpoint past. The seeding happens inside
+# their handlers rather than via the declarative
+# ``synthesize_future_records:`` directive, because that directive writes
+# ISO-8601 strings while every Intercom cursor is a Unix epoch integer
+# (``LongType`` in the connector's schemas) — a string cursor fails schema
+# parsing before the cap is ever exercised.
+# The partitioned tables need no seeding: their offsets come from the
+# window boundaries, which are already capped at init time.
+
+endpoints:
+  # ---------------------------------------------------------------- #
+  # Search API — POST, body-driven filter + pagination
+  # ---------------------------------------------------------------- #
+
+  - path: "/contacts/search"
+    method: POST
+    corpus: contacts
+    handler: databricks.labs.community_connector.source_simulator.specs.intercom.handlers.search:search
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: data
+        extras:
+          type: list
+
+  - path: "/conversations/search"
+    method: POST
+    corpus: conversations
+    handler: databricks.labs.community_connector.source_simulator.specs.intercom.handlers.search:search
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: conversations
+        extras:
+          type: conversation.list
+
+  # No GET /tickets exists — tickets are enumerated through search only.
+  - path: "/tickets/search"
+    method: POST
+    corpus: tickets
+    handler: databricks.labs.community_connector.source_simulator.specs.intercom.handlers.search:search
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: tickets
+        extras:
+          type: ticket.list
+
+  # ---------------------------------------------------------------- #
+  # Companies — page-number list + Scroll API
+  # ---------------------------------------------------------------- #
+
+  - path: "/companies/list"
+    method: POST
+    corpus: companies
+    handler: databricks.labs.community_connector.source_simulator.specs.intercom.handlers.search:companies_list
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: data
+        extras:
+          type: list
+
+  # Only reached when the ``use_scroll`` table option is set.
+  - path: "/companies/scroll"
+    method: GET
+    corpus: companies
+    handler: databricks.labs.community_connector.source_simulator.specs.intercom.handlers.search:companies_scroll
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: data
+    params:
+      scroll_param: {role: ignore}
+
+  # ---------------------------------------------------------------- #
+  # Conversations — delete feed + detail (source of conversation_parts)
+  # ---------------------------------------------------------------- #
+
+  # MUST precede /conversations/{conversation_id}: the first matching spec
+  # wins, and the placeholder pattern would otherwise swallow "deleted".
+  # Serving conversation records here is deliberate — the connector only
+  # reads their ``id`` and emits a tombstone per id.
+  - path: "/conversations/deleted"
+    method: GET
+    corpus: conversations
+    response:
+      pagination_style: page_number
+      wrapper:
+        records_key: data
+        extras:
+          type: conversation.deleted.list
+    params:
+      page: {role: page}
+      per_page: {role: per_page, default: 20, max: 150}
+      order: {role: ignore}
+
+  # conversation_parts has no endpoint of its own: the connector re-reads
+  # each conversation's detail payload and flattens the nested array.
+  - path: "/conversations/{conversation_id}"
+    method: GET
+    corpus: conversation_parts
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: conversation_parts.conversation_parts
+        extras:
+          type: conversation_part.list
+    params:
+      display_as: {role: ignore}
+
+  # ---------------------------------------------------------------- #
+  # Cursor-paginated GET lists
+  # ---------------------------------------------------------------- #
+
+  - path: "/articles"
+    method: GET
+    corpus: articles
+    handler: databricks.labs.community_connector.source_simulator.specs.intercom.handlers.search:cursor_list
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: data
+        extras:
+          type: list
+    params:
+      per_page: {role: per_page, default: 50, max: 150}
+      starting_after: {role: ignore}
+
+  - path: "/help_center/collections"
+    method: GET
+    corpus: help_center_collections
+    handler: databricks.labs.community_connector.source_simulator.specs.intercom.handlers.search:cursor_list
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: data
+        extras:
+          type: list
+    params:
+      per_page: {role: per_page, default: 50, max: 150}
+      starting_after: {role: ignore}
+
+  # created_at_after is required by the live API and is the partition's
+  # lower bound; created_at_before is the init-time-capped upper bound.
+  - path: "/admins/activity_logs"
+    method: GET
+    corpus: activity_logs
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: activity_logs
+        extras:
+          type: activity_log.list
+          pages: {type: pages, page: 1, per_page: 150, total_pages: 1, next: null}
+    params:
+      created_at_after: {role: filter, field: created_at, op: gt}
+      created_at_before: {role: filter, field: created_at, op: lt}
+      per_page: {role: ignore}
+      starting_after: {role: ignore}
+
+  # ---------------------------------------------------------------- #
+  # Unpaginated GET lists (small, admin-curated sets)
+  # ---------------------------------------------------------------- #
+
+  - path: "/admins"
+    method: GET
+    corpus: admins
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: admins
+        extras:
+          type: admin.list
+    params:
+      per_page: {role: ignore}
+      display_avatar: {role: ignore}
+
+  - path: "/teams"
+    method: GET
+    corpus: teams
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: teams
+        extras:
+          type: team.list
+    params:
+      per_page: {role: ignore}
+
+  - path: "/tags"
+    method: GET
+    corpus: tags
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: data
+        extras:
+          type: list
+    params:
+      per_page: {role: ignore}
+
+  - path: "/segments"
+    method: GET
+    corpus: segments
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: segments
+        extras:
+          type: segment.list
+    params:
+      per_page: {role: ignore}
+      include_count: {role: ignore}
+
+  # Called once per model (contact, company). The connector stamps the
+  # requested model onto each record, so the same corpus rows come back
+  # under two distinct composite (model, id) keys.
+  - path: "/data_attributes"
+    method: GET
+    corpus: data_attributes
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: data
+        extras:
+          type: list
+    params:
+      model: {role: ignore}
+      per_page: {role: ignore}
+      include_archived: {role: ignore}
+
+  - path: "/ticket_types"
+    method: GET
+    corpus: ticket_types
+    response:
+      pagination_style: none
+      wrapper:
+        records_key: data
+        extras:
+          type: list
+    params:
+      per_page: {role: ignore}

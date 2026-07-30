@@ -1,0 +1,57 @@
+[
+  {
+    "type": "oscar-211",
+    "id": "zulu-629-pk0",
+    "name": "echo-230",
+    "applied_at": 95868,
+    "applied_by": {
+      "type": "hotel-547",
+      "id": "delta-749",
+      "url": "hotel-377"
+    }
+  },
+  {
+    "type": "india-525",
+    "id": "bravo-17-pk1",
+    "name": "hotel-216",
+    "applied_at": 73071,
+    "applied_by": {
+      "type": "sierra-757",
+      "id": "alpha-818",
+      "url": "zulu-969"
+    }
+  },
+  {
+    "type": "victor-579",
+    "id": "zulu-230-pk2",
+    "name": "whiskey-246",
+    "applied_at": 48628,
+    "applied_by": {
+      "type": "tango-492",
+      "id": "bravo-632",
+      "url": "victor-582"
+    }
+  },
+  {
+    "type": "sierra-116",
+    "id": "victor-3-pk3",
+    "name": "mike-786",
+    "applied_at": 27848,
+    "applied_by": {
+      "type": "romeo-245",
+      "id": "tango-159",
+      "url": "xray-299"
+    }
+  },
+  {
+    "type": "papa-201",
+    "id": "lima-287-pk4",
+    "name": "hotel-142",
+    "applied_at": 53905,
+    "applied_by": {
+      "type": "yankee-853",
+      "id": "bravo-814",
+      "url": "zulu-388"
+    }
+  }
+]
