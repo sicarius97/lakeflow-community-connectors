@@ -58,7 +58,10 @@ def search(prep: PreparedRequest, spec: Any, corpus: Any) -> Response:
     Intercom's ``pages`` envelope.
     """
     body = _parse_body(prep.body)
-    records = _records(corpus, spec)
+    # Seed far-future rows here too: a Search read that forgot its upper
+    # bound would pull them in and drive its offset past the connector's
+    # init-time cap, which is exactly what the termination test must catch.
+    records = _with_future_records(_records(corpus, spec), "updated_at")
 
     filters = _flatten_query(body.get("query"))
     filtered = [r for r in records if _matches_all(r, filters)]
@@ -146,6 +149,46 @@ def companies_scroll(prep: PreparedRequest, spec: Any, corpus: Any) -> Response:
         "total_count": len(records),
         "scroll_param": str(next_offset) if page and next_offset < len(records) else None,
         "pages": {"type": "pages"},
+    }
+    return _build_response(prep, 200, payload)
+
+
+def activity_log_list(prep: PreparedRequest, spec: Any, corpus: Any) -> Response:
+    """Serve ``GET /admins/activity_logs``.
+
+    Behaviourally identical to the declarative endpoint this replaces --
+    ``created_at_after``/``created_at_before`` are exclusive bounds on
+    ``created_at`` and the response is a single unpaginated page. The only
+    reason it is a handler is the far-future seeding, which the declarative
+    ``synthesize_future_records:`` directive cannot express for an integer
+    cursor (see the module docstring). Without those rows, this table's
+    ``_init_ts`` cap was never exercised: every corpus record sits in the
+    past, so a connector that forgot ``created_at_before`` would still have
+    looked correct.
+    """
+    records = _with_future_records(_records(corpus, spec), "created_at")
+
+    after_raw = _query_param(prep.url, "created_at_after")
+    before_raw = _query_param(prep.url, "created_at_before")
+    after = _to_int(after_raw, 0) if after_raw is not None else None
+    before = _to_int(before_raw, 0) if before_raw is not None else None
+    filtered = [
+        r
+        for r in records
+        if (after is None or _to_int(r.get("created_at"), 0) > after)
+        and (before is None or _to_int(r.get("created_at"), 0) < before)
+    ]
+
+    payload = {
+        "type": _envelope_type(spec),
+        _records_key(spec, "activity_logs"): filtered,
+        "pages": {
+            "type": "pages",
+            "page": 1,
+            "per_page": _MAX_PER_PAGE,
+            "total_pages": 1,
+            "next": None,
+        },
     }
     return _build_response(prep, 200, payload)
 

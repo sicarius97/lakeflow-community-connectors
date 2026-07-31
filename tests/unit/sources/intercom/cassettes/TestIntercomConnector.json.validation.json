@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-07-31T20:36:44.881155Z",
+  "generated_at": "2026-07-31T21:23:28.157441Z",
   "endpoints": [
     {
       "method": "GET",
@@ -16,7 +16,7 @@
     {
       "method": "GET",
       "spec_path": "/admins/activity_logs",
-      "sample_url": "https://api.intercom.io/admins/activity_logs?created_at_after=1782933788&created_at_before=1785530094&per_page=150",
+      "sample_url": "https://api.intercom.io/admins/activity_logs?created_at_after=1782933788&created_at_before=1785532890&per_page=150",
       "status": "validated",
       "calls": 2,
       "matched": 2,
@@ -93,10 +93,10 @@
     {
       "method": "GET",
       "spec_path": "/conversations/{conversation_id}",
-      "sample_url": "https://api.intercom.io/conversations/215475310383398",
+      "sample_url": "https://api.intercom.io/conversations/215475311266727",
       "status": "validated",
-      "calls": 10,
-      "matched": 10,
+      "calls": 14,
+      "matched": 14,
       "mismatched": 0,
       "no_spec": 0,
       "issues": []

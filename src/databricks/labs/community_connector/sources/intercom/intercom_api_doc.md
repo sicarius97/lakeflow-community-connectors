@@ -388,8 +388,13 @@ only guaranteed within a conversation).
 | `created_at` / `updated_at` | integer (unix ts) | |
 | `admin_id` | string | Creator; only applicable to CDAs. |
 
-**Primary key:** `id` (composite `(model, id)` recommended, since ids are not
-guaranteed globally unique across the `contact`/`company` models).
+**Primary key:** composite `(model, full_name)`. `id` is **not** usable as a
+key: it is only populated for customer-defined attributes, so a workspace with
+only built-in attributes collapses every row to a single null-id key per model.
+`full_name` is always present and is unique within a model, and `model` is
+injected by the connector from the request parameter — ids are not guaranteed
+globally unique across the `contact`/`company` models either. Verified against
+a live workspace during record-mode validation.
 
 > Note: conversation-level attributes were **removed** from this endpoint;
 > `model=conversation` now returns HTTP 422. Use `GET /conversations/attributes`
@@ -470,7 +475,7 @@ documented identity fields above):
 | `segments` | `id` |
 | `articles` | `id` |
 | `help_center_collections` | `id` |
-| `data_attributes` | `id` (composite `(model, id)` recommended) |
+| `data_attributes` | composite `(model, full_name)` — `id` is null for built-in attributes |
 | `tickets` | `id` |
 | `ticket_types` | `id` |
 | `activity_logs` | `id` |

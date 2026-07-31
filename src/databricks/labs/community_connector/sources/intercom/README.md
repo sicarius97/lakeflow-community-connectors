@@ -102,7 +102,7 @@ The table list is **static** — Intercom exposes no resource-discovery endpoint
 | `segments` | `GET /segments` | `snapshot` | `id` | — | No |
 | `articles` | `GET /articles` | `cdc` | `id` | `updated_at` (client-side) | No |
 | `help_center_collections` | `GET /help_center/collections` | `cdc` | `id` | `updated_at` (client-side) | No |
-| `data_attributes` | `GET /data_attributes?model=…` | `snapshot` | `model`, `id` | — | No |
+| `data_attributes` | `GET /data_attributes?model=…` | `snapshot` | `model`, `full_name` | — | No |
 | `tickets` | `POST /tickets/search` | `cdc` | `id` | `updated_at` | Yes |
 | `ticket_types` | `GET /ticket_types` | `snapshot` | `id` | — | No |
 | `activity_logs` | `GET /admins/activity_logs` | `append` | `id` | `created_at` | Yes |
@@ -140,7 +140,7 @@ Schemas are static and preserve Intercom's nested JSON rather than flattening it
 - **Embedded collections keep Intercom's list-wrapper envelope.** Fields such as `tags`, `contacts`, `teammates`, `notes`, `companies`, `linked_objects`, `ticket_parts`, and `ticket_states` are structs of the shape `{type, <inner_array>, total_count, has_more, url}`. The inner array's name varies by object (`data`, `tags`, `contacts`, `teammates`, `ticket_parts`, …) — check the schema of the specific column before you explode it.
 - **Workspace-defined attribute bags are `MAP<STRING, STRING>`.** `custom_attributes` (contacts, companies, conversations), `ticket_attributes`, `metadata` and `event_details` (conversation parts, activity logs), and `input_options` all have workspace-specific keys and are therefore maps rather than structs. Use the `data_attributes` table to discover which keys exist and what their declared types are.
 - **`conversation_parts.conversation_id` is injected by the connector.** Intercom's part objects carry no back-reference to their parent, so the connector stamps the parent id onto each part. It is half of the composite primary key.
-- **`data_attributes.model` is injected by the connector** from the request parameter (`contact` or `company`). A data-attribute `id` is only unique within a model, hence the composite `(model, id)` key. Note that `id` is only populated for *custom* attributes; built-in attributes (`custom = false`) may have a null `id`.
+- **`data_attributes.model` is injected by the connector** from the request parameter (`contact` or `company`), and the primary key is the composite `(model, full_name)`. `id` is deliberately *not* part of the key: Intercom only populates it for customer-defined attributes, so in a workspace with only built-in attributes (`custom = false`) every row would collapse to one null-id key per model and a merge would discard nearly all of them. `full_name` is always present and unique within a model.
 - **`tickets.ticket_id` is the human-facing number shown in the Intercom Inbox** and is *not* usable for API lookups — join on `tickets.id`.
 - **Some fields are only populated when Intercom is explicitly asked for them** and will be null here: `contacts.merge_history`, `admins.avatar`, `segments.count`, and `conversations.monitor_evaluations` / `conversations.scorecards`.
 - **Open-ended enums.** `activity_type` and `part_type` are effectively open string sets that grow as Intercom ships new activity and part kinds — do not hard-code an exhaustive value list downstream.

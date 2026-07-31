@@ -194,6 +194,10 @@ endpoints:
   - path: "/admins/activity_logs"
     method: GET
     corpus: activity_logs
+    # Handler rather than declarative purely to seed far-future rows, which
+    # `synthesize_future_records:` cannot express for an integer cursor.
+    # Filter and envelope semantics are unchanged.
+    handler: databricks.labs.community_connector.source_simulator.specs.intercom.handlers.search:activity_log_list
     response:
       pagination_style: none
       wrapper:
