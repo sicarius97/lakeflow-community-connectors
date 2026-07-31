@@ -1,0 +1,62 @@
+[
+  {
+    "type": "conversation",
+    "id": "215474825373853",
+    "metrics_retained": false,
+    "deleted_at": 1782305979
+  },
+  {
+    "type": "conversation",
+    "id": "215474825372650",
+    "metrics_retained": false,
+    "deleted_at": 1782305971
+  },
+  {
+    "type": "conversation",
+    "id": "215474789303430",
+    "metrics_retained": true,
+    "deleted_at": 1782066011
+  },
+  {
+    "type": "conversation",
+    "id": "215474789303451",
+    "metrics_retained": true,
+    "deleted_at": 1782066011
+  },
+  {
+    "type": "conversation",
+    "id": "215474789303463",
+    "metrics_retained": true,
+    "deleted_at": 1782066011
+  },
+  {
+    "type": "conversation",
+    "id": "215474789303481",
+    "metrics_retained": true,
+    "deleted_at": 1782066011
+  },
+  {
+    "type": "conversation",
+    "id": "215474789303490",
+    "metrics_retained": true,
+    "deleted_at": 1782066011
+  },
+  {
+    "type": "conversation",
+    "id": "215474789303495",
+    "metrics_retained": true,
+    "deleted_at": 1782066011
+  },
+  {
+    "type": "conversation",
+    "id": "215474789303506",
+    "metrics_retained": true,
+    "deleted_at": 1782066010
+  },
+  {
+    "type": "conversation",
+    "id": "215474789303516",
+    "metrics_retained": true,
+    "deleted_at": 1782066010
+  }
+]

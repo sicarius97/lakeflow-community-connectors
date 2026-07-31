@@ -55,13 +55,14 @@ from datetime import datetime, timezone
 from typing import Any, Iterator, Sequence
 
 import requests
-from pyspark.sql.types import StructType
+from pyspark.sql.types import ArrayType, StructType
 
 from databricks.labs.community_connector.interface import (
     LakeflowConnect,
     SupportsPartitionedStream,
 )
 from databricks.labs.community_connector.sources.intercom.intercom_schemas import (
+    COMPANIES_LIST_MAX_PER_PAGE,
     COMPANIES_LIST_PATH,
     COMPANIES_SCROLL_PATH,
     CONVERSATION_DETAIL_PATH,
@@ -100,6 +101,42 @@ _DESC_SORTED_TABLES = frozenset({"articles", "help_center_collections"})
 _SNAPSHOT_TABLES = frozenset(
     {"admins", "teams", "tags", "segments", "data_attributes", "ticket_types"}
 )
+
+
+def _null_empty_structs(value: Any, data_type: Any) -> Any:
+    """Rewrite ``{}`` to ``None`` wherever the schema declares a struct.
+
+    Intercom returns an **empty object** rather than ``null`` for an unset
+    nested field — a live ``GET /admins`` yields
+    ``"team_priority_level": {}`` for any admin with no team priorities, and
+    the same pattern shows up on conversation sub-objects. Spark's
+    Python -> Arrow conversion rejects that: ``parse_value`` raises "field in
+    StructType cannot be an empty dict. Please assign None as the default
+    value instead." So the emptiness has to be normalised before the record
+    leaves the connector, or the table fails to write.
+
+    Only positions the schema types as a struct (directly, or as the element
+    type of an array) are touched. Keys the schema does not declare are
+    passed through untouched, and ``MapType`` columns such as
+    ``custom_attributes`` keep their empty dicts — an empty map is valid.
+    """
+    if isinstance(data_type, StructType):
+        if not isinstance(value, dict):
+            return value
+        if not value:
+            return None
+        cleaned = dict(value)
+        for field in data_type.fields:
+            if field.name in cleaned:
+                cleaned[field.name] = _null_empty_structs(
+                    cleaned[field.name], field.dataType
+                )
+        return cleaned
+    if isinstance(data_type, ArrayType):
+        if not isinstance(value, list):
+            return value
+        return [_null_empty_structs(item, data_type.elementType) for item in value]
+    return value
 
 
 class IntercomLakeflowConnect(LakeflowConnect, SupportsPartitionedStream):
@@ -315,14 +352,23 @@ class IntercomLakeflowConnect(LakeflowConnect, SupportsPartitionedStream):
         self._validate_table(table_name)
 
         if table_name in _SNAPSHOT_TABLES:
-            return iter(list(self._read_full(table_name, table_options))), {}
-        if table_name in _DESC_SORTED_TABLES:
-            return self._read_desc_sorted_incremental(
+            records: Iterator[dict] = iter(
+                list(self._read_full(table_name, table_options))
+            )
+            offset: dict = {}
+        elif table_name in _DESC_SORTED_TABLES:
+            records, offset = self._read_desc_sorted_incremental(
                 table_name, start_offset, table_options
             )
-        if table_name == "companies":
-            return self._read_companies_incremental(start_offset, table_options)
-        return self._read_window_sequential(table_name, start_offset, table_options)
+        elif table_name == "companies":
+            records, offset = self._read_companies_incremental(
+                start_offset, table_options
+            )
+        else:
+            records, offset = self._read_window_sequential(
+                table_name, start_offset, table_options
+            )
+        return self._emit(table_name, records), offset
 
     def read_table_deletes(
         self, table_name: str, start_offset: dict, table_options: dict[str, str]
@@ -364,11 +410,36 @@ class IntercomLakeflowConnect(LakeflowConnect, SupportsPartitionedStream):
                 # Only the primary key and cursor are required for a
                 # tombstone; the API gives us nothing else.
                 records.append({"id": conversation_id, "updated_at": self._init_ts})
-            if len(batch) < self._per_page:
+            if not self._has_next_page(body, page, len(batch), self._per_page):
                 break
             page += 1
 
         return iter(records), offset
+
+    @staticmethod
+    def _has_next_page(
+        body: dict, page: int, batch_size: int, requested_per_page: int
+    ) -> bool:
+        """Decide whether a page-number-paginated feed has more pages.
+
+        The ``pages`` envelope is authoritative and must win over the
+        "a short page means the last page" heuristic, because this endpoint
+        **silently clamps** ``per_page``: asking for 150 yields 60 rows and
+        ``pages.per_page: 60``. Comparing 60 against the *requested* 150
+        reads as "short page, we're done" and abandons the rest of the feed
+        — on the workspace this was validated against that meant emitting 60
+        of 1 082 tombstones, with no error to show for it.
+
+        The heuristic is kept only for responses that carry no ``pages``
+        object at all.
+        """
+        pages = body.get("pages")
+        if isinstance(pages, dict):
+            total_pages = pages.get("total_pages")
+            if isinstance(total_pages, int):
+                return page < total_pages
+            return bool(pages.get("next"))
+        return batch_size >= requested_per_page
 
     @staticmethod
     def _deleted_ids(body: dict) -> list[str]:
@@ -500,12 +571,30 @@ class IntercomLakeflowConnect(LakeflowConnect, SupportsPartitionedStream):
         self._validate_table(table_name)
 
         if partition.get("kind") == "full":
-            yield from self._read_full(table_name, table_options)
+            yield from self._emit(table_name, self._read_full(table_name, table_options))
             return
 
         since = self._to_epoch(partition.get("since")) or 0
         until = self._to_epoch(partition.get("until")) or self._init_ts
-        yield from self._read_window(table_name, since, until, table_options)
+        yield from self._emit(
+            table_name, self._read_window(table_name, since, until, table_options)
+        )
+
+    def _emit(self, table_name: str, records: Iterator[dict]) -> Iterator[dict]:
+        """Final shaping applied to every record on its way out.
+
+        Lazy on purpose: the callers of ``read_table`` / ``read_partition``
+        stop consuming once they have enough rows, and the underlying reads
+        (notably ``conversation_parts``, which costs one detail request per
+        conversation) must stop with them.
+        """
+        schema = TABLE_SCHEMAS.get(table_name)
+        for record in records:
+            if schema is None or not isinstance(record, dict):
+                yield record
+                continue
+            cleaned = _null_empty_structs(record, schema)
+            yield cleaned if isinstance(cleaned, dict) else record
 
     # ------------------------------------------------------------------ #
     # Window reads (range-queryable tables)
@@ -718,12 +807,15 @@ class IntercomLakeflowConnect(LakeflowConnect, SupportsPartitionedStream):
         max_pages = self._parse_int(
             table_options.get("max_pages"), DEFAULT_MAX_PAGES, minimum=1
         )
+        # This endpoint rejects per_page > 60 outright (see
+        # COMPANIES_LIST_MAX_PER_PAGE); the connector's global default is 150.
+        per_page = min(self._per_page, COMPANIES_LIST_MAX_PER_PAGE)
         page = 1
         while page <= max_pages:
             body = self._request(
                 "POST",
                 COMPANIES_LIST_PATH,
-                json_body={"page": page, "per_page": self._per_page},
+                json_body={"page": page, "per_page": per_page},
             )
             batch = body.get("data") or []
             yield from batch

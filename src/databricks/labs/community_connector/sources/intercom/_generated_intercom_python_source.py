@@ -611,6 +611,14 @@ def register_lakeflow_source(spark):
     #: differ per endpoint (15/20/50), so the connector always sets it explicitly.
     MAX_PER_PAGE = 150
 
+    #: ``POST /companies/list`` is the one endpoint that does **not** honour the
+    #: global 150 cap: anything above 60 is rejected with
+    #: ``400 parameter_invalid / "Per Page is too big"`` (confirmed live —
+    #: ``per_page=60`` succeeds, ``61`` fails). The connector clamps this
+    #: endpoint's page size separately so the workspace-wide ``per_page`` option
+    #: can still be 150 for everything else.
+    COMPANIES_LIST_MAX_PER_PAGE = 60
+
     #: Hard stop on pagination loops. Guards against an API that keeps handing
     #: back a next-cursor (or a stand-in that ignores our paging parameters).
     DEFAULT_MAX_PAGES = 500
@@ -753,9 +761,18 @@ def register_lakeflow_source(spark):
             "cursor_field": "updated_at",
             "ingestion_type": "cdc",
         },
-        # id is only unique within a model, hence the composite key.
+        # Keyed on ``full_name``, not ``id``: Intercom returns **no id at all**
+        # for its built-in (non-custom) attributes — only customer-defined CDAs
+        # get one. Live validation against a real workspace returned 18 rows of
+        # which every single one was standard, so a ``(model, id)`` key
+        # collapsed all of them onto two tuples, ``(contact, null)`` and
+        # ``(company, null)``, and a merge would have kept one row per model and
+        # dropped the rest. ``full_name`` is present on both standard and custom
+        # attributes and is unique within a model (it is the dotted path for
+        # nested CDAs), so ``(model, full_name)`` is the key that actually
+        # identifies a row.
         "data_attributes": {
-            "primary_keys": ["model", "id"],
+            "primary_keys": ["model", "full_name"],
             "ingestion_type": "snapshot",
         },
         "tickets": {
@@ -1445,10 +1462,11 @@ def register_lakeflow_source(spark):
     _DATA_ATTRIBUTES_SCHEMA = StructType(
         [
             StructField("type", StringType()),
-            # Only populated for custom attributes (CDAs).
+            # Only populated for custom attributes (CDAs) — standard attributes
+            # carry no id, which is why it is not part of the primary key.
             StructField("id", LongType()),
             # Injected/normalised by the connector from the request's `model`
-            # parameter so the composite (model, id) key is well-defined.
+            # parameter so the composite (model, full_name) key is well-defined.
             StructField("model", StringType()),
             StructField("name", StringType()),
             StructField("full_name", StringType()),
@@ -1582,6 +1600,42 @@ def register_lakeflow_source(spark):
     _SNAPSHOT_TABLES = frozenset(
         {"admins", "teams", "tags", "segments", "data_attributes", "ticket_types"}
     )
+
+
+    def _null_empty_structs(value: Any, data_type: Any) -> Any:
+        """Rewrite ``{}`` to ``None`` wherever the schema declares a struct.
+
+        Intercom returns an **empty object** rather than ``null`` for an unset
+        nested field — a live ``GET /admins`` yields
+        ``"team_priority_level": {}`` for any admin with no team priorities, and
+        the same pattern shows up on conversation sub-objects. Spark's
+        Python -> Arrow conversion rejects that: ``parse_value`` raises "field in
+        StructType cannot be an empty dict. Please assign None as the default
+        value instead." So the emptiness has to be normalised before the record
+        leaves the connector, or the table fails to write.
+
+        Only positions the schema types as a struct (directly, or as the element
+        type of an array) are touched. Keys the schema does not declare are
+        passed through untouched, and ``MapType`` columns such as
+        ``custom_attributes`` keep their empty dicts — an empty map is valid.
+        """
+        if isinstance(data_type, StructType):
+            if not isinstance(value, dict):
+                return value
+            if not value:
+                return None
+            cleaned = dict(value)
+            for field in data_type.fields:
+                if field.name in cleaned:
+                    cleaned[field.name] = _null_empty_structs(
+                        cleaned[field.name], field.dataType
+                    )
+            return cleaned
+        if isinstance(data_type, ArrayType):
+            if not isinstance(value, list):
+                return value
+            return [_null_empty_structs(item, data_type.elementType) for item in value]
+        return value
 
 
     class IntercomLakeflowConnect(LakeflowConnect, SupportsPartitionedStream):
@@ -1797,14 +1851,23 @@ def register_lakeflow_source(spark):
             self._validate_table(table_name)
 
             if table_name in _SNAPSHOT_TABLES:
-                return iter(list(self._read_full(table_name, table_options))), {}
-            if table_name in _DESC_SORTED_TABLES:
-                return self._read_desc_sorted_incremental(
+                records: Iterator[dict] = iter(
+                    list(self._read_full(table_name, table_options))
+                )
+                offset: dict = {}
+            elif table_name in _DESC_SORTED_TABLES:
+                records, offset = self._read_desc_sorted_incremental(
                     table_name, start_offset, table_options
                 )
-            if table_name == "companies":
-                return self._read_companies_incremental(start_offset, table_options)
-            return self._read_window_sequential(table_name, start_offset, table_options)
+            elif table_name == "companies":
+                records, offset = self._read_companies_incremental(
+                    start_offset, table_options
+                )
+            else:
+                records, offset = self._read_window_sequential(
+                    table_name, start_offset, table_options
+                )
+            return self._emit(table_name, records), offset
 
         def read_table_deletes(
             self, table_name: str, start_offset: dict, table_options: dict[str, str]
@@ -1846,11 +1909,36 @@ def register_lakeflow_source(spark):
                     # Only the primary key and cursor are required for a
                     # tombstone; the API gives us nothing else.
                     records.append({"id": conversation_id, "updated_at": self._init_ts})
-                if len(batch) < self._per_page:
+                if not self._has_next_page(body, page, len(batch), self._per_page):
                     break
                 page += 1
 
             return iter(records), offset
+
+        @staticmethod
+        def _has_next_page(
+            body: dict, page: int, batch_size: int, requested_per_page: int
+        ) -> bool:
+            """Decide whether a page-number-paginated feed has more pages.
+
+            The ``pages`` envelope is authoritative and must win over the
+            "a short page means the last page" heuristic, because this endpoint
+            **silently clamps** ``per_page``: asking for 150 yields 60 rows and
+            ``pages.per_page: 60``. Comparing 60 against the *requested* 150
+            reads as "short page, we're done" and abandons the rest of the feed
+            — on the workspace this was validated against that meant emitting 60
+            of 1 082 tombstones, with no error to show for it.
+
+            The heuristic is kept only for responses that carry no ``pages``
+            object at all.
+            """
+            pages = body.get("pages")
+            if isinstance(pages, dict):
+                total_pages = pages.get("total_pages")
+                if isinstance(total_pages, int):
+                    return page < total_pages
+                return bool(pages.get("next"))
+            return batch_size >= requested_per_page
 
         @staticmethod
         def _deleted_ids(body: dict) -> list[str]:
@@ -1982,12 +2070,30 @@ def register_lakeflow_source(spark):
             self._validate_table(table_name)
 
             if partition.get("kind") == "full":
-                yield from self._read_full(table_name, table_options)
+                yield from self._emit(table_name, self._read_full(table_name, table_options))
                 return
 
             since = self._to_epoch(partition.get("since")) or 0
             until = self._to_epoch(partition.get("until")) or self._init_ts
-            yield from self._read_window(table_name, since, until, table_options)
+            yield from self._emit(
+                table_name, self._read_window(table_name, since, until, table_options)
+            )
+
+        def _emit(self, table_name: str, records: Iterator[dict]) -> Iterator[dict]:
+            """Final shaping applied to every record on its way out.
+
+            Lazy on purpose: the callers of ``read_table`` / ``read_partition``
+            stop consuming once they have enough rows, and the underlying reads
+            (notably ``conversation_parts``, which costs one detail request per
+            conversation) must stop with them.
+            """
+            schema = TABLE_SCHEMAS.get(table_name)
+            for record in records:
+                if schema is None or not isinstance(record, dict):
+                    yield record
+                    continue
+                cleaned = _null_empty_structs(record, schema)
+                yield cleaned if isinstance(cleaned, dict) else record
 
         # ------------------------------------------------------------------ #
         # Window reads (range-queryable tables)
@@ -2200,12 +2306,15 @@ def register_lakeflow_source(spark):
             max_pages = self._parse_int(
                 table_options.get("max_pages"), DEFAULT_MAX_PAGES, minimum=1
             )
+            # This endpoint rejects per_page > 60 outright (see
+            # COMPANIES_LIST_MAX_PER_PAGE); the connector's global default is 150.
+            per_page = min(self._per_page, COMPANIES_LIST_MAX_PER_PAGE)
             page = 1
             while page <= max_pages:
                 body = self._request(
                     "POST",
                     COMPANIES_LIST_PATH,
-                    json_body={"page": page, "per_page": self._per_page},
+                    json_body={"page": page, "per_page": per_page},
                 )
                 batch = body.get("data") or []
                 yield from batch

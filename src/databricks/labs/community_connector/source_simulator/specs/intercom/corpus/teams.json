@@ -1,81 +1,181 @@
 [
   {
-    "type": "alpha-652",
-    "id": "lima-131-pk0",
-    "name": "juliet-190",
-    "admin_ids": [],
-    "admin_priority_level": {
-      "primary_admin_ids": [
-        66355
-      ],
-      "secondary_admin_ids": []
-    },
-    "assignment_limit": 11713,
-    "distribution_method": "papa-352"
-  },
-  {
-    "type": "tango-647",
-    "id": "echo-231-pk1",
-    "name": "whiskey-957",
+    "type": "team",
+    "id": "9872761",
+    "name": "sample-25a70409",
     "admin_ids": [
-      33229,
-      30511
+      10432660,
+      10432813,
+      10558853,
+      10560955,
+      10912008,
+      10558839,
+      10912468,
+      10881488
     ],
-    "admin_priority_level": {
-      "primary_admin_ids": [],
-      "secondary_admin_ids": [
-        33548
-      ]
-    },
-    "assignment_limit": 9435,
-    "distribution_method": "victor-793"
+    "distribution_method": "manual"
   },
   {
-    "type": "golf-685",
-    "id": "india-90-pk2",
-    "name": "uniform-544",
-    "admin_ids": [],
-    "admin_priority_level": {
-      "primary_admin_ids": [
-        54579
-      ],
-      "secondary_admin_ids": []
-    },
-    "assignment_limit": 85999,
-    "distribution_method": "zulu-220"
-  },
-  {
-    "type": "echo-740",
-    "id": "quebec-9-pk3",
-    "name": "whiskey-392",
+    "type": "team",
+    "id": "10488189",
+    "name": "sample-a05a092a",
     "admin_ids": [
-      66906
+      10496331,
+      10558803,
+      10558816,
+      10715386,
+      10560955,
+      10432813,
+      10558853,
+      10912008
     ],
-    "admin_priority_level": {
-      "primary_admin_ids": [
-        19830,
-        34133
-      ],
-      "secondary_admin_ids": []
-    },
-    "assignment_limit": 64806,
-    "distribution_method": "tango-277"
+    "distribution_method": "manual"
   },
   {
-    "type": "kilo-808",
-    "id": "hotel-42-pk4",
-    "name": "lima-369",
+    "type": "team",
+    "id": "10488192",
+    "name": "sample-b9bcd28a",
     "admin_ids": [
-      17523,
-      15182
+      10439741,
+      9900809,
+      10558614,
+      10565028,
+      10715409,
+      10438767,
+      10564556,
+      10558794,
+      10805201,
+      10812318,
+      10560955,
+      10432813,
+      10558853,
+      10912008,
+      10881488,
+      10564552
     ],
-    "admin_priority_level": {
-      "primary_admin_ids": [],
-      "secondary_admin_ids": [
-        18681
-      ]
-    },
-    "assignment_limit": 81378,
-    "distribution_method": "quebec-180"
+    "distribution_method": "manual"
+  },
+  {
+    "type": "team",
+    "id": "10488199",
+    "name": "sample-f08fe5f7",
+    "admin_ids": [
+      9900809,
+      10432660,
+      10558614,
+      10438767,
+      10647217,
+      10564556,
+      10560955,
+      10432813,
+      10558853,
+      10912008
+    ],
+    "distribution_method": "manual"
+  },
+  {
+    "type": "team",
+    "id": "10488223",
+    "name": "sample-2477b331",
+    "admin_ids": [
+      9698542,
+      10559917,
+      10559405,
+      10559300,
+      10559685,
+      10558628,
+      10713975,
+      10560955,
+      10432813,
+      10558853,
+      10912008
+    ],
+    "distribution_method": "manual"
+  },
+  {
+    "type": "team",
+    "id": "10488226",
+    "name": "sample-a6f3293c",
+    "admin_ids": [
+      10438485,
+      10558784,
+      10567386,
+      10647217,
+      10652199,
+      10782721,
+      10560955,
+      10432813,
+      10558853,
+      10912008
+    ],
+    "distribution_method": "manual"
+  },
+  {
+    "type": "team",
+    "id": "10488233",
+    "name": "sample-98f1c23f",
+    "admin_ids": [
+      10439161
+    ],
+    "distribution_method": "round_robin"
+  },
+  {
+    "type": "team",
+    "id": "10566784",
+    "name": "sample-8266d5fd",
+    "admin_ids": [
+      10558946,
+      10558783,
+      10565334,
+      10558637,
+      10565697,
+      10566878
+    ],
+    "distribution_method": "manual"
+  },
+  {
+    "type": "team",
+    "id": "10566817",
+    "name": "sample-92d7b16e",
+    "admin_ids": [
+      10559178,
+      10439741,
+      10715409,
+      10558784,
+      10438767,
+      9900809,
+      10558614,
+      10647217,
+      10564556,
+      10805201,
+      10560955,
+      10432813,
+      10558853,
+      10912008
+    ],
+    "distribution_method": "manual"
+  },
+  {
+    "type": "team",
+    "id": "10566819",
+    "name": "sample-90212145",
+    "admin_ids": [
+      10558788,
+      10558784,
+      10588096,
+      10647217,
+      10715409,
+      9900809,
+      10558614,
+      10438767,
+      10564556,
+      10560955,
+      10432813,
+      10558853,
+      10912008,
+      10652199,
+      11037024
+    ],
+    "distribution_method": "manual"
   }
 ]

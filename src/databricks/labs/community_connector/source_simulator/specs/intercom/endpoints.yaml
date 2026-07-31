@@ -110,24 +110,40 @@ endpoints:
 
   # MUST precede /conversations/{conversation_id}: the first matching spec
   # wins, and the placeholder pattern would otherwise swallow "deleted".
-  # Serving conversation records here is deliberate — the connector only
-  # reads their ``id`` and emits a tombstone per id.
+  #
+  # This feed has its own corpus rather than reusing ``conversations``: a
+  # tombstone is not a conversation. Live rows carry only
+  # ``{type, id, metrics_retained, deleted_at}``, and mixing them into the
+  # conversations corpus would corrupt every other conversation endpoint.
+  #
+  # ``per_page`` is capped at 60 here, not the global 150 — the live API
+  # silently clamps rather than erroring, which is what made the
+  # connector's old "short page means last page" terminator lose data.
   - path: "/conversations/deleted"
     method: GET
-    corpus: conversations
+    corpus: conversations_deleted
     response:
       pagination_style: page_number
       wrapper:
-        records_key: data
+        records_key: conversations
         extras:
-          type: conversation.deleted.list
+          type: conversations.list
+          total_count: 1
+          pages: {type: pages, page: 1, per_page: 60, total_pages: 1, next: null}
     params:
       page: {role: page}
-      per_page: {role: per_page, default: 20, max: 150}
+      per_page: {role: per_page, default: 20, max: 60}
       order: {role: ignore}
 
   # conversation_parts has no endpoint of its own: the connector re-reads
   # each conversation's detail payload and flattens the nested array.
+  #
+  # ``ignore_extra_keys`` because the live payload is a whole conversation
+  # (~30 top-level keys: state, tags, statistics, ai_agent, channel, ...)
+  # and the connector reads exactly one path out of it,
+  # ``conversation_parts.conversation_parts[]``. Mirroring the other 30 keys
+  # here would model fields no code reads, so the validator is told to diff
+  # the records rather than the envelope.
   - path: "/conversations/{conversation_id}"
     method: GET
     corpus: conversation_parts
@@ -135,6 +151,7 @@ endpoints:
       pagination_style: none
       wrapper:
         records_key: conversation_parts.conversation_parts
+        ignore_extra_keys: true
         extras:
           type: conversation_part.list
     params:

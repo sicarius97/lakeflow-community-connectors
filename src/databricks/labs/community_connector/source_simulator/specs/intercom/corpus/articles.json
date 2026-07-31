@@ -1,318 +1,342 @@
 [
   {
-    "type": "zulu-186",
-    "id": "bravo-98-pk0",
-    "workspace_id": "papa-962",
-    "title": "uniform-408",
-    "description": "xray-124",
-    "body": "lima-356",
-    "body_markdown": "xray-698",
-    "author_id": 24629,
-    "state": "foxtrot-371",
-    "created_at": 39413,
-    "updated_at": 1704067200,
-    "has_unpublished_changes": true,
-    "draft_updated_at": 93596,
-    "url": "golf-933",
-    "parent_id": 17132,
-    "parent_ids": [],
-    "parent_type": "zulu-305",
-    "ai_chatbot_availability": true,
-    "ai_copilot_availability": true,
-    "ai_sales_agent_availability": false,
-    "created_by_id": 26655,
-    "updated_by_id": 48040,
-    "exclude_from_article_suggestions": true,
-    "help_center_audience": "zulu-588",
-    "scheduled_publish_at": 35071,
-    "scheduled_unpublish_at": 85101,
-    "default_locale": "papa-917",
-    "translated_content": {},
-    "tags": {
-      "type": "juliet-964",
-      "data": [
-        {
-          "type": "india-673",
-          "id": "bravo-156",
-          "url": "romeo-794"
-        },
-        {
-          "type": "india-659",
-          "id": "mike-181",
-          "url": "hotel-955"
-        }
-      ],
-      "total_count": 86224,
-      "has_more": true,
-      "url": "uniform-557"
-    },
-    "statistics": {
-      "type": "sierra-394",
-      "views": 57508,
-      "conversions": 63608,
-      "reactions": 29634,
-      "happy_reaction_percentage": 193.37,
-      "neutral_reaction_percentage": 999.8,
-      "sad_reaction_percentage": 676.97
-    }
-  },
-  {
-    "type": "november-895",
-    "id": "quebec-9-pk1",
-    "workspace_id": "quebec-424",
-    "title": "echo-190",
-    "description": "lima-280",
-    "body": "oscar-503",
-    "body_markdown": "yankee-108",
-    "author_id": 38401,
-    "state": "papa-696",
-    "created_at": 54559,
-    "updated_at": 1704070800,
-    "has_unpublished_changes": true,
-    "draft_updated_at": 87996,
-    "url": "hotel-619",
-    "parent_id": 13228,
-    "parent_ids": [],
-    "parent_type": "quebec-356",
-    "ai_chatbot_availability": false,
-    "ai_copilot_availability": true,
-    "ai_sales_agent_availability": true,
-    "created_by_id": 69571,
-    "updated_by_id": 3903,
-    "exclude_from_article_suggestions": false,
-    "help_center_audience": "lima-545",
-    "scheduled_publish_at": 62398,
-    "scheduled_unpublish_at": 13574,
-    "default_locale": "romeo-311",
-    "translated_content": {
-      "key_0": {
-        "type": "charlie-609",
-        "title": "tango-248",
-        "description": "india-808",
-        "body": "mike-310",
-        "author_id": 27237,
-        "state": "romeo-748",
-        "created_at": 23519,
-        "updated_at": 27448,
-        "url": "tango-585"
-      }
-    },
-    "tags": {
-      "type": "quebec-203",
-      "data": [
-        {
-          "type": "papa-670",
-          "id": "mike-863",
-          "url": "bravo-258"
-        }
-      ],
-      "total_count": 93968,
-      "has_more": false,
-      "url": "xray-779"
-    },
-    "statistics": {
-      "type": "bravo-324",
-      "views": 48666,
-      "conversions": 85383,
-      "reactions": 15182,
-      "happy_reaction_percentage": 34.01,
-      "neutral_reaction_percentage": 17.15,
-      "sad_reaction_percentage": 507.96
-    }
-  },
-  {
-    "type": "uniform-457",
-    "id": "tango-82-pk2",
-    "workspace_id": "golf-251",
-    "title": "golf-517",
-    "description": "november-713",
-    "body": "alpha-522",
-    "body_markdown": "juliet-741",
-    "author_id": 9494,
-    "state": "delta-826",
-    "created_at": 8386,
-    "updated_at": 1704074400,
-    "has_unpublished_changes": false,
-    "draft_updated_at": 33705,
-    "url": "kilo-644",
-    "parent_id": 13023,
-    "parent_ids": [],
-    "parent_type": "yankee-247",
-    "ai_chatbot_availability": true,
-    "ai_copilot_availability": true,
-    "ai_sales_agent_availability": false,
-    "created_by_id": 51586,
-    "updated_by_id": 3503,
-    "exclude_from_article_suggestions": false,
-    "help_center_audience": "tango-194",
-    "scheduled_publish_at": 55039,
-    "scheduled_unpublish_at": 63081,
-    "default_locale": "romeo-386",
-    "translated_content": {
-      "key_0": {
-        "type": "papa-956",
-        "title": "romeo-505",
-        "description": "charlie-359",
-        "body": "echo-649",
-        "author_id": 15548,
-        "state": "lima-270",
-        "created_at": 38290,
-        "updated_at": 80505,
-        "url": "victor-718"
-      }
-    },
-    "tags": {
-      "type": "tango-350",
-      "data": [
-        {
-          "type": "yankee-258",
-          "id": "quebec-756",
-          "url": "november-717"
-        }
-      ],
-      "total_count": 49497,
-      "has_more": true,
-      "url": "mike-463"
-    },
-    "statistics": {
-      "type": "yankee-919",
-      "views": 12577,
-      "conversions": 72604,
-      "reactions": 67045,
-      "happy_reaction_percentage": 126.61,
-      "neutral_reaction_percentage": 154.22,
-      "sad_reaction_percentage": 428.93
-    }
-  },
-  {
-    "type": "xray-435",
-    "id": "xray-227-pk3",
-    "workspace_id": "mike-512",
-    "title": "lima-359",
-    "description": "lima-345",
-    "body": "echo-819",
-    "body_markdown": "kilo-368",
-    "author_id": 95767,
-    "state": "lima-250",
-    "created_at": 15881,
-    "updated_at": 1704078000,
-    "has_unpublished_changes": true,
-    "draft_updated_at": 40238,
-    "url": "yankee-904",
-    "parent_id": 54547,
-    "parent_ids": [],
-    "parent_type": "kilo-937",
-    "ai_chatbot_availability": true,
-    "ai_copilot_availability": false,
-    "ai_sales_agent_availability": true,
-    "created_by_id": 96060,
-    "updated_by_id": 92373,
-    "exclude_from_article_suggestions": false,
-    "help_center_audience": "charlie-652",
-    "scheduled_publish_at": 13778,
-    "scheduled_unpublish_at": 77029,
-    "default_locale": "lima-951",
-    "translated_content": {
-      "key_0": {
-        "type": "whiskey-334",
-        "title": "tango-544",
-        "description": "uniform-642",
-        "body": "victor-993",
-        "author_id": 43156,
-        "state": "tango-906",
-        "created_at": 66274,
-        "updated_at": 52586,
-        "url": "sierra-775"
-      }
-    },
-    "tags": {
-      "type": "yankee-283",
-      "data": [
-        {
-          "type": "hotel-398",
-          "id": "zulu-473",
-          "url": "mike-895"
-        }
-      ],
-      "total_count": 2227,
-      "has_more": false,
-      "url": "echo-377"
-    },
-    "statistics": {
-      "type": "xray-696",
-      "views": 94857,
-      "conversions": 45758,
-      "reactions": 50496,
-      "happy_reaction_percentage": 565.81,
-      "neutral_reaction_percentage": 743.93,
-      "sad_reaction_percentage": 281.56
-    }
-  },
-  {
-    "type": "kilo-209",
-    "id": "bravo-78-pk4",
-    "workspace_id": "zulu-167",
-    "title": "juliet-158",
-    "description": "bravo-248",
-    "body": "xray-218",
-    "body_markdown": "romeo-309",
-    "author_id": 87869,
-    "state": "uniform-281",
-    "created_at": 19707,
-    "updated_at": 1704081600,
-    "has_unpublished_changes": true,
-    "draft_updated_at": 28833,
-    "url": "november-313",
-    "parent_id": 79079,
+    "id": "15141921",
+    "type": "article",
+    "workspace_id": "sample-7f65b858",
     "parent_ids": [
-      17626,
-      64107
+      19636408
     ],
-    "parent_type": "india-259",
-    "ai_chatbot_availability": false,
-    "ai_copilot_availability": false,
-    "ai_sales_agent_availability": true,
-    "created_by_id": 48231,
-    "updated_by_id": 53008,
-    "exclude_from_article_suggestions": false,
-    "help_center_audience": "hotel-404",
-    "scheduled_publish_at": 33855,
-    "scheduled_unpublish_at": 67168,
-    "default_locale": "mike-461",
-    "translated_content": {
-      "key_0": {
-        "type": "romeo-514",
-        "title": "tango-171",
-        "description": "bravo-659",
-        "body": "oscar-278",
-        "author_id": 15167,
-        "state": "kilo-299",
-        "created_at": 49021,
-        "updated_at": 48291,
-        "url": "oscar-635"
-      }
-    },
     "tags": {
-      "type": "sierra-199",
-      "data": [
-        {
-          "type": "whiskey-556",
-          "id": "foxtrot-132",
-          "url": "india-106"
-        }
-      ],
-      "total_count": 37962,
-      "has_more": false,
-      "url": "xray-683"
+      "type": "tag.list",
+      "tags": []
     },
-    "statistics": {
-      "type": "alpha-198",
-      "views": 85781,
-      "conversions": 14298,
-      "reactions": 41618,
-      "happy_reaction_percentage": 248.14,
-      "neutral_reaction_percentage": 817.47,
-      "sad_reaction_percentage": 595.68
-    }
+    "exclude_from_article_suggestions": false,
+    "help_center_audience": "everyone",
+    "scheduled_publish_at": null,
+    "scheduled_unpublish_at": null,
+    "content_id": "17879281",
+    "title": "sample-d2ceeceb",
+    "description": "Sample long-form text cc15aa14. Synthetic replacement for anonymized source content.",
+    "body": "<p class=\"no-margin\">Sample content f3892c69</p>",
+    "body_markdown": "Sample long-form text ed04b76c. Synthetic replacement for anonymized source content.",
+    "author_id": 9698542,
+    "state": "published",
+    "created_at": 1778878365,
+    "updated_at": 1785511418,
+    "url": "https://example.com/f1d46288",
+    "audience_ids": [],
+    "ai_chatbot_availability": true,
+    "ai_copilot_availability": true,
+    "ai_sales_agent_availability": true,
+    "created_by_id": 9698542,
+    "updated_by_id": 9698542,
+    "has_unpublished_changes": false,
+    "draft_updated_at": null
+  },
+  {
+    "id": "15141943",
+    "type": "article",
+    "workspace_id": "sample-7f65b858",
+    "parent_ids": [
+      19636393
+    ],
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "exclude_from_article_suggestions": false,
+    "help_center_audience": "everyone",
+    "scheduled_publish_at": null,
+    "scheduled_unpublish_at": null,
+    "content_id": "17879306",
+    "title": "sample-dbb2f53d",
+    "description": "Sample long-form text a0658cba. Synthetic replacement for anonymized source content.",
+    "body": "<p class=\"no-margin\">Sample content 040ef11b</p>",
+    "body_markdown": "Sample long-form text a4efc3af. Synthetic replacement for anonymized source content.",
+    "author_id": 9698542,
+    "state": "published",
+    "created_at": 1778878412,
+    "updated_at": 1785511348,
+    "url": "https://example.com/4bb37039",
+    "audience_ids": [],
+    "ai_chatbot_availability": true,
+    "ai_copilot_availability": true,
+    "ai_sales_agent_availability": true,
+    "created_by_id": 9698542,
+    "updated_by_id": 9698542,
+    "has_unpublished_changes": false,
+    "draft_updated_at": null
+  },
+  {
+    "id": "15141946",
+    "type": "article",
+    "workspace_id": "sample-7f65b858",
+    "parent_ids": [
+      19636393
+    ],
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "exclude_from_article_suggestions": false,
+    "help_center_audience": "everyone",
+    "scheduled_publish_at": null,
+    "scheduled_unpublish_at": null,
+    "content_id": "17879311",
+    "title": "sample-4228152d",
+    "description": "Sample long-form text e11bd7b4. Synthetic replacement for anonymized source content.",
+    "body": "<p class=\"no-margin\">Sample content d71b9424</p>",
+    "body_markdown": "Sample long-form text 19bda67f. Synthetic replacement for anonymized source content.",
+    "author_id": 9698542,
+    "state": "published",
+    "created_at": 1778878413,
+    "updated_at": 1785511341,
+    "url": "https://example.com/0f6ee5a8",
+    "audience_ids": [],
+    "ai_chatbot_availability": true,
+    "ai_copilot_availability": true,
+    "ai_sales_agent_availability": true,
+    "created_by_id": 9698542,
+    "updated_by_id": 9698542,
+    "has_unpublished_changes": false,
+    "draft_updated_at": null
+  },
+  {
+    "id": "15141947",
+    "type": "article",
+    "workspace_id": "sample-7f65b858",
+    "parent_ids": [
+      19636393
+    ],
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "exclude_from_article_suggestions": false,
+    "help_center_audience": "everyone",
+    "scheduled_publish_at": null,
+    "scheduled_unpublish_at": null,
+    "content_id": "17879312",
+    "title": "sample-717374d3",
+    "description": "Sample long-form text ba74f552. Synthetic replacement for anonymized source content.",
+    "body": "<p class=\"no-margin\">Sample content 6f168a5a</p>",
+    "body_markdown": "Sample long-form text 5b39ea87. Synthetic replacement for anonymized source content.",
+    "author_id": 9698542,
+    "state": "published",
+    "created_at": 1778878415,
+    "updated_at": 1785511335,
+    "url": "https://example.com/c32ab460",
+    "audience_ids": [],
+    "ai_chatbot_availability": true,
+    "ai_copilot_availability": true,
+    "ai_sales_agent_availability": true,
+    "created_by_id": 9698542,
+    "updated_by_id": 9698542,
+    "has_unpublished_changes": false,
+    "draft_updated_at": null
+  },
+  {
+    "id": "15141948",
+    "type": "article",
+    "workspace_id": "sample-7f65b858",
+    "parent_ids": [
+      19636393
+    ],
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "exclude_from_article_suggestions": false,
+    "help_center_audience": "everyone",
+    "scheduled_publish_at": null,
+    "scheduled_unpublish_at": null,
+    "content_id": "17879313",
+    "title": "sample-f19ee04e",
+    "description": "Sample long-form text cc2457d1. Synthetic replacement for anonymized source content.",
+    "body": "<p class=\"no-margin\">Sample content d8dc8c43</p>",
+    "body_markdown": "Sample long-form text 41cfb98c. Synthetic replacement for anonymized source content.",
+    "author_id": 9698542,
+    "state": "published",
+    "created_at": 1778878416,
+    "updated_at": 1785511329,
+    "url": "https://example.com/56a0c5ae",
+    "audience_ids": [],
+    "ai_chatbot_availability": true,
+    "ai_copilot_availability": true,
+    "ai_sales_agent_availability": true,
+    "created_by_id": 9698542,
+    "updated_by_id": 9698542,
+    "has_unpublished_changes": false,
+    "draft_updated_at": null
+  },
+  {
+    "id": "15141949",
+    "type": "article",
+    "workspace_id": "sample-7f65b858",
+    "parent_ids": [
+      19636393
+    ],
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "exclude_from_article_suggestions": false,
+    "help_center_audience": "everyone",
+    "scheduled_publish_at": null,
+    "scheduled_unpublish_at": null,
+    "content_id": "17879314",
+    "title": "sample-3ef6e033",
+    "description": "Sample long-form text ad264c91. Synthetic replacement for anonymized source content.",
+    "body": "<p class=\"no-margin\">Sample content 9c32803e</p>",
+    "body_markdown": "Sample long-form text ac97a7e0. Synthetic replacement for anonymized source content.",
+    "author_id": 9698542,
+    "state": "published",
+    "created_at": 1778878417,
+    "updated_at": 1785511323,
+    "url": "https://example.com/e03c78fe",
+    "audience_ids": [],
+    "ai_chatbot_availability": true,
+    "ai_copilot_availability": true,
+    "ai_sales_agent_availability": true,
+    "created_by_id": 9698542,
+    "updated_by_id": 9698542,
+    "has_unpublished_changes": false,
+    "draft_updated_at": null
+  },
+  {
+    "id": "15141950",
+    "type": "article",
+    "workspace_id": "sample-7f65b858",
+    "parent_ids": [
+      19636393
+    ],
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "exclude_from_article_suggestions": false,
+    "help_center_audience": "everyone",
+    "scheduled_publish_at": null,
+    "scheduled_unpublish_at": null,
+    "content_id": "17879315",
+    "title": "sample-cf69c960",
+    "description": "Sample long-form text 6a0878d3. Synthetic replacement for anonymized source content.",
+    "body": "<p class=\"no-margin\">Sample content bbc3aa04</p>",
+    "body_markdown": "Sample long-form text 2a51051d. Synthetic replacement for anonymized source content.",
+    "author_id": 9698542,
+    "state": "published",
+    "created_at": 1778878418,
+    "updated_at": 1785511318,
+    "url": "https://example.com/5fd170b3",
+    "audience_ids": [],
+    "ai_chatbot_availability": true,
+    "ai_copilot_availability": true,
+    "ai_sales_agent_availability": true,
+    "created_by_id": 9698542,
+    "updated_by_id": 9698542,
+    "has_unpublished_changes": false,
+    "draft_updated_at": null
+  },
+  {
+    "id": "15140749",
+    "type": "article",
+    "workspace_id": "sample-7f65b858",
+    "parent_ids": [
+      19636392
+    ],
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "exclude_from_article_suggestions": false,
+    "help_center_audience": "everyone",
+    "scheduled_publish_at": null,
+    "scheduled_unpublish_at": null,
+    "content_id": "17878040",
+    "title": "sample-bbdc24c5",
+    "description": "Sample long-form text c5dcd75a. Synthetic replacement for anonymized source content.",
+    "body": "<p class=\"no-margin\">Sample content 960dd686</p>",
+    "body_markdown": "Sample long-form text 033d1d9c. Synthetic replacement for anonymized source content.",
+    "author_id": 9698542,
+    "state": "published",
+    "created_at": 1778876744,
+    "updated_at": 1785511314,
+    "url": "https://example.com/9f5ecd97",
+    "audience_ids": [],
+    "ai_chatbot_availability": true,
+    "ai_copilot_availability": true,
+    "ai_sales_agent_availability": true,
+    "created_by_id": 9698542,
+    "updated_by_id": 9698542,
+    "has_unpublished_changes": false,
+    "draft_updated_at": null
+  },
+  {
+    "id": "15141951",
+    "type": "article",
+    "workspace_id": "sample-7f65b858",
+    "parent_ids": [
+      19636393
+    ],
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "exclude_from_article_suggestions": false,
+    "help_center_audience": "everyone",
+    "scheduled_publish_at": null,
+    "scheduled_unpublish_at": null,
+    "content_id": "17879316",
+    "title": "sample-e1e11690",
+    "description": "Sample long-form text d7d26a95. Synthetic replacement for anonymized source content.",
+    "body": "<p class=\"no-margin\">Sample content f855ab61</p>",
+    "body_markdown": "Sample long-form text 79a14050. Synthetic replacement for anonymized source content.",
+    "author_id": 9698542,
+    "state": "published",
+    "created_at": 1778878419,
+    "updated_at": 1785511312,
+    "url": "https://example.com/8ddd49f1",
+    "audience_ids": [],
+    "ai_chatbot_availability": true,
+    "ai_copilot_availability": true,
+    "ai_sales_agent_availability": true,
+    "created_by_id": 9698542,
+    "updated_by_id": 9698542,
+    "has_unpublished_changes": false,
+    "draft_updated_at": null
+  },
+  {
+    "id": "15141953",
+    "type": "article",
+    "workspace_id": "sample-7f65b858",
+    "parent_ids": [
+      19636413
+    ],
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "exclude_from_article_suggestions": false,
+    "help_center_audience": "everyone",
+    "scheduled_publish_at": null,
+    "scheduled_unpublish_at": null,
+    "content_id": "17879318",
+    "title": "sample-00c0f89d",
+    "description": "Sample long-form text a5935dfa. Synthetic replacement for anonymized source content.",
+    "body": "<p class=\"no-margin\">Sample content 63280e70</p>",
+    "body_markdown": "Sample long-form text 2c19d224. Synthetic replacement for anonymized source content.",
+    "author_id": 9698542,
+    "state": "published",
+    "created_at": 1778878422,
+    "updated_at": 1785511258,
+    "url": "https://example.com/17ef8631",
+    "audience_ids": [],
+    "ai_chatbot_availability": true,
+    "ai_copilot_availability": true,
+    "ai_sales_agent_availability": true,
+    "created_by_id": 9698542,
+    "updated_by_id": 9698542,
+    "has_unpublished_changes": false,
+    "draft_updated_at": null
   }
 ]

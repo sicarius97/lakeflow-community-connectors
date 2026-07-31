@@ -57,6 +57,14 @@ DEFAULT_REGION = "us"
 #: differ per endpoint (15/20/50), so the connector always sets it explicitly.
 MAX_PER_PAGE = 150
 
+#: ``POST /companies/list`` is the one endpoint that does **not** honour the
+#: global 150 cap: anything above 60 is rejected with
+#: ``400 parameter_invalid / "Per Page is too big"`` (confirmed live —
+#: ``per_page=60`` succeeds, ``61`` fails). The connector clamps this
+#: endpoint's page size separately so the workspace-wide ``per_page`` option
+#: can still be 150 for everything else.
+COMPANIES_LIST_MAX_PER_PAGE = 60
+
 #: Hard stop on pagination loops. Guards against an API that keeps handing
 #: back a next-cursor (or a stand-in that ignores our paging parameters).
 DEFAULT_MAX_PAGES = 500
@@ -199,9 +207,18 @@ TABLE_METADATA = {
         "cursor_field": "updated_at",
         "ingestion_type": "cdc",
     },
-    # id is only unique within a model, hence the composite key.
+    # Keyed on ``full_name``, not ``id``: Intercom returns **no id at all**
+    # for its built-in (non-custom) attributes — only customer-defined CDAs
+    # get one. Live validation against a real workspace returned 18 rows of
+    # which every single one was standard, so a ``(model, id)`` key
+    # collapsed all of them onto two tuples, ``(contact, null)`` and
+    # ``(company, null)``, and a merge would have kept one row per model and
+    # dropped the rest. ``full_name`` is present on both standard and custom
+    # attributes and is unique within a model (it is the dotted path for
+    # nested CDAs), so ``(model, full_name)`` is the key that actually
+    # identifies a row.
     "data_attributes": {
-        "primary_keys": ["model", "id"],
+        "primary_keys": ["model", "full_name"],
         "ingestion_type": "snapshot",
     },
     "tickets": {
@@ -891,10 +908,11 @@ _HELP_CENTER_COLLECTIONS_SCHEMA = StructType(
 _DATA_ATTRIBUTES_SCHEMA = StructType(
     [
         StructField("type", StringType()),
-        # Only populated for custom attributes (CDAs).
+        # Only populated for custom attributes (CDAs) — standard attributes
+        # carry no id, which is why it is not part of the primary key.
         StructField("id", LongType()),
         # Injected/normalised by the connector from the request's `model`
-        # parameter so the composite (model, id) key is well-defined.
+        # parameter so the composite (model, full_name) key is well-defined.
         StructField("model", StringType()),
         StructField("name", StringType()),
         StructField("full_name", StringType()),

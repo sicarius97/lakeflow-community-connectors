@@ -1,365 +1,2141 @@
 [
   {
-    "type": "alpha-838",
-    "id": "lima-501-pk0",
-    "company_id": "oscar-376",
-    "name": "charlie-527",
-    "app_id": "echo-425",
-    "plan": {
-      "type": "zulu-666",
-      "id": "tango-405",
-      "name": "xray-814"
-    },
-    "remote_created_at": 71415,
-    "created_at": 22338,
-    "updated_at": 1704067200,
-    "last_request_at": 75751,
-    "size": 42459,
-    "website": "oscar-308",
-    "industry": "papa-513",
-    "monthly_spend": 82806,
-    "session_count": 68900,
-    "user_count": 56442,
-    "custom_attributes": {
-      "key_0": "november-192",
-      "key_1": "quebec-417"
-    },
+    "type": "company",
+    "company_id": "5416",
+    "id": "6a05fbd72ee6c09e4f0324ac",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-31d782af",
+    "created_at": 1778777047,
+    "updated_at": 1785526639,
+    "last_request_at": 1785526639,
+    "monthly_spend": 0,
+    "session_count": 695,
+    "user_count": 133,
     "tags": {
-      "type": "zulu-550",
-      "tags": [
-        {
-          "type": "foxtrot-429",
-          "id": "echo-493",
-          "name": "oscar-543",
-          "applied_at": 1210,
-          "applied_by": {
-            "type": "november-463",
-            "id": "alpha-744",
-            "url": "uniform-867"
-          }
-        }
-      ],
-      "total_count": 84276,
-      "has_more": false,
-      "url": "romeo-458"
+      "type": "tag.list",
+      "tags": []
     },
     "segments": {
-      "type": "echo-413",
-      "segments": [],
-      "total_count": 47343,
-      "has_more": false,
-      "url": "november-715"
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-674a8f2c",
+      "attr_9734af08": "2700",
+      "attr_93a91337": "6180991",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-1ce6d903",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1692282540,
+      "attr_c5cff15b": "sample-0b6249ab",
+      "attr_04183653": "5069647",
+      "attr_10093f05": "+15550102198",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-7732564e",
+      "attr_17c294b0": "sample-0746f2c6",
+      "attr_5835f9e9": "sample-94bbe85d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-42706b1f",
+      "attr_0802e449": true,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": true
     },
     "notes": {
-      "type": "sierra-349",
-      "notes": [
-        {
-          "type": "sierra-485",
-          "id": "juliet-211",
-          "url": "echo-577"
-        },
-        {
-          "type": "victor-391",
-          "id": "tango-852",
-          "url": "romeo-317"
-        }
-      ],
-      "total_count": 32252,
-      "has_more": true,
-      "url": "tango-837"
+      "type": "note.list",
+      "data": [],
+      "url": "/path/28c12a43",
+      "total_count": 0,
+      "has_more": false
     }
   },
   {
-    "type": "whiskey-239",
-    "id": "romeo-77-pk1",
-    "company_id": "delta-808",
-    "name": "mike-165",
-    "app_id": "xray-240",
-    "plan": {
-      "type": "echo-598",
-      "id": "juliet-438",
-      "name": "zulu-878"
-    },
-    "remote_created_at": 84988,
-    "created_at": 53593,
-    "updated_at": 1704070800,
-    "last_request_at": 23035,
-    "size": 2986,
-    "website": "romeo-614",
-    "industry": "foxtrot-734",
-    "monthly_spend": 28959,
-    "session_count": 95924,
-    "user_count": 79950,
-    "custom_attributes": {},
+    "type": "company",
+    "company_id": "29034",
+    "id": "6a05fd8be880a148894d3d43",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-2b71bf8a",
+    "created_at": 1778777483,
+    "updated_at": 1785523499,
+    "last_request_at": 1785523499,
+    "monthly_spend": 0,
+    "session_count": 13,
+    "user_count": 9,
     "tags": {
-      "type": "india-273",
-      "tags": [
-        {
-          "type": "bravo-867",
-          "id": "tango-880",
-          "name": "november-692",
-          "applied_at": 15736,
-          "applied_by": {
-            "type": "india-790",
-            "id": "xray-793",
-            "url": "golf-600"
-          }
-        },
-        {
-          "type": "romeo-280",
-          "id": "zulu-200",
-          "name": "yankee-141",
-          "applied_at": 99135,
-          "applied_by": {
-            "type": "xray-441",
-            "id": "november-429",
-            "url": "november-211"
-          }
-        }
-      ],
-      "total_count": 42812,
-      "has_more": true,
-      "url": "kilo-659"
+      "type": "tag.list",
+      "tags": []
     },
     "segments": {
-      "type": "oscar-195",
-      "segments": [
-        {
-          "type": "november-499",
-          "id": "victor-223",
-          "url": "sierra-777"
-        },
-        {
-          "type": "lima-935",
-          "id": "victor-968",
-          "url": "hotel-957"
-        }
-      ],
-      "total_count": 50527,
-      "has_more": true,
-      "url": "xray-668"
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-867b5e2b",
+      "attr_9734af08": "23930",
+      "attr_93a91337": "23485779",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-8a349947",
+      "attr_c01bc9e7": 27116.64,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1726676040,
+      "attr_c5cff15b": "sample-34ca772b",
+      "attr_10093f05": "4189297333",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-3f6fa07a",
+      "attr_17c294b0": "sample-d1780333",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-42706b1f",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
     },
     "notes": {
-      "type": "charlie-833",
-      "notes": [
-        {
-          "type": "golf-440",
-          "id": "juliet-654",
-          "url": "kilo-695"
-        }
-      ],
-      "total_count": 20464,
-      "has_more": false,
-      "url": "papa-876"
+      "type": "note.list",
+      "data": [],
+      "url": "/path/c7d3a179",
+      "total_count": 0,
+      "has_more": false
     }
   },
   {
-    "type": "mike-952",
-    "id": "foxtrot--pk2",
-    "company_id": "alpha-702",
-    "name": "november-534",
-    "app_id": "bravo-380",
-    "plan": {
-      "type": "golf-524",
-      "id": "quebec-518",
-      "name": "kilo-415"
-    },
-    "remote_created_at": 49998,
-    "created_at": 14098,
-    "updated_at": 1704074400,
-    "last_request_at": 75951,
-    "size": 57085,
-    "website": "lima-547",
-    "industry": "papa-628",
-    "monthly_spend": 36053,
-    "session_count": 94266,
-    "user_count": 22587,
-    "custom_attributes": {
-      "key_0": "delta-899",
-      "key_1": "charlie-410"
-    },
+    "type": "company",
+    "company_id": "0362dfd5-5f9c-40ae-93bb-498d150faa33",
+    "id": "6a287f3857ca23fe04396199",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-1be59bed",
+    "created_at": 1781038904,
+    "updated_at": 1785518723,
+    "last_request_at": 1785518723,
+    "monthly_spend": 0,
+    "session_count": 1,
+    "user_count": 1,
     "tags": {
-      "type": "zulu-304",
-      "tags": [
-        {
-          "type": "uniform-626",
-          "id": "zulu-576",
-          "name": "papa-485",
-          "applied_at": 71825,
-          "applied_by": {
-            "type": "xray-179",
-            "id": "lima-136",
-            "url": "kilo-353"
-          }
-        }
-      ],
-      "total_count": 94260,
-      "has_more": true,
-      "url": "quebec-684"
+      "type": "tag.list",
+      "tags": []
     },
     "segments": {
-      "type": "oscar-914",
-      "segments": [
-        {
-          "type": "delta-176",
-          "id": "yankee-813",
-          "url": "charlie-164"
-        },
-        {
-          "type": "tango-574",
-          "id": "alpha-206",
-          "url": "foxtrot-558"
-        }
-      ],
-      "total_count": 21736,
-      "has_more": true,
-      "url": "alpha-213"
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-1546cc51",
+      "attr_9734af08": "1506",
+      "attr_c5cff15b": "sample-9c41cd5c"
     },
     "notes": {
-      "type": "whiskey-962",
-      "notes": [],
-      "total_count": 7659,
-      "has_more": true,
-      "url": "zulu-200"
+      "type": "note.list",
+      "data": [],
+      "url": "/path/234d7774",
+      "total_count": 0,
+      "has_more": false
     }
   },
   {
-    "type": "romeo-436",
-    "id": "tango-40-pk3",
-    "company_id": "echo-480",
-    "name": "charlie-943",
-    "app_id": "xray-586",
-    "plan": {
-      "type": "kilo-465",
-      "id": "india-786",
-      "name": "delta-329"
-    },
-    "remote_created_at": 78983,
-    "created_at": 40597,
-    "updated_at": 1704078000,
-    "last_request_at": 88218,
-    "size": 56433,
-    "website": "victor-695",
-    "industry": "hotel-682",
-    "monthly_spend": 96407,
-    "session_count": 17879,
-    "user_count": 19452,
-    "custom_attributes": {
-      "key_0": "papa-436",
-      "key_1": "charlie-370"
-    },
+    "type": "company",
+    "company_id": "7374",
+    "id": "6a05fc323ce1caf508bd5ff3",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-298b41b0",
+    "created_at": 1778777138,
+    "updated_at": 1785508116,
+    "last_request_at": 1785508115,
+    "monthly_spend": 0,
+    "session_count": 6,
+    "user_count": 3,
     "tags": {
-      "type": "sierra-180",
-      "tags": [],
-      "total_count": 23296,
-      "has_more": false,
-      "url": "romeo-238"
+      "type": "tag.list",
+      "tags": []
     },
     "segments": {
-      "type": "victor-850",
-      "segments": [
-        {
-          "type": "echo-194",
-          "id": "juliet-112",
-          "url": "kilo-746"
-        },
-        {
-          "type": "zulu-194",
-          "id": "xray-457",
-          "url": "charlie-941"
-        }
-      ],
-      "total_count": 57915,
-      "has_more": false,
-      "url": "yankee-898"
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-eeee311f",
+      "attr_9734af08": "1530",
+      "attr_93a91337": "4244584",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-8a349947",
+      "attr_c01bc9e7": 1059.74,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1718303640,
+      "attr_c5cff15b": "sample-e020d5b3",
+      "attr_04183653": "2802526",
+      "attr_10093f05": "3728011778",
+      "attr_7e89736c": "sample-92d6c45e",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-3f6fa07a",
+      "attr_17c294b0": "sample-d1780333",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-42706b1f",
+      "attr_0802e449": true,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": true
     },
     "notes": {
-      "type": "quebec-145",
-      "notes": [],
-      "total_count": 58058,
-      "has_more": false,
-      "url": "oscar-771"
+      "type": "note.list",
+      "data": [],
+      "url": "/path/fc5569ce",
+      "total_count": 0,
+      "has_more": false
     }
   },
   {
-    "type": "bravo-829",
-    "id": "charlie--pk4",
-    "company_id": "mike-312",
-    "name": "tango-326",
-    "app_id": "juliet-780",
-    "plan": {
-      "type": "tango-208",
-      "id": "papa-131",
-      "name": "delta-946"
-    },
-    "remote_created_at": 49258,
-    "created_at": 46336,
-    "updated_at": 1704081600,
-    "last_request_at": 1867,
-    "size": 3052,
-    "website": "alpha-606",
-    "industry": "zulu-905",
-    "monthly_spend": 75587,
-    "session_count": 13906,
-    "user_count": 53323,
-    "custom_attributes": {
-      "key_0": "sierra-304",
-      "key_1": "foxtrot-620"
-    },
+    "type": "company",
+    "company_id": "bvlWZ50xQgRmGx9spcjmA0xKBrZEWXm6",
+    "id": "6a287ea708798d555e553e26",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-2e66fdbc",
+    "created_at": 1781038759,
+    "updated_at": 1785506195,
+    "last_request_at": 1785506195,
+    "monthly_spend": 0,
+    "session_count": 39,
+    "user_count": 2,
     "tags": {
-      "type": "sierra-713",
-      "tags": [
-        {
-          "type": "foxtrot-198",
-          "id": "victor-697",
-          "name": "charlie-436",
-          "applied_at": 60305,
-          "applied_by": {
-            "type": "quebec-677",
-            "id": "uniform-332",
-            "url": "foxtrot-786"
-          }
-        },
-        {
-          "type": "sierra-763",
-          "id": "xray-875",
-          "name": "golf-956",
-          "applied_at": 5650,
-          "applied_by": {
-            "type": "sierra-175",
-            "id": "victor-686",
-            "url": "golf-286"
-          }
-        }
-      ],
-      "total_count": 25645,
-      "has_more": true,
-      "url": "november-252"
+      "type": "tag.list",
+      "tags": []
     },
     "segments": {
-      "type": "november-436",
-      "segments": [
-        {
-          "type": "xray-153",
-          "id": "kilo-145",
-          "url": "uniform-966"
-        },
-        {
-          "type": "zulu-320",
-          "id": "yankee-388",
-          "url": "india-170"
-        }
-      ],
-      "total_count": 77192,
-      "has_more": false,
-      "url": "foxtrot-987"
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-8b31bd3c"
     },
     "notes": {
-      "type": "bravo-207",
-      "notes": [],
-      "total_count": 48599,
-      "has_more": true,
-      "url": "whiskey-619"
+      "type": "note.list",
+      "data": [],
+      "url": "/path/d8a11091",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "76878",
+    "id": "6a060012962cbcfe0b5a3728",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-d50ffafa",
+    "created_at": 1778778130,
+    "updated_at": 1785503701,
+    "last_request_at": 1785503701,
+    "monthly_spend": 0,
+    "session_count": 8,
+    "user_count": 5,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-b102ce3f",
+      "attr_9734af08": "6567",
+      "attr_93a91337": "0654934026",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-4c2795f2",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1749675120,
+      "attr_c5cff15b": "sample-4333d9d4",
+      "attr_10093f05": "2710071166",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-427206b2",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-400a3c6b",
+      "attr_0802e449": true,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": true
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/50b3ecaa",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "8711",
+    "id": "6a05fc83e880a146be4d3956",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-0a473f3a",
+    "created_at": 1778777219,
+    "updated_at": 1785476631,
+    "last_request_at": 1785476631,
+    "monthly_spend": 0,
+    "session_count": 7,
+    "user_count": 4,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-29330012",
+      "attr_9734af08": "2330",
+      "attr_93a91337": "3542535",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-83554408",
+      "attr_c806abc2": 25000.0,
+      "attr_c01bc9e7": 31834.47,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1718747760,
+      "attr_c5cff15b": "sample-6bc27813",
+      "attr_04183653": "3250916",
+      "attr_10093f05": "+15550101850",
+      "attr_7e89736c": "sample-e49c9856",
+      "attr_029b7802": "sample-3b1f608d",
+      "attr_bb0a3c63": "sample-dce9cb3b",
+      "attr_17c294b0": "sample-aab43e7c",
+      "attr_5835f9e9": "sample-b06102c3",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-e0d00550",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": false,
+      "attr_8fcfb311": false,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/e5fe63e6",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "7167",
+    "id": "6a05fc1e499d59b210c43c6b",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-6271d43e",
+    "created_at": 1778777118,
+    "updated_at": 1785446710,
+    "last_request_at": 1785446710,
+    "monthly_spend": 0,
+    "session_count": 36,
+    "user_count": 16,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-10a852be",
+      "attr_9734af08": "3094",
+      "attr_93a91337": "4039327",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-8a349947",
+      "attr_c01bc9e7": 1104.87,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1718215260,
+      "attr_c5cff15b": "sample-46f6b9fc",
+      "attr_04183653": "4198802",
+      "attr_10093f05": "3457412627",
+      "attr_7e89736c": "sample-0b2f43b3",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-6b02fa8c",
+      "attr_17c294b0": "sample-d1780333",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-c124da17",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/394c9a03",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "74785",
+    "id": "6a05ff26b9b44d33f1b056e1",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-955a6dfb",
+    "created_at": 1778777894,
+    "updated_at": 1785440358,
+    "last_request_at": 1785440358,
+    "monthly_spend": 0,
+    "session_count": 5,
+    "user_count": 6,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-93986642",
+      "attr_9734af08": "42394",
+      "attr_93a91337": "2497726197",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-1ce6d903",
+      "attr_c806abc2": 15000.0,
+      "attr_c01bc9e7": 4063.48,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1749573960,
+      "attr_c5cff15b": "sample-fee1bb4c",
+      "attr_10093f05": "1539217365",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-3f6fa07a",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-67206821",
+      "attr_0802e449": true,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": true
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/2b902b51",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "9196",
+    "id": "6a05fce1bf6eb065c3b7ff47",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-7061bcce",
+    "created_at": 1778777313,
+    "updated_at": 1785411766,
+    "last_request_at": 1785411766,
+    "monthly_spend": 0,
+    "session_count": 30,
+    "user_count": 39,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-6d1e18ec",
+      "attr_9734af08": "9367",
+      "attr_93a91337": "28286466",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_c806abc2": 500000.0,
+      "attr_c01bc9e7": 98942.44,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1719780900,
+      "attr_c5cff15b": "sample-72cdea29",
+      "attr_04183653": "37148661",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_0802e449": true,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": true
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/7abb7f98",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "2882",
+    "id": "6a05fb8cbf6eb002cb2d3bbc",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-df50d4c1",
+    "created_at": 1778776972,
+    "updated_at": 1784043068,
+    "last_request_at": 1784043068,
+    "monthly_spend": 0,
+    "session_count": 2,
+    "user_count": 8,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-1e4c3ba1",
+      "attr_9734af08": "4006",
+      "attr_93a91337": "sample-6c3e29e9",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-0ac904ab",
+      "attr_c806abc2": 30000.0,
+      "attr_c01bc9e7": -1286.91,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1690817400,
+      "attr_c5cff15b": "sample-75b7d335",
+      "attr_04183653": "sample-269916fe",
+      "attr_10093f05": "3623078787",
+      "attr_7e89736c": "sample-4a262d10",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-427206b2",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-400a3c6b",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/0cea0d9b",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "14738",
+    "id": "6a05fd35fdd1b78d39c0af81",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-0601e00d",
+    "created_at": 1778777397,
+    "updated_at": 1784039593,
+    "last_request_at": 1784039593,
+    "monthly_spend": 0,
+    "session_count": 1,
+    "user_count": 6,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-6624a976",
+      "attr_9734af08": "39713",
+      "attr_93a91337": "10175278",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-4c2795f2",
+      "attr_c01bc9e7": -967.64,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1721336820,
+      "attr_c5cff15b": "sample-af59514a",
+      "attr_04183653": "39859194",
+      "attr_10093f05": "3762485565",
+      "attr_7e89736c": "sample-0b2f43b3",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-6b02fa8c",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-c124da17",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/650c4c9d",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "7892",
+    "id": "6a06020a1f2a8c4b927fa133",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-a3df7967",
+    "created_at": 1778778635,
+    "updated_at": 1783960184,
+    "last_request_at": 1783960184,
+    "monthly_spend": 0,
+    "session_count": 1,
+    "user_count": 3,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-82b8e050",
+      "attr_9734af08": "566274",
+      "attr_93a91337": "2672948",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-593f66a1",
+      "attr_c806abc2": 100000.0,
+      "attr_c01bc9e7": 2604.11,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1718641020,
+      "attr_c5cff15b": "sample-4196c004",
+      "attr_04183653": "4038870",
+      "attr_10093f05": "3652054330",
+      "attr_7e89736c": "sample-c407f7aa",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-6b02fa8c",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-b431704e",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-b3bf418e",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/e2991543",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "16824",
+    "id": "6a05fd4133cac9a5935de34e",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-397b3820",
+    "created_at": 1778777409,
+    "updated_at": 1783957304,
+    "last_request_at": 1783957304,
+    "monthly_spend": 0,
+    "session_count": 3,
+    "user_count": 3,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-85926d6d",
+      "attr_9734af08": "47047",
+      "attr_93a91337": "40563657",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1721874600,
+      "attr_c5cff15b": "sample-023b0579",
+      "attr_04183653": "92458127",
+      "attr_10093f05": "0991324249",
+      "attr_7e89736c": "sample-c407f7aa",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-6b02fa8c",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-b431704e",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-b3bf418e",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/40eaf7b2",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "f10ff6bc-a29a-4627-9666-4f34d44cf7ca",
+    "id": "6a287f1d86d29abf797ed333",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-6f632e6e",
+    "created_at": 1781038877,
+    "updated_at": 1783954238,
+    "last_request_at": 1783954238,
+    "monthly_spend": 0,
+    "session_count": 3,
+    "user_count": 4,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-bfc7db61",
+      "attr_9734af08": "2594",
+      "attr_c5cff15b": "sample-9cd9a2a2"
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/5af748eb",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "23788",
+    "id": "6a05fd6f038fb1363b83e88b",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-5fb71b55",
+    "created_at": 1778777455,
+    "updated_at": 1783951579,
+    "last_request_at": 1783951578,
+    "monthly_spend": 0,
+    "session_count": 1,
+    "user_count": 8,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-32eeb876",
+      "attr_9734af08": "27258",
+      "attr_93a91337": "16889418",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-1ce6d903",
+      "attr_c806abc2": 15000.0,
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1724426820,
+      "attr_c5cff15b": "sample-f9c7f75d",
+      "attr_04183653": "29786230",
+      "attr_10093f05": "0503401643",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-7732564e",
+      "attr_17c294b0": "sample-0746f2c6",
+      "attr_5835f9e9": "sample-94bbe85d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-12842b93",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/87f16268",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "3727",
+    "id": "6a05fbb3e0ee9344a2d41332",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-72c979e8",
+    "created_at": 1778777011,
+    "updated_at": 1783950216,
+    "last_request_at": 1783950216,
+    "monthly_spend": 0,
+    "session_count": 2,
+    "user_count": 3,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-ae6d851b",
+      "attr_9734af08": "2397",
+      "attr_93a91337": "141882",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-d420cdb7",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1690818360,
+      "attr_c5cff15b": "sample-5b27375b",
+      "attr_04183653": "146666",
+      "attr_10093f05": "1828446319",
+      "attr_7e89736c": "sample-4a262d10",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-427206b2",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-400a3c6b",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/a40bd790",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "2742",
+    "id": "6a06027cf6998e9620772cd8",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-bdcc2398",
+    "created_at": 1778778748,
+    "updated_at": 1783948743,
+    "last_request_at": 1783948743,
+    "monthly_spend": 0,
+    "session_count": 1,
+    "user_count": 18,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-9411513f",
+      "attr_9734af08": "5103",
+      "attr_93a91337": "sample-366774fe",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-d420cdb7",
+      "attr_c01bc9e7": -4107.73,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1690817220,
+      "attr_c5cff15b": "sample-3ff7c9f9",
+      "attr_04183653": "sample-269b37c6",
+      "attr_10093f05": "3751294717",
+      "attr_7e89736c": "sample-0b2f43b3",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-6b02fa8c",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-c124da17",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/6241aa6f",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "df44301f-f3e9-4a75-b33f-3dc10b7982ed",
+    "id": "6a287f15615a3d1b78581516",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-a76286b1",
+    "created_at": 1781038869,
+    "updated_at": 1783781986,
+    "last_request_at": 1783781985,
+    "monthly_spend": 0,
+    "session_count": 1,
+    "user_count": 1,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-ebd57064",
+      "attr_9734af08": "2922",
+      "attr_c5cff15b": "sample-ed90a33c"
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/e845617b",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "26436",
+    "id": "6a05fd7e303f762c9bdd2a19",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-6ccb7844",
+    "created_at": 1778777470,
+    "updated_at": 1783768145,
+    "last_request_at": 1783768145,
+    "monthly_spend": 0,
+    "session_count": 9,
+    "user_count": 2,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_67968a24": "sample-d05b9b69",
+      "attr_9734af08": "20967",
+      "attr_93a91337": "25442012",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-4c2795f2",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1725896760,
+      "attr_c5cff15b": "sample-46b64b2d",
+      "attr_04183653": "12900567",
+      "attr_10093f05": "1412718882",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-427206b2",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-400a3c6b",
+      "attr_0802e449": true,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": true
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/253a1b2f",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "111667",
+    "id": "6a060226e880a104b1e3736a",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-6626498a",
+    "created_at": 1778778662,
+    "updated_at": 1778781566,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 1,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "151603",
+      "attr_93a91337": "3177214903",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-4c2795f2",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-c77365bc",
+      "attr_364f36f0": 1768407420,
+      "attr_c5cff15b": "sample-efa237e9",
+      "attr_10093f05": "0304815628",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-13fa2b9f",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-400a3c6b",
+      "attr_0802e449": false,
+      "attr_4c47313e": false,
+      "attr_bef7a113": false,
+      "attr_cc057d01": false,
+      "attr_8fcfb311": false,
+      "attr_894d2717": false,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/02e01b72",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "3922",
+    "id": "6a0602ffbf6eb01263bbf9cc",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-cea969a1",
+    "created_at": 1778778879,
+    "updated_at": 1778782959,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 1,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "2940",
+      "attr_93a91337": "sample-97bcd19b",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-d420cdb7",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1690818540,
+      "attr_c5cff15b": "sample-4b9fd720",
+      "attr_04183653": "sample-c0ffe80c",
+      "attr_10093f05": "0488084326",
+      "attr_7e89736c": "sample-0b2f43b3",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-6b02fa8c",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-c124da17",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/e2f89b11",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "9270",
+    "id": "6a05fcefbf6eb080ceb7fd3b",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-d9bf743c",
+    "created_at": 1778777327,
+    "updated_at": 1778782961,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 1,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "6745",
+      "attr_93a91337": "37957573",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-4c2795f2",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1719847080,
+      "attr_c5cff15b": "sample-5f65d6d6",
+      "attr_04183653": "29903102",
+      "attr_10093f05": "0020478003",
+      "attr_7e89736c": "sample-92d6c45e",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-3f6fa07a",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-67206821",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/09643971",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "4000",
+    "id": "6a06030a0e120cbbc9e2e28a",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-f68fe36e",
+    "created_at": 1778778890,
+    "updated_at": 1778782983,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 8,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "1486",
+      "attr_93a91337": "sample-ae0fb905",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-d420cdb7",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1690818660,
+      "attr_c5cff15b": "sample-000e2939",
+      "attr_04183653": "sample-2172cd2c",
+      "attr_10093f05": "3896196812",
+      "attr_7e89736c": "sample-4a262d10",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-427206b2",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-400a3c6b",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/b96cf5c9",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "7440",
+    "id": "6a05fc3e2ee6c0d0f21dbad8",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-c57c6283",
+    "created_at": 1778777150,
+    "updated_at": 1778782983,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 1,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "3527",
+      "attr_93a91337": "1138592",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-70bf2c33",
+      "attr_c806abc2": 0.0,
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1718372460,
+      "attr_c5cff15b": "sample-2b44a324",
+      "attr_04183653": "3863173",
+      "attr_10093f05": "4148542300",
+      "attr_7e89736c": "sample-0b2f43b3",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-6b02fa8c",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-c124da17",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/724d7327",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "7217",
+    "id": "6a05fc281d6f9cd2955339ea",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-e33d31cb",
+    "created_at": 1778777128,
+    "updated_at": 1778783029,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 5,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "2830",
+      "attr_93a91337": "1534366",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-1ce6d903",
+      "attr_c806abc2": 10000.0,
+      "attr_c01bc9e7": 826.65,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1718224320,
+      "attr_c5cff15b": "sample-0efdd652",
+      "attr_04183653": "2818309",
+      "attr_10093f05": "2885796477",
+      "attr_7e89736c": "sample-92d6c45e",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-3f6fa07a",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-67206821",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/46bb5d36",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "2674",
+    "id": "6a060276d1bbf59c798cc1d1",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-1bde6571",
+    "created_at": 1778778742,
+    "updated_at": 1778783013,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 12,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "2310",
+      "attr_93a91337": "sample-5a62bfcb",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-1ce6d903",
+      "attr_c01bc9e7": 12049.08,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1690817160,
+      "attr_c5cff15b": "sample-6aad825f",
+      "attr_04183653": "sample-44fb1562",
+      "attr_10093f05": "2477100694",
+      "attr_7e89736c": "sample-4a262d10",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-427206b2",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-400a3c6b",
+      "attr_0802e449": true,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": true
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/27cd5af3",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "38653",
+    "id": "6a05fdf64ec0dffc063a38f6",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-f3246512",
+    "created_at": 1778777591,
+    "updated_at": 1778783018,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 1,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "14792",
+      "attr_93a91337": "29696454",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-4c2795f2",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1729610760,
+      "attr_c5cff15b": "sample-f16ad5a5",
+      "attr_04183653": "34789002",
+      "attr_10093f05": "0984847671",
+      "attr_7e89736c": "sample-92d6c45e",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-3f6fa07a",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-67206821",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/57a60bcc",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "3574",
+    "id": "6a0602d459c4611cdc9050f1",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-8b7f083f",
+    "created_at": 1778778836,
+    "updated_at": 1778783022,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 1,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "3784",
+      "attr_93a91337": "sample-b7f8aebe",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-d420cdb7",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1690818180,
+      "attr_c5cff15b": "sample-ff13165f",
+      "attr_04183653": "sample-9b1e5d49",
+      "attr_10093f05": "3047573215",
+      "attr_7e89736c": "sample-92d6c45e",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-3f6fa07a",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-67206821",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/6d58eddf",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "4428",
+    "id": "6a06033fe5357da89baa4c53",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-6c80b100",
+    "created_at": 1778778943,
+    "updated_at": 1778782912,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 9,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "3130",
+      "attr_93a91337": "sample-6053ede6",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-b9bf0c4a",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1690819140,
+      "attr_c5cff15b": "sample-04e21f9b",
+      "attr_04183653": "sample-99955a19",
+      "attr_7e89736c": "sample-0b2f43b3",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-6b02fa8c",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-c124da17",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/20691a56",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "9241",
+    "id": "6a05fceabf6eb05553b8004f",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-eaef91d0",
+    "created_at": 1778777323,
+    "updated_at": 1778782883,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 6,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "4233",
+      "attr_93a91337": "16200722",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-1ce6d903",
+      "attr_c806abc2": 20000.0,
+      "attr_c01bc9e7": 10971.97,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1719837900,
+      "attr_c5cff15b": "sample-365302f6",
+      "attr_04183653": "38726095",
+      "attr_10093f05": "0307594405",
+      "attr_7e89736c": "sample-c407f7aa",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-6b02fa8c",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-b431704e",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-b3bf418e",
+      "attr_0802e449": true,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": true
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/4cb78d22",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "27989",
+    "id": "6a05fd85b88ebb3f300830ce",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-23fe52c9",
+    "created_at": 1778777477,
+    "updated_at": 1778782892,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 1,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "62404",
+      "attr_93a91337": "12390527",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-4c2795f2",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1726174860,
+      "attr_c5cff15b": "sample-36440429",
+      "attr_04183653": "11187845",
+      "attr_10093f05": "+15550104068",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-3f6fa07a",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-67206821",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/0aad247c",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "4101",
+    "id": "6a0603161f2a8c755c7fa243",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-d79047e1",
+    "created_at": 1778778902,
+    "updated_at": 1778782901,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 1,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "1045",
+      "attr_93a91337": "sample-08667975",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-d420cdb7",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1690818780,
+      "attr_c5cff15b": "sample-882aaa6a",
+      "attr_04183653": "sample-ed3c9469",
+      "attr_10093f05": "1732888033",
+      "attr_7e89736c": "sample-4a262d10",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-427206b2",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-400a3c6b",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/276d3e48",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "4022",
+    "id": "6a05fe7855ecac67e4d13678",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-5d949a6c",
+    "created_at": 1778777720,
+    "updated_at": 1778782908,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 1,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "2402",
+      "attr_93a91337": "sample-f189293d",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-1ce6d903",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1690818660,
+      "attr_c5cff15b": "sample-c8e364f6",
+      "attr_04183653": "sample-a095bf79",
+      "attr_10093f05": "0533727942",
+      "attr_7e89736c": "sample-4a262d10",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-427206b2",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-400a3c6b",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/e15fb2cb",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "3840",
+    "id": "6a05fbb82cea7dd7ee80326d",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-666ea3a0",
+    "created_at": 1778777016,
+    "updated_at": 1778782842,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 1,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "8718",
+      "attr_93a91337": "133163",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-d420cdb7",
+      "attr_c01bc9e7": -948.1,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1690818480,
+      "attr_c5cff15b": "sample-142daf94",
+      "attr_04183653": "110347",
+      "attr_10093f05": "3309808074",
+      "attr_7e89736c": "sample-4a262d10",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-427206b2",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-400a3c6b",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/b2baf952",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "4249",
+    "id": "6a0603292ee6c0bd1ac7d85f",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-85e0276d",
+    "created_at": 1778778921,
+    "updated_at": 1778782845,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 2,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "1310",
+      "attr_93a91337": "sample-420e390c",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-d420cdb7",
+      "attr_c01bc9e7": -250.15,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1690818900,
+      "attr_c5cff15b": "sample-dcb8f062",
+      "attr_04183653": "sample-a802450e",
+      "attr_10093f05": "0775177529",
+      "attr_7e89736c": "sample-4a262d10",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-427206b2",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-400a3c6b",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/ce78ec0e",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "3996",
+    "id": "6a060309b9b44d01c76495fb",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-d7e3b7ec",
+    "created_at": 1778778889,
+    "updated_at": 1778782855,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 1,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "3129",
+      "attr_93a91337": "sample-61e586fb",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-d420cdb7",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1690818660,
+      "attr_c5cff15b": "sample-60b99d3c",
+      "attr_04183653": "sample-496f2d90",
+      "attr_10093f05": "1957107500",
+      "attr_7e89736c": "sample-4a262d10",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-427206b2",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-400a3c6b",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/cf9aa00f",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "23143",
+    "id": "6a05fd6c2ee6c0e6361dbe16",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-db608fcc",
+    "created_at": 1778777452,
+    "updated_at": 1778780624,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 3,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "35960",
+      "attr_93a91337": "25913515",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-4c2795f2",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1724173380,
+      "attr_c5cff15b": "sample-4ef99795",
+      "attr_04183653": "26859678",
+      "attr_10093f05": "3508180994",
+      "attr_7e89736c": "sample-0b2f43b3",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-6b02fa8c",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-c124da17",
+      "attr_0802e449": true,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": true
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/f2218d2f",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "19439",
+    "id": "6a05fd500e120cfa78690b8d",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-7af145d9",
+    "created_at": 1778777424,
+    "updated_at": 1778780587,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 1,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "59297",
+      "attr_93a91337": "21148885",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-1ce6d903",
+      "attr_c806abc2": 30000.0,
+      "attr_c01bc9e7": 5399.34,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1722859860,
+      "attr_c5cff15b": "sample-7a338489",
+      "attr_04183653": "18573773",
+      "attr_10093f05": "0479434998",
+      "attr_7e89736c": "sample-7dab75fd",
+      "attr_029b7802": "sample-3b1f608d",
+      "attr_bb0a3c63": "sample-97390133",
+      "attr_17c294b0": "sample-aab43e7c",
+      "attr_5835f9e9": "sample-b06102c3",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-9bded11f",
+      "attr_0802e449": false,
+      "attr_4c47313e": false,
+      "attr_bef7a113": false,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": false,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/963920c8",
+      "total_count": 0,
+      "has_more": false
+    }
+  },
+  {
+    "type": "company",
+    "company_id": "9190",
+    "id": "6a05fce01bba10c0cf4b6c23",
+    "app_id": "sample-e1abb6df",
+    "name": "sample-5865c307",
+    "created_at": 1778777312,
+    "updated_at": 1778780458,
+    "monthly_spend": 0,
+    "session_count": 0,
+    "user_count": 1,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "segments": {
+      "type": "segment.list",
+      "segments": []
+    },
+    "plan": {},
+    "custom_attributes": {
+      "attr_3639fd09": "sample-c7070fa7",
+      "attr_9734af08": "2757",
+      "attr_93a91337": "39087246",
+      "attr_d63de89c": "user-eb869f9f@example.com",
+      "attr_8b4efcbf": "sample-4c2795f2",
+      "attr_c01bc9e7": 0.0,
+      "attr_7741ded4": "sample-013d5c75",
+      "attr_364f36f0": 1719779220,
+      "attr_c5cff15b": "sample-2c4d7b47",
+      "attr_04183653": "12942900",
+      "attr_10093f05": "2086586165",
+      "attr_7e89736c": "sample-92d6c45e",
+      "attr_029b7802": "sample-d15d6e48",
+      "attr_bb0a3c63": "sample-3f6fa07a",
+      "attr_17c294b0": "sample-31adc2ee",
+      "attr_5835f9e9": "sample-62f6d37d",
+      "attr_9bf1bc70": "sample-681b1920",
+      "attr_2e65254e": "sample-67206821",
+      "attr_0802e449": false,
+      "attr_4c47313e": true,
+      "attr_bef7a113": true,
+      "attr_cc057d01": true,
+      "attr_8fcfb311": true,
+      "attr_894d2717": true,
+      "attr_bd482a9a": false
+    },
+    "notes": {
+      "type": "note.list",
+      "data": [],
+      "url": "/path/208fa388",
+      "total_count": 0,
+      "has_more": false
     }
   }
 ]

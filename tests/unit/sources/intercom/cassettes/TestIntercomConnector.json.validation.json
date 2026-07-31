@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "generated_at": "2026-07-31T20:36:44.881155Z",
+  "endpoints": [
+    {
+      "method": "GET",
+      "spec_path": "/admins",
+      "sample_url": "https://api.intercom.io/admins?per_page=150",
+      "status": "validated",
+      "calls": 3,
+      "matched": 3,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "GET",
+      "spec_path": "/admins/activity_logs",
+      "sample_url": "https://api.intercom.io/admins/activity_logs?created_at_after=1782933788&created_at_before=1785530094&per_page=150",
+      "status": "validated",
+      "calls": 2,
+      "matched": 2,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "GET",
+      "spec_path": "/articles",
+      "sample_url": "https://api.intercom.io/articles?per_page=150",
+      "status": "validated",
+      "calls": 3,
+      "matched": 3,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "POST",
+      "spec_path": "/companies/list",
+      "sample_url": "https://api.intercom.io/companies/list",
+      "status": "validated",
+      "calls": 6,
+      "matched": 6,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "GET",
+      "spec_path": "/companies/scroll",
+      "sample_url": "https://api.intercom.io/companies/scroll",
+      "status": "validated",
+      "calls": 2,
+      "matched": 2,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "POST",
+      "spec_path": "/contacts/search",
+      "sample_url": "https://api.intercom.io/contacts/search",
+      "status": "validated",
+      "calls": 2,
+      "matched": 2,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "GET",
+      "spec_path": "/conversations/deleted",
+      "sample_url": "https://api.intercom.io/conversations/deleted?page=1&per_page=150",
+      "status": "validated",
+      "calls": 1,
+      "matched": 1,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "POST",
+      "spec_path": "/conversations/search",
+      "sample_url": "https://api.intercom.io/conversations/search",
+      "status": "validated",
+      "calls": 4,
+      "matched": 4,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "GET",
+      "spec_path": "/conversations/{conversation_id}",
+      "sample_url": "https://api.intercom.io/conversations/215475310383398",
+      "status": "validated",
+      "calls": 10,
+      "matched": 10,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "GET",
+      "spec_path": "/data_attributes",
+      "sample_url": "https://api.intercom.io/data_attributes?model=contact",
+      "status": "validated",
+      "calls": 6,
+      "matched": 6,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "GET",
+      "spec_path": "/help_center/collections",
+      "sample_url": "https://api.intercom.io/help_center/collections?per_page=150",
+      "status": "validated",
+      "calls": 3,
+      "matched": 3,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "GET",
+      "spec_path": "/segments",
+      "sample_url": "https://api.intercom.io/segments?per_page=150",
+      "status": "validated",
+      "calls": 3,
+      "matched": 3,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "GET",
+      "spec_path": "/tags",
+      "sample_url": "https://api.intercom.io/tags?per_page=150",
+      "status": "validated",
+      "calls": 3,
+      "matched": 3,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "GET",
+      "spec_path": "/teams",
+      "sample_url": "https://api.intercom.io/teams?per_page=150",
+      "status": "validated",
+      "calls": 3,
+      "matched": 3,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "GET",
+      "spec_path": "/ticket_types",
+      "sample_url": "https://api.intercom.io/ticket_types?per_page=150",
+      "status": "validated",
+      "calls": 3,
+      "matched": 3,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    },
+    {
+      "method": "POST",
+      "spec_path": "/tickets/search",
+      "sample_url": "https://api.intercom.io/tickets/search",
+      "status": "validated",
+      "calls": 2,
+      "matched": 2,
+      "mismatched": 0,
+      "no_spec": 0,
+      "issues": []
+    }
+  ],
+  "summary": {
+    "endpoints_total": 16,
+    "endpoints_validated": 16,
+    "endpoints_mismatched": 0,
+    "endpoints_missing_spec": 0
+  }
+}

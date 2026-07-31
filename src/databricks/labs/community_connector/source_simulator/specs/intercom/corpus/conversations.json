@@ -1,983 +1,1869 @@
 [
   {
-    "type": "india-836",
-    "id": "lima-455-pk0",
-    "title": "zulu-925",
-    "created_at": 73972,
-    "updated_at": 1704067200,
-    "waiting_since": 46851,
-    "snoozed_until": 61991,
-    "open": true,
-    "state": "romeo-585",
-    "read": false,
-    "priority": "tango-319",
-    "admin_assignee_id": 66142,
-    "team_assignee_id": 57058,
-    "company": {
-      "type": "alpha-174",
-      "id": "yankee-427",
-      "company_id": "golf-252",
-      "name": "bravo-105"
-    },
-    "tags": {
-      "type": "bravo-902",
-      "tags": [
-        {
-          "type": "whiskey-902",
-          "id": "oscar-539",
-          "name": "quebec-150",
-          "applied_at": 32532,
-          "applied_by": {
-            "type": "hotel-968",
-            "id": "tango-350",
-            "url": "sierra-238"
-          }
-        }
-      ],
-      "total_count": 53281,
-      "has_more": false,
-      "url": "golf-870"
-    },
-    "conversation_rating": {
-      "rating": 84705,
-      "remark": "alpha-665",
-      "created_at": 26918,
-      "contact": {
-        "type": "india-348",
-        "id": "quebec-480",
-        "url": "echo-967"
-      },
-      "teammate": {
-        "type": "delta-524",
-        "id": "quebec-684",
-        "url": "kilo-189"
-      }
-    },
+    "type": "conversation",
+    "id": "215475163228094",
+    "created_at": 1784571837,
+    "updated_at": 1785527047,
+    "waiting_since": 1785414338,
+    "snoozed_until": null,
     "source": {
-      "type": "xray-841",
-      "id": "echo-236",
-      "delivered_as": "india-835",
-      "subject": "echo-269",
-      "body": "foxtrot-286",
+      "type": "email",
+      "id": "49976605131",
+      "delivered_as": "admin_initiated",
+      "subject": "sample-d525d46b",
+      "body": "<p class=\"no-margin\">Sample content d2fe5881</p>",
+      "recipients": null,
+      "reply_to": null,
       "author": {
-        "type": "quebec-399",
-        "id": "zulu-922",
-        "name": "india-666",
-        "email": "zulu-465"
+        "type": "admin",
+        "id": "10715409",
+        "name": "sample-2f9bf1bc",
+        "email": "user-78534330@example.com"
       },
-      "attachments": [
-        {
-          "type": "india-933",
-          "name": "victor-970",
-          "url": "quebec-494",
-          "content_type": "foxtrot-930",
-          "filesize": 26997,
-          "width": 90515,
-          "height": 89236
-        }
-      ],
-      "url": "echo-289",
-      "redacted": true
+      "attachments": [],
+      "url": null,
+      "redacted": false
     },
     "contacts": {
-      "type": "delta-274",
+      "type": "contact.list",
       "contacts": [
         {
-          "type": "tango-112",
-          "id": "oscar-901",
-          "url": "golf-421"
-        },
-        {
-          "type": "quebec-894",
-          "id": "delta-998",
-          "url": "mike-488"
+          "type": "contact",
+          "id": "6a32cebd9191540eb07e5824",
+          "external_id": null
         }
-      ],
-      "total_count": 34667,
-      "has_more": false,
-      "url": "charlie-660"
+      ]
     },
-    "teammates": {
-      "type": "mike-694",
-      "teammates": [
-        {
-          "type": "juliet-277",
-          "id": "alpha-386",
-          "url": "alpha-469"
-        }
-      ],
-      "total_count": 78522,
-      "has_more": false,
-      "url": "quebec-208"
-    },
-    "custom_attributes": {},
     "first_contact_reply": {
-      "created_at": 25217,
-      "type": "xray-355",
-      "url": "sierra-428"
+      "created_at": 1785414338,
+      "type": "email",
+      "url": null
     },
-    "sla_applied": {
-      "type": "papa-612",
-      "sla_name": "zulu-866",
-      "sla_status": "victor-482"
-    },
-    "statistics": {
-      "type": "november-705",
-      "time_to_assignment": 56472,
-      "time_to_admin_reply": 65488,
-      "time_to_first_close": 7705,
-      "time_to_last_close": 73920,
-      "median_time_to_reply": 20926,
-      "first_contact_reply_at": 20663,
-      "first_assignment_at": 3625,
-      "first_admin_reply_at": 42293,
-      "first_close_at": 68718,
-      "last_assignment_at": 31238,
-      "last_assignment_admin_reply_at": 43853,
-      "last_contact_reply_at": 59208,
-      "last_admin_reply_at": 30556,
-      "last_close_at": 14970,
-      "last_closed_by_id": "kilo-394",
-      "count_reopens": 88728,
-      "count_assignments": 14651,
-      "count_conversation_parts": 90249
-    },
-    "linked_objects": {
-      "type": "sierra-548",
-      "data": [
-        {
-          "type": "lima-802",
-          "id": "yankee-220",
-          "category": "papa-600"
-        }
-      ],
-      "total_count": 45108,
-      "has_more": true,
-      "url": "foxtrot-268"
-    },
-    "ai_agent_participated": true,
-    "ai_agent": {
-      "source_type": "victor-506",
-      "source_title": "kilo-185",
-      "last_answer_type": "tango-359",
-      "resolution_state": "oscar-297",
-      "rating": 82737,
-      "rating_remark": "whiskey-810"
-    },
-    "sales_agent_participated": true,
-    "sales_agent": {
-      "source_type": "charlie-125",
-      "source_title": "tango-792",
-      "last_answer_type": "juliet-707"
-    },
-    "channel": {
-      "initiated_via": "whiskey-255",
-      "current": "bravo-494"
-    },
-    "external_references": [
-      {
-        "type": "zulu-790",
-        "external_id": "yankee-202"
-      },
-      {
-        "type": "golf-530",
-        "external_id": "sierra-330"
-      }
-    ],
-    "monitor_evaluations": [],
-    "scorecards": [
-      {
-        "id": "juliet-618",
-        "name": "charlie-142",
-        "score": 786.24
-      }
-    ]
-  },
-  {
-    "type": "lima-567",
-    "id": "lima-997-pk1",
-    "title": "quebec-348",
-    "created_at": 30771,
-    "updated_at": 1704070800,
-    "waiting_since": 26275,
-    "snoozed_until": 42014,
+    "admin_assignee_id": 10715409,
+    "team_assignee_id": 10488192,
     "open": true,
-    "state": "oscar-801",
+    "state": "open",
     "read": true,
-    "priority": "charlie-740",
-    "admin_assignee_id": 40737,
-    "team_assignee_id": 2524,
-    "company": {
-      "type": "hotel-100",
-      "id": "kilo-685",
-      "company_id": "echo-297",
-      "name": "lima-552"
-    },
     "tags": {
-      "type": "lima-781",
-      "tags": [
-        {
-          "type": "lima-661",
-          "id": "yankee-513",
-          "name": "charlie-485",
-          "applied_at": 28732,
-          "applied_by": {
-            "type": "juliet-279",
-            "id": "bravo-702",
-            "url": "golf-738"
-          }
-        },
-        {
-          "type": "tango-198",
-          "id": "whiskey-322",
-          "name": "victor-115",
-          "applied_at": 90205,
-          "applied_by": {
-            "type": "lima-861",
-            "id": "mike-835",
-            "url": "papa-237"
-          }
-        }
-      ],
-      "total_count": 69420,
-      "has_more": false,
-      "url": "oscar-722"
+      "type": "tag.list",
+      "tags": []
     },
-    "conversation_rating": {
-      "rating": 58001,
-      "remark": "xray-299",
-      "created_at": 34543,
-      "contact": {
-        "type": "november-493",
-        "id": "bravo-220",
-        "url": "sierra-696"
-      },
-      "teammate": {
-        "type": "xray-451",
-        "id": "mike-778",
-        "url": "papa-225"
-      }
+    "priority": "urgent",
+    "sla_applied": null,
+    "statistics": {
+      "type": "conversation_statistics",
+      "time_to_assignment": null,
+      "time_to_admin_reply": null,
+      "time_to_first_close": null,
+      "time_to_last_close": null,
+      "median_time_to_reply": null,
+      "first_contact_reply_at": 1785414338,
+      "first_assignment_at": null,
+      "first_admin_reply_at": null,
+      "first_close_at": null,
+      "last_assignment_at": null,
+      "last_assignment_admin_reply_at": null,
+      "last_contact_reply_at": 1785414338,
+      "last_admin_reply_at": null,
+      "last_close_at": null,
+      "last_closed_by_id": null,
+      "count_reopens": 0,
+      "count_assignments": 0,
+      "count_conversation_parts": 14,
+      "assigned_team_first_response_time": [],
+      "assigned_team_first_response_time_in_office_hours": [],
+      "handling_time": null,
+      "adjusted_handling_time": null
     },
-    "source": {
-      "type": "quebec-772",
-      "id": "foxtrot-781",
-      "delivered_as": "november-741",
-      "subject": "papa-179",
-      "body": "zulu-755",
-      "author": {
-        "type": "tango-378",
-        "id": "oscar-652",
-        "name": "romeo-417",
-        "email": "mike-406"
-      },
-      "attachments": [
-        {
-          "type": "charlie-597",
-          "name": "delta-915",
-          "url": "bravo-306",
-          "content_type": "bravo-247",
-          "filesize": 36691,
-          "width": 29502,
-          "height": 74727
-        }
-      ],
-      "url": "alpha-517",
-      "redacted": false
-    },
-    "contacts": {
-      "type": "papa-295",
-      "contacts": [],
-      "total_count": 49910,
-      "has_more": true,
-      "url": "kilo-939"
-    },
+    "conversation_rating": null,
     "teammates": {
-      "type": "lima-968",
-      "teammates": [
+      "type": "admin.list",
+      "admins": [
         {
-          "type": "india-975",
-          "id": "xray-173",
-          "url": "india-731"
+          "type": "admin",
+          "id": "10715409"
         }
-      ],
-      "total_count": 16995,
-      "has_more": false,
-      "url": "xray-638"
+      ]
     },
+    "title": "sample-e84754c4",
     "custom_attributes": {
-      "key_0": "golf-640"
+      "attr_049201f1": false,
+      "attr_a47aef37": false,
+      "attr_b611ff14": false,
+      "attr_39138e0b": false,
+      "attr_90840e55": false,
+      "attr_c7de5975": false,
+      "attr_eeefe01b": false,
+      "attr_d2020b9f": false,
+      "attr_5f050078": false,
+      "attr_00a081a7": 0,
+      "attr_e74b1246": 10715409,
+      "attr_d734a3d1": "sample-de507d80"
     },
-    "first_contact_reply": {
-      "created_at": 98172,
-      "type": "sierra-852",
-      "url": "lima-246"
+    "topics": {
+      "type": "topic.list",
+      "topics": [],
+      "total_count": 0
     },
-    "sla_applied": {
-      "type": "yankee-781",
-      "sla_name": "lima-420",
-      "sla_status": "foxtrot-511"
-    },
-    "statistics": {
-      "type": "kilo-657",
-      "time_to_assignment": 67747,
-      "time_to_admin_reply": 52,
-      "time_to_first_close": 3060,
-      "time_to_last_close": 79273,
-      "median_time_to_reply": 24953,
-      "first_contact_reply_at": 12883,
-      "first_assignment_at": 60223,
-      "first_admin_reply_at": 90496,
-      "first_close_at": 69491,
-      "last_assignment_at": 57999,
-      "last_assignment_admin_reply_at": 55807,
-      "last_contact_reply_at": 38553,
-      "last_admin_reply_at": 21533,
-      "last_close_at": 29644,
-      "last_closed_by_id": "kilo-940",
-      "count_reopens": 19672,
-      "count_assignments": 81459,
-      "count_conversation_parts": 54012
-    },
+    "ticket": null,
     "linked_objects": {
-      "type": "papa-921",
+      "type": "list",
       "data": [],
-      "total_count": 64068,
-      "has_more": true,
-      "url": "uniform-750"
+      "total_count": 0,
+      "has_more": false
     },
-    "ai_agent_participated": true,
-    "ai_agent": {
-      "source_type": "hotel-457",
-      "source_title": "delta-460",
-      "last_answer_type": "lima-881",
-      "resolution_state": "foxtrot-251",
-      "rating": 50714,
-      "rating_remark": "mike-104"
-    },
-    "sales_agent_participated": true,
-    "sales_agent": {
-      "source_type": "quebec-154",
-      "source_title": "whiskey-510",
-      "last_answer_type": "uniform-870"
-    },
-    "channel": {
-      "initiated_via": "yankee-241",
-      "current": "golf-325"
-    },
-    "external_references": [],
-    "monitor_evaluations": [
-      {
-        "id": "alpha-658",
-        "monitor_id": "delta-525",
-        "result": "quebec-740"
-      }
-    ],
-    "scorecards": [
-      {
-        "id": "uniform-402",
-        "name": "sierra-231",
-        "score": 83.83
-      }
-    ]
-  },
-  {
-    "type": "charlie-853",
-    "id": "oscar-86-pk2",
-    "title": "papa-518",
-    "created_at": 68545,
-    "updated_at": 1704074400,
-    "waiting_since": 76033,
-    "snoozed_until": 40978,
-    "open": false,
-    "state": "india-953",
-    "read": false,
-    "priority": "delta-717",
-    "admin_assignee_id": 96623,
-    "team_assignee_id": 34839,
-    "company": {
-      "type": "juliet-190",
-      "id": "romeo-250",
-      "company_id": "victor-606",
-      "name": "lima-669"
-    },
-    "tags": {
-      "type": "india-467",
-      "tags": [],
-      "total_count": 73846,
-      "has_more": true,
-      "url": "quebec-740"
-    },
-    "conversation_rating": {
-      "rating": 72828,
-      "remark": "delta-719",
-      "created_at": 45887,
-      "contact": {
-        "type": "november-562",
-        "id": "xray-652",
-        "url": "victor-311"
-      },
-      "teammate": {
-        "type": "bravo-208",
-        "id": "lima-114",
-        "url": "bravo-578"
-      }
-    },
-    "source": {
-      "type": "foxtrot-468",
-      "id": "oscar-514",
-      "delivered_as": "kilo-955",
-      "subject": "sierra-821",
-      "body": "golf-962",
-      "author": {
-        "type": "sierra-248",
-        "id": "sierra-476",
-        "name": "zulu-821",
-        "email": "quebec-545"
-      },
-      "attachments": [
-        {
-          "type": "whiskey-869",
-          "name": "golf-674",
-          "url": "alpha-839",
-          "content_type": "mike-372",
-          "filesize": 58801,
-          "width": 35534,
-          "height": 74126
-        }
-      ],
-      "url": "india-301",
-      "redacted": false
-    },
-    "contacts": {
-      "type": "yankee-982",
-      "contacts": [
-        {
-          "type": "juliet-769",
-          "id": "romeo-815",
-          "url": "whiskey-499"
-        }
-      ],
-      "total_count": 87185,
-      "has_more": true,
-      "url": "mike-775"
-    },
-    "teammates": {
-      "type": "golf-170",
-      "teammates": [
-        {
-          "type": "xray-837",
-          "id": "yankee-412",
-          "url": "mike-924"
-        },
-        {
-          "type": "papa-211",
-          "id": "delta-626",
-          "url": "oscar-313"
-        }
-      ],
-      "total_count": 95985,
-      "has_more": false,
-      "url": "delta-555"
-    },
-    "custom_attributes": {},
-    "first_contact_reply": {
-      "created_at": 20686,
-      "type": "charlie-710",
-      "url": "juliet-986"
-    },
-    "sla_applied": {
-      "type": "uniform-232",
-      "sla_name": "quebec-631",
-      "sla_status": "whiskey-832"
-    },
-    "statistics": {
-      "type": "victor-347",
-      "time_to_assignment": 34678,
-      "time_to_admin_reply": 17871,
-      "time_to_first_close": 13928,
-      "time_to_last_close": 45935,
-      "median_time_to_reply": 49014,
-      "first_contact_reply_at": 53527,
-      "first_assignment_at": 35731,
-      "first_admin_reply_at": 28562,
-      "first_close_at": 85246,
-      "last_assignment_at": 11345,
-      "last_assignment_admin_reply_at": 84635,
-      "last_contact_reply_at": 87556,
-      "last_admin_reply_at": 48788,
-      "last_close_at": 71075,
-      "last_closed_by_id": "romeo-128",
-      "count_reopens": 79393,
-      "count_assignments": 87352,
-      "count_conversation_parts": 56424
-    },
-    "linked_objects": {
-      "type": "echo-983",
-      "data": [
-        {
-          "type": "mike-399",
-          "id": "november-715",
-          "category": "alpha-850"
-        },
-        {
-          "type": "golf-912",
-          "id": "delta-831",
-          "category": "alpha-407"
-        }
-      ],
-      "total_count": 21895,
-      "has_more": false,
-      "url": "sierra-701"
-    },
-    "ai_agent_participated": true,
-    "ai_agent": {
-      "source_type": "whiskey-558",
-      "source_title": "delta-327",
-      "last_answer_type": "romeo-408",
-      "resolution_state": "papa-506",
-      "rating": 43092,
-      "rating_remark": "oscar-262"
-    },
-    "sales_agent_participated": true,
-    "sales_agent": {
-      "source_type": "sierra-272",
-      "source_title": "sierra-777",
-      "last_answer_type": "zulu-569"
-    },
-    "channel": {
-      "initiated_via": "oscar-842",
-      "current": "lima-806"
-    },
-    "external_references": [
-      {
-        "type": "delta-869",
-        "external_id": "romeo-524"
-      },
-      {
-        "type": "alpha-340",
-        "external_id": "romeo-416"
-      }
-    ],
-    "monitor_evaluations": [
-      {
-        "id": "november-562",
-        "monitor_id": "romeo-926",
-        "result": "zulu-596"
-      },
-      {
-        "id": "whiskey-198",
-        "monitor_id": "zulu-963",
-        "result": "oscar-540"
-      }
-    ],
-    "scorecards": [
-      {
-        "id": "whiskey-456",
-        "name": "november-496",
-        "score": 149.24
-      }
-    ]
-  },
-  {
-    "type": "echo-827",
-    "id": "lima-910-pk3",
-    "title": "oscar-525",
-    "created_at": 23242,
-    "updated_at": 1704078000,
-    "waiting_since": 88311,
-    "snoozed_until": 49224,
-    "open": false,
-    "state": "bravo-764",
-    "read": false,
-    "priority": "quebec-267",
-    "admin_assignee_id": 59837,
-    "team_assignee_id": 18312,
-    "company": {
-      "type": "quebec-258",
-      "id": "oscar-515",
-      "company_id": "mike-691",
-      "name": "hotel-633"
-    },
-    "tags": {
-      "type": "november-713",
-      "tags": [
-        {
-          "type": "kilo-918",
-          "id": "tango-698",
-          "name": "bravo-999",
-          "applied_at": 64591,
-          "applied_by": {
-            "type": "quebec-204",
-            "id": "zulu-259",
-            "url": "delta-903"
-          }
-        },
-        {
-          "type": "quebec-161",
-          "id": "india-124",
-          "name": "hotel-244",
-          "applied_at": 93462,
-          "applied_by": {
-            "type": "golf-142",
-            "id": "hotel-429",
-            "url": "juliet-912"
-          }
-        }
-      ],
-      "total_count": 52929,
-      "has_more": true,
-      "url": "tango-278"
-    },
-    "conversation_rating": {
-      "rating": 59276,
-      "remark": "xray-771",
-      "created_at": 75372,
-      "contact": {
-        "type": "romeo-420",
-        "id": "uniform-308",
-        "url": "kilo-562"
-      },
-      "teammate": {
-        "type": "golf-967",
-        "id": "charlie-122",
-        "url": "charlie-947"
-      }
-    },
-    "source": {
-      "type": "mike-114",
-      "id": "xray-935",
-      "delivered_as": "foxtrot-319",
-      "subject": "victor-745",
-      "body": "uniform-237",
-      "author": {
-        "type": "bravo-458",
-        "id": "yankee-672",
-        "name": "zulu-108",
-        "email": "romeo-879"
-      },
-      "attachments": [
-        {
-          "type": "tango-923",
-          "name": "lima-149",
-          "url": "zulu-766",
-          "content_type": "mike-850",
-          "filesize": 90765,
-          "width": 89498,
-          "height": 36246
-        }
-      ],
-      "url": "zulu-176",
-      "redacted": false
-    },
-    "contacts": {
-      "type": "echo-169",
-      "contacts": [
-        {
-          "type": "xray-967",
-          "id": "uniform-140",
-          "url": "romeo-351"
-        }
-      ],
-      "total_count": 82346,
-      "has_more": true,
-      "url": "papa-329"
-    },
-    "teammates": {
-      "type": "sierra-319",
-      "teammates": [
-        {
-          "type": "sierra-181",
-          "id": "golf-701",
-          "url": "xray-926"
-        },
-        {
-          "type": "sierra-784",
-          "id": "romeo-453",
-          "url": "golf-604"
-        }
-      ],
-      "total_count": 78033,
-      "has_more": false,
-      "url": "echo-844"
-    },
-    "custom_attributes": {
-      "key_0": "alpha-647",
-      "key_1": "quebec-586"
-    },
-    "first_contact_reply": {
-      "created_at": 69969,
-      "type": "juliet-974",
-      "url": "alpha-819"
-    },
-    "sla_applied": {
-      "type": "sierra-707",
-      "sla_name": "hotel-129",
-      "sla_status": "papa-285"
-    },
-    "statistics": {
-      "type": "sierra-560",
-      "time_to_assignment": 95603,
-      "time_to_admin_reply": 46873,
-      "time_to_first_close": 88001,
-      "time_to_last_close": 44426,
-      "median_time_to_reply": 98671,
-      "first_contact_reply_at": 99488,
-      "first_assignment_at": 85208,
-      "first_admin_reply_at": 38115,
-      "first_close_at": 71090,
-      "last_assignment_at": 56275,
-      "last_assignment_admin_reply_at": 5160,
-      "last_contact_reply_at": 31080,
-      "last_admin_reply_at": 26316,
-      "last_close_at": 69228,
-      "last_closed_by_id": "oscar-679",
-      "count_reopens": 80763,
-      "count_assignments": 36603,
-      "count_conversation_parts": 55793
-    },
-    "linked_objects": {
-      "type": "mike-894",
-      "data": [],
-      "total_count": 72867,
-      "has_more": true,
-      "url": "mike-728"
-    },
-    "ai_agent_participated": true,
-    "ai_agent": {
-      "source_type": "juliet-618",
-      "source_title": "delta-383",
-      "last_answer_type": "echo-741",
-      "resolution_state": "charlie-839",
-      "rating": 31694,
-      "rating_remark": "tango-482"
-    },
-    "sales_agent_participated": true,
-    "sales_agent": {
-      "source_type": "delta-917",
-      "source_title": "golf-176",
-      "last_answer_type": "delta-556"
-    },
-    "channel": {
-      "initiated_via": "xray-286",
-      "current": "delta-941"
-    },
-    "external_references": [],
-    "monitor_evaluations": [
-      {
-        "id": "mike-850",
-        "monitor_id": "tango-195",
-        "result": "xray-172"
-      }
-    ],
-    "scorecards": [
-      {
-        "id": "romeo-880",
-        "name": "bravo-975",
-        "score": 767.55
-      },
-      {
-        "id": "juliet-146",
-        "name": "bravo-505",
-        "score": 966.88
-      }
-    ]
-  },
-  {
-    "type": "juliet-659",
-    "id": "lima-300-pk4",
-    "title": "yankee-611",
-    "created_at": 23071,
-    "updated_at": 1704081600,
-    "waiting_since": 8058,
-    "snoozed_until": 14611,
-    "open": true,
-    "state": "papa-189",
-    "read": false,
-    "priority": "echo-877",
-    "admin_assignee_id": 15602,
-    "team_assignee_id": 92472,
-    "company": {
-      "type": "mike-162",
-      "id": "alpha-857",
-      "company_id": "yankee-346",
-      "name": "foxtrot-379"
-    },
-    "tags": {
-      "type": "papa-705",
-      "tags": [
-        {
-          "type": "foxtrot-832",
-          "id": "kilo-369",
-          "name": "xray-766",
-          "applied_at": 14753,
-          "applied_by": {
-            "type": "charlie-639",
-            "id": "sierra-196",
-            "url": "uniform-784"
-          }
-        }
-      ],
-      "total_count": 53668,
-      "has_more": true,
-      "url": "india-201"
-    },
-    "conversation_rating": {
-      "rating": 6442,
-      "remark": "sierra-813",
-      "created_at": 65493,
-      "contact": {
-        "type": "quebec-245",
-        "id": "tango-383",
-        "url": "uniform-741"
-      },
-      "teammate": {
-        "type": "kilo-622",
-        "id": "papa-806",
-        "url": "charlie-482"
-      }
-    },
-    "source": {
-      "type": "uniform-840",
-      "id": "victor-718",
-      "delivered_as": "golf-516",
-      "subject": "lima-284",
-      "body": "alpha-318",
-      "author": {
-        "type": "lima-343",
-        "id": "bravo-228",
-        "name": "tango-294",
-        "email": "uniform-252"
-      },
-      "attachments": [
-        {
-          "type": "uniform-608",
-          "name": "charlie-230",
-          "url": "yankee-899",
-          "content_type": "golf-736",
-          "filesize": 63033,
-          "width": 74692,
-          "height": 34894
-        },
-        {
-          "type": "golf-901",
-          "name": "whiskey-882",
-          "url": "quebec-323",
-          "content_type": "golf-354",
-          "filesize": 84010,
-          "width": 85940,
-          "height": 15090
-        }
-      ],
-      "url": "mike-925",
-      "redacted": true
-    },
-    "contacts": {
-      "type": "whiskey-346",
-      "contacts": [
-        {
-          "type": "yankee-824",
-          "id": "kilo-233",
-          "url": "bravo-825"
-        }
-      ],
-      "total_count": 44526,
-      "has_more": false,
-      "url": "lima-724"
-    },
-    "teammates": {
-      "type": "alpha-675",
-      "teammates": [],
-      "total_count": 37124,
-      "has_more": false,
-      "url": "papa-937"
-    },
-    "custom_attributes": {},
-    "first_contact_reply": {
-      "created_at": 56837,
-      "type": "mike-974",
-      "url": "foxtrot-540"
-    },
-    "sla_applied": {
-      "type": "echo-163",
-      "sla_name": "foxtrot-298",
-      "sla_status": "mike-391"
-    },
-    "statistics": {
-      "type": "bravo-177",
-      "time_to_assignment": 5731,
-      "time_to_admin_reply": 21871,
-      "time_to_first_close": 67447,
-      "time_to_last_close": 92377,
-      "median_time_to_reply": 54606,
-      "first_contact_reply_at": 21983,
-      "first_assignment_at": 27096,
-      "first_admin_reply_at": 77499,
-      "first_close_at": 95370,
-      "last_assignment_at": 92552,
-      "last_assignment_admin_reply_at": 13669,
-      "last_contact_reply_at": 82044,
-      "last_admin_reply_at": 15614,
-      "last_close_at": 97561,
-      "last_closed_by_id": "echo-637",
-      "count_reopens": 15492,
-      "count_assignments": 46558,
-      "count_conversation_parts": 13116
-    },
-    "linked_objects": {
-      "type": "bravo-473",
-      "data": [
-        {
-          "type": "november-212",
-          "id": "juliet-206",
-          "category": "whiskey-866"
-        }
-      ],
-      "total_count": 55908,
-      "has_more": true,
-      "url": "juliet-582"
-    },
+    "ai_agent": null,
     "ai_agent_participated": false,
-    "ai_agent": {
-      "source_type": "tango-135",
-      "source_title": "charlie-590",
-      "last_answer_type": "alpha-653",
-      "resolution_state": "lima-228",
-      "rating": 37964,
-      "rating_remark": "uniform-418"
-    },
-    "sales_agent_participated": true,
-    "sales_agent": {
-      "source_type": "xray-338",
-      "source_title": "papa-486",
-      "last_answer_type": "whiskey-942"
-    },
+    "sales_agent": null,
+    "sales_agent_participated": false,
+    "company": null,
+    "external_references": [],
     "channel": {
-      "initiated_via": "alpha-806",
-      "current": "november-986"
-    },
-    "external_references": [
-      {
-        "type": "echo-322",
-        "external_id": "alpha-233"
+      "initial": "email",
+      "current": "email"
+    }
+  },
+  {
+    "type": "conversation",
+    "id": "215475309884163",
+    "created_at": 1785525610,
+    "updated_at": 1785527021,
+    "waiting_since": 1785525610,
+    "snoozed_until": null,
+    "source": {
+      "type": "email",
+      "id": "3855582870",
+      "delivered_as": "customer_initiated",
+      "subject": "<p class=\"no-margin\">Sample content 56e5defd</p>",
+      "body": "<p class=\"no-margin\">Sample content 9e576ba5</p>",
+      "recipients": [
+        {
+          "type": "to",
+          "email": "user-78534330@example.com",
+          "drop_reason": null
+        }
+      ],
+      "reply_to": [],
+      "author": {
+        "type": "user",
+        "id": "6a2c12d51379a30bb8f63f24",
+        "name": "sample-4e3b6878",
+        "email": "user-78534330@example.com"
       },
-      {
-        "type": "juliet-815",
-        "external_id": "bravo-222"
-      }
-    ],
-    "monitor_evaluations": [
-      {
-        "id": "november-185",
-        "monitor_id": "november-164",
-        "result": "xray-411"
-      }
-    ],
-    "scorecards": [
-      {
-        "id": "tango-681",
-        "name": "sierra-464",
-        "score": 547.59
-      }
-    ]
+      "attachments": [
+        {
+          "type": "upload",
+          "name": "sample-5f3aca37",
+          "url": "https://example.com/60d2ddc3",
+          "content_type": "audio/mpeg",
+          "filesize": 250272,
+          "width": null,
+          "height": null
+        }
+      ],
+      "url": null,
+      "redacted": false
+    },
+    "contacts": {
+      "type": "contact.list",
+      "contacts": [
+        {
+          "type": "contact",
+          "id": "6a2c12d51379a30bb8f63f24",
+          "external_id": null
+        }
+      ]
+    },
+    "first_contact_reply": {
+      "created_at": 1785525610,
+      "type": "email",
+      "url": null
+    },
+    "admin_assignee_id": 10558788,
+    "team_assignee_id": 10566819,
+    "open": true,
+    "state": "open",
+    "read": true,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "priority": "none",
+    "sla_applied": null,
+    "statistics": {
+      "type": "conversation_statistics",
+      "time_to_assignment": 0,
+      "time_to_admin_reply": null,
+      "time_to_first_close": null,
+      "time_to_last_close": null,
+      "median_time_to_reply": null,
+      "first_contact_reply_at": 1785525610,
+      "first_assignment_at": 1785525610,
+      "first_admin_reply_at": null,
+      "first_close_at": null,
+      "last_assignment_at": 1785527021,
+      "last_assignment_admin_reply_at": null,
+      "last_contact_reply_at": 1785525610,
+      "last_admin_reply_at": null,
+      "last_close_at": null,
+      "last_closed_by_id": null,
+      "count_reopens": 0,
+      "count_assignments": 3,
+      "count_conversation_parts": 5,
+      "assigned_team_first_response_time": [],
+      "assigned_team_first_response_time_in_office_hours": [],
+      "handling_time": null,
+      "adjusted_handling_time": null
+    },
+    "conversation_rating": null,
+    "teammates": {
+      "type": "admin.list",
+      "admins": []
+    },
+    "title": "sample-206b8f1c",
+    "custom_attributes": {
+      "attr_049201f1": true,
+      "attr_a47aef37": false,
+      "attr_b611ff14": false,
+      "attr_39138e0b": false,
+      "attr_90840e55": false,
+      "attr_c7de5975": false,
+      "attr_eeefe01b": false,
+      "attr_d2020b9f": false,
+      "attr_5f050078": false,
+      "attr_00a081a7": 0,
+      "attr_d734a3d1": "sample-de507d80"
+    },
+    "topics": {
+      "type": "topic.list",
+      "topics": [],
+      "total_count": 0
+    },
+    "ticket": null,
+    "linked_objects": {
+      "type": "list",
+      "data": [],
+      "total_count": 0,
+      "has_more": false
+    },
+    "ai_agent": null,
+    "ai_agent_participated": false,
+    "sales_agent": null,
+    "sales_agent_participated": false,
+    "company": null,
+    "external_references": [],
+    "channel": {
+      "initial": "email",
+      "current": "email"
+    }
+  },
+  {
+    "type": "conversation",
+    "id": "215474937003898",
+    "created_at": 1783014063,
+    "updated_at": 1785527008,
+    "waiting_since": 1785526994,
+    "snoozed_until": null,
+    "source": {
+      "type": "email",
+      "id": "3787233244",
+      "delivered_as": "customer_initiated",
+      "subject": "<p class=\"no-margin\">Sample content 8159ddc3</p>",
+      "body": "<msg-e921311d@example.com>",
+      "recipients": [
+        {
+          "type": "to",
+          "email": "user-78534330@example.com",
+          "drop_reason": null
+        },
+        {
+          "type": "to",
+          "email": "user-78534330@example.com",
+          "drop_reason": null
+        }
+      ],
+      "reply_to": [],
+      "author": {
+        "type": "user",
+        "id": "6a287f804c4ec6bfce32df86",
+        "name": "sample-a7750d6f",
+        "email": "user-78534330@example.com"
+      },
+      "attachments": [
+        {
+          "type": "upload",
+          "name": "sample-98dec0ab",
+          "url": "https://example.com/d4f7a6d7",
+          "content_type": "image/png",
+          "filesize": 63450,
+          "width": "220",
+          "height": "346"
+        },
+        {
+          "type": "upload",
+          "name": "sample-faff4fce",
+          "url": "https://example.com/88e81e29",
+          "content_type": "image/png",
+          "filesize": 45516,
+          "width": "2327",
+          "height": "170"
+        }
+      ],
+      "url": null,
+      "redacted": false
+    },
+    "contacts": {
+      "type": "contact.list",
+      "contacts": [
+        {
+          "type": "contact",
+          "id": "6a287f804c4ec6bfce32df86",
+          "external_id": "sample-2f73e7ef"
+        },
+        {
+          "type": "contact",
+          "id": "6a318314394d5fd6c74ae2e1",
+          "external_id": "sample-59b16948"
+        },
+        {
+          "type": "contact",
+          "id": "6a42f2872f3c9f76fbb70558",
+          "external_id": "sample-d8c70cc9"
+        }
+      ]
+    },
+    "first_contact_reply": {
+      "created_at": 1783014063,
+      "type": "email",
+      "url": null
+    },
+    "admin_assignee_id": 10432660,
+    "team_assignee_id": 9872761,
+    "open": true,
+    "state": "open",
+    "read": false,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "priority": "none",
+    "sla_applied": null,
+    "statistics": {
+      "type": "conversation_statistics",
+      "time_to_assignment": 1,
+      "time_to_admin_reply": 916,
+      "time_to_first_close": 920,
+      "time_to_last_close": 687684,
+      "median_time_to_reply": 1541,
+      "first_contact_reply_at": 1783014063,
+      "first_assignment_at": 1783014064,
+      "first_admin_reply_at": 1783014979,
+      "first_close_at": 1783014983,
+      "last_assignment_at": 1783014803,
+      "last_assignment_admin_reply_at": 1783014979,
+      "last_contact_reply_at": 1785526994,
+      "last_admin_reply_at": 1785526861,
+      "last_close_at": 1785526947,
+      "last_closed_by_id": 10432660,
+      "count_reopens": 6,
+      "count_assignments": 3,
+      "count_conversation_parts": 26,
+      "assigned_team_first_response_time": [
+        {
+          "team_id": 9872761,
+          "team_name": "sample-56c490e8",
+          "response_time": 911.0
+        }
+      ],
+      "assigned_team_first_response_time_in_office_hours": [
+        {
+          "team_id": 9872761,
+          "team_name": "sample-56c490e8",
+          "response_time": 911
+        }
+      ],
+      "handling_time": 85348,
+      "adjusted_handling_time": 18983
+    },
+    "conversation_rating": null,
+    "teammates": {
+      "type": "admin.list",
+      "admins": [
+        {
+          "type": "admin",
+          "id": "10432660"
+        }
+      ]
+    },
+    "title": "sample-b06a155f",
+    "custom_attributes": {
+      "attr_049201f1": true,
+      "attr_a47aef37": false,
+      "attr_b611ff14": false,
+      "attr_39138e0b": false,
+      "attr_90840e55": false,
+      "attr_c7de5975": false,
+      "attr_eeefe01b": false,
+      "attr_d2020b9f": false,
+      "attr_5f050078": false,
+      "attr_00a081a7": 0,
+      "attr_d734a3d1": "sample-de507d80",
+      "attr_a4e62c47": "Sample long-form text 2e296e26. Synthetic replacement for anonymized source content.",
+      "attr_a3c15e5b": "sample-bb15ee7a",
+      "attr_f13d41c2": 9698543,
+      "attr_0c28bcb6": 5,
+      "attr_fd015930": "Sample long-form text e356b3e7. Synthetic replacement for anonymized source content."
+    },
+    "topics": {
+      "type": "topic.list",
+      "topics": [],
+      "total_count": 0
+    },
+    "ticket": null,
+    "linked_objects": {
+      "type": "list",
+      "data": [],
+      "total_count": 0,
+      "has_more": false
+    },
+    "ai_agent": null,
+    "ai_agent_participated": false,
+    "sales_agent": null,
+    "sales_agent_participated": false,
+    "company": null,
+    "external_references": [],
+    "channel": {
+      "initial": "email",
+      "current": "email"
+    }
+  },
+  {
+    "type": "conversation",
+    "id": "215475309748199",
+    "created_at": 1785524908,
+    "updated_at": 1785526997,
+    "waiting_since": null,
+    "snoozed_until": null,
+    "source": {
+      "type": "email",
+      "id": "3855557086",
+      "delivered_as": "customer_initiated",
+      "subject": "<p class=\"no-margin\">Sample content 28aa854f</p>",
+      "body": "<p class=\"no-margin\">Sample content 9aa5144e</p>",
+      "recipients": [
+        {
+          "type": "to",
+          "email": "user-78534330@example.com",
+          "drop_reason": null
+        },
+        {
+          "type": "to",
+          "email": "user-78534330@example.com",
+          "drop_reason": null
+        },
+        {
+          "type": "to",
+          "email": "user-78534330@example.com",
+          "drop_reason": null
+        },
+        {
+          "type": "to",
+          "email": "user-78534330@example.com",
+          "drop_reason": null
+        },
+        {
+          "type": "to",
+          "email": "sample-d167d6fe",
+          "drop_reason": null
+        }
+      ],
+      "reply_to": [],
+      "author": {
+        "type": "user",
+        "id": "6a1ef39515f4158baa930be6",
+        "name": "sample-8e2dcb74",
+        "email": "user-78534330@example.com"
+      },
+      "attachments": [
+        {
+          "type": "upload",
+          "name": "sample-cfb17966",
+          "url": "https://example.com/961c7e35",
+          "content_type": "application/pdf",
+          "filesize": 61370,
+          "width": null,
+          "height": null
+        }
+      ],
+      "url": null,
+      "redacted": false
+    },
+    "contacts": {
+      "type": "contact.list",
+      "contacts": [
+        {
+          "type": "contact",
+          "id": "6a1ef39515f4158baa930be6",
+          "external_id": null
+        },
+        {
+          "type": "contact",
+          "id": "6a39786339b8fbc3ee26432d",
+          "external_id": "sample-87f3b503"
+        },
+        {
+          "type": "contact",
+          "id": "6a287f804c4ec6bfce32df86",
+          "external_id": "sample-2f73e7ef"
+        },
+        {
+          "type": "contact",
+          "id": "6a39786439b8fbc3ee26432e",
+          "external_id": "sample-5b950c94"
+        }
+      ]
+    },
+    "first_contact_reply": {
+      "created_at": 1785524908,
+      "type": "email",
+      "url": null
+    },
+    "admin_assignee_id": 10432813,
+    "team_assignee_id": 9872761,
+    "open": false,
+    "state": "closed",
+    "read": false,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "priority": "none",
+    "sla_applied": null,
+    "statistics": {
+      "type": "conversation_statistics",
+      "time_to_assignment": 0,
+      "time_to_admin_reply": 1181,
+      "time_to_first_close": 1184,
+      "time_to_last_close": 1184,
+      "median_time_to_reply": 1179,
+      "first_contact_reply_at": 1785524908,
+      "first_assignment_at": 1785524908,
+      "first_admin_reply_at": 1785526089,
+      "first_close_at": 1785526092,
+      "last_assignment_at": 1785525058,
+      "last_assignment_admin_reply_at": 1785526089,
+      "last_contact_reply_at": 1785524910,
+      "last_admin_reply_at": 1785526089,
+      "last_close_at": 1785526092,
+      "last_closed_by_id": 10432813,
+      "count_reopens": 0,
+      "count_assignments": 3,
+      "count_conversation_parts": 12,
+      "assigned_team_first_response_time": [
+        {
+          "team_id": 9872761,
+          "team_name": "sample-56c490e8",
+          "response_time": 1176.0
+        }
+      ],
+      "assigned_team_first_response_time_in_office_hours": [
+        {
+          "team_id": 9872761,
+          "team_name": "sample-56c490e8",
+          "response_time": 1176
+        }
+      ],
+      "handling_time": 1034,
+      "adjusted_handling_time": 247
+    },
+    "conversation_rating": null,
+    "teammates": {
+      "type": "admin.list",
+      "admins": [
+        {
+          "type": "admin",
+          "id": "10432813"
+        }
+      ]
+    },
+    "title": "sample-d7530468",
+    "custom_attributes": {
+      "attr_049201f1": true,
+      "attr_a47aef37": false,
+      "attr_b611ff14": false,
+      "attr_39138e0b": false,
+      "attr_90840e55": false,
+      "attr_c7de5975": false,
+      "attr_eeefe01b": false,
+      "attr_d2020b9f": false,
+      "attr_5f050078": false,
+      "attr_00a081a7": 0,
+      "attr_d734a3d1": "sample-de507d80",
+      "attr_a3c15e5b": "sample-0ea45d06",
+      "attr_a4e62c47": "sample-d41f408d"
+    },
+    "topics": {
+      "type": "topic.list",
+      "topics": [],
+      "total_count": 0
+    },
+    "ticket": null,
+    "linked_objects": {
+      "type": "list",
+      "data": [],
+      "total_count": 0,
+      "has_more": false
+    },
+    "ai_agent": null,
+    "ai_agent_participated": false,
+    "sales_agent": null,
+    "sales_agent_participated": false,
+    "company": null,
+    "external_references": [],
+    "channel": {
+      "initial": "email",
+      "current": "email"
+    }
+  },
+  {
+    "type": "conversation",
+    "id": "215475309395355",
+    "created_at": 1785523750,
+    "updated_at": 1785526984,
+    "waiting_since": null,
+    "snoozed_until": null,
+    "source": {
+      "type": "email",
+      "id": "3855514094",
+      "delivered_as": "customer_initiated",
+      "subject": "<p class=\"no-margin\">Sample content 6a8b78b6</p>",
+      "body": "<p class=\"no-margin\">Sample content a2c96467</p>",
+      "recipients": [
+        {
+          "type": "to",
+          "email": "user-78534330@example.com",
+          "drop_reason": null
+        }
+      ],
+      "reply_to": [],
+      "author": {
+        "type": "user",
+        "id": "6a3beb84d057b9274572d9d1",
+        "name": "sample-1b3bfb46",
+        "email": "user-78534330@example.com"
+      },
+      "attachments": [
+        {
+          "type": "upload",
+          "name": "sample-de33dc8c",
+          "url": "https://example.com/930d8112",
+          "content_type": "image/png",
+          "filesize": 70839,
+          "width": "220",
+          "height": "346"
+        },
+        {
+          "type": "upload",
+          "name": "sample-faff4fce",
+          "url": "https://example.com/8a60e390",
+          "content_type": "image/png",
+          "filesize": 45516,
+          "width": "2327",
+          "height": "170"
+        }
+      ],
+      "url": null,
+      "redacted": false
+    },
+    "contacts": {
+      "type": "contact.list",
+      "contacts": [
+        {
+          "type": "contact",
+          "id": "6a31b3f0af80010a10870bde",
+          "external_id": null
+        }
+      ]
+    },
+    "first_contact_reply": {
+      "created_at": 1785523750,
+      "type": "email",
+      "url": null
+    },
+    "admin_assignee_id": 10558788,
+    "team_assignee_id": 10566819,
+    "open": true,
+    "state": "open",
+    "read": true,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "priority": "high",
+    "sla_applied": null,
+    "statistics": {
+      "type": "conversation_statistics",
+      "time_to_assignment": 0,
+      "time_to_admin_reply": 517,
+      "time_to_first_close": null,
+      "time_to_last_close": null,
+      "median_time_to_reply": 328,
+      "first_contact_reply_at": 1785523750,
+      "first_assignment_at": 1785523750,
+      "first_admin_reply_at": 1785524267,
+      "first_close_at": null,
+      "last_assignment_at": 1785524080,
+      "last_assignment_admin_reply_at": 1785524267,
+      "last_contact_reply_at": 1785526845,
+      "last_admin_reply_at": 1785526984,
+      "last_close_at": null,
+      "last_closed_by_id": null,
+      "count_reopens": 0,
+      "count_assignments": 4,
+      "count_conversation_parts": 15,
+      "assigned_team_first_response_time": [
+        {
+          "team_id": 10566819,
+          "team_name": "sample-1b654455",
+          "response_time": 423.0
+        }
+      ],
+      "assigned_team_first_response_time_in_office_hours": [
+        {
+          "team_id": 10566819,
+          "team_name": "sample-1b654455",
+          "response_time": 423
+        }
+      ],
+      "handling_time": null,
+      "adjusted_handling_time": null
+    },
+    "conversation_rating": null,
+    "teammates": {
+      "type": "admin.list",
+      "admins": [
+        {
+          "type": "admin",
+          "id": "10558788"
+        }
+      ]
+    },
+    "title": "sample-63df4ada",
+    "custom_attributes": {
+      "attr_049201f1": true,
+      "attr_a47aef37": false,
+      "attr_b611ff14": false,
+      "attr_39138e0b": false,
+      "attr_90840e55": false,
+      "attr_c7de5975": false,
+      "attr_eeefe01b": false,
+      "attr_d2020b9f": false,
+      "attr_5f050078": false,
+      "attr_00a081a7": 0,
+      "attr_d734a3d1": "sample-de507d80"
+    },
+    "topics": {
+      "type": "topic.list",
+      "topics": [],
+      "total_count": 0
+    },
+    "ticket": null,
+    "linked_objects": {
+      "type": "list",
+      "data": [],
+      "total_count": 0,
+      "has_more": false
+    },
+    "ai_agent": null,
+    "ai_agent_participated": false,
+    "sales_agent": null,
+    "sales_agent_participated": false,
+    "company": null,
+    "external_references": [],
+    "channel": {
+      "initial": "email",
+      "current": "email"
+    }
+  },
+  {
+    "type": "conversation",
+    "id": "215475310241407",
+    "created_at": 1785526759,
+    "updated_at": 1785526982,
+    "waiting_since": 1785526759,
+    "snoozed_until": null,
+    "source": {
+      "type": "email",
+      "id": "3855623451",
+      "delivered_as": "customer_initiated",
+      "subject": "<p class=\"no-margin\">Sample content 863a660c</p>",
+      "body": "<p class=\"no-margin\">Sample content 329f0f38</p>",
+      "recipients": [
+        {
+          "type": "to",
+          "email": "user-78534330@example.com",
+          "drop_reason": null
+        },
+        {
+          "type": "to",
+          "email": "user-78534330@example.com",
+          "drop_reason": null
+        }
+      ],
+      "reply_to": [
+        {
+          "email": "user-78534330@example.com",
+          "name": "sample-36936c50"
+        }
+      ],
+      "author": {
+        "type": "user",
+        "id": "6a3176eb1e1dc0a6a16f128f",
+        "name": "sample-10c70a2b",
+        "email": "user-78534330@example.com"
+      },
+      "attachments": [
+        {
+          "type": "upload",
+          "name": "sample-9e1b88f6",
+          "url": "https://example.com/81f8813a",
+          "content_type": "application/pdf",
+          "filesize": 41578,
+          "width": null,
+          "height": null
+        }
+      ],
+      "url": null,
+      "redacted": false
+    },
+    "contacts": {
+      "type": "contact.list",
+      "contacts": [
+        {
+          "type": "contact",
+          "id": "6a3176eb1e1dc0a6a16f128f",
+          "external_id": null
+        },
+        {
+          "type": "contact",
+          "id": "698a3d0caf7c9d51e3972423",
+          "external_id": "sample-d23db14a"
+        }
+      ]
+    },
+    "first_contact_reply": {
+      "created_at": 1785526759,
+      "type": "email",
+      "url": null
+    },
+    "admin_assignee_id": 10912008,
+    "team_assignee_id": 9872761,
+    "open": true,
+    "state": "open",
+    "read": true,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "priority": "none",
+    "sla_applied": null,
+    "statistics": {
+      "type": "conversation_statistics",
+      "time_to_assignment": 0,
+      "time_to_admin_reply": null,
+      "time_to_first_close": null,
+      "time_to_last_close": null,
+      "median_time_to_reply": null,
+      "first_contact_reply_at": 1785526759,
+      "first_assignment_at": 1785526759,
+      "first_admin_reply_at": null,
+      "first_close_at": null,
+      "last_assignment_at": 1785526982,
+      "last_assignment_admin_reply_at": null,
+      "last_contact_reply_at": 1785526760,
+      "last_admin_reply_at": null,
+      "last_close_at": null,
+      "last_closed_by_id": null,
+      "count_reopens": 0,
+      "count_assignments": 3,
+      "count_conversation_parts": 6,
+      "assigned_team_first_response_time": [],
+      "assigned_team_first_response_time_in_office_hours": [],
+      "handling_time": null,
+      "adjusted_handling_time": null
+    },
+    "conversation_rating": null,
+    "teammates": {
+      "type": "admin.list",
+      "admins": []
+    },
+    "title": "sample-bc699b3e",
+    "custom_attributes": {
+      "attr_049201f1": true,
+      "attr_a47aef37": false,
+      "attr_b611ff14": false,
+      "attr_39138e0b": false,
+      "attr_90840e55": false,
+      "attr_c7de5975": false,
+      "attr_eeefe01b": false,
+      "attr_d2020b9f": false,
+      "attr_5f050078": false,
+      "attr_00a081a7": 0,
+      "attr_d734a3d1": "sample-de507d80"
+    },
+    "topics": {
+      "type": "topic.list",
+      "topics": [],
+      "total_count": 0
+    },
+    "ticket": null,
+    "linked_objects": {
+      "type": "list",
+      "data": [],
+      "total_count": 0,
+      "has_more": false
+    },
+    "ai_agent": null,
+    "ai_agent_participated": false,
+    "sales_agent": null,
+    "sales_agent_participated": false,
+    "company": null,
+    "external_references": [],
+    "channel": {
+      "initial": "email",
+      "current": "email"
+    }
+  },
+  {
+    "type": "conversation",
+    "id": "215475309785503",
+    "created_at": 1785525177,
+    "updated_at": 1785526981,
+    "waiting_since": 1785525177,
+    "snoozed_until": null,
+    "source": {
+      "type": "conversation",
+      "id": "3855567121",
+      "delivered_as": "customer_initiated",
+      "subject": "",
+      "body": "<p class=\"no-margin\">Sample content 45170d30</p>",
+      "recipients": null,
+      "reply_to": null,
+      "author": {
+        "type": "user",
+        "id": "6a02113a303f76ee7c1125a8",
+        "name": "sample-33a2e11c",
+        "email": "user-78534330@example.com"
+      },
+      "attachments": [],
+      "url": "https://example.com/bf53cc9e",
+      "redacted": false
+    },
+    "contacts": {
+      "type": "contact.list",
+      "contacts": [
+        {
+          "type": "contact",
+          "id": "6a02113a303f76ee7c1125a8",
+          "external_id": "0002561193167"
+        }
+      ]
+    },
+    "first_contact_reply": {
+      "created_at": 1785525177,
+      "type": "conversation",
+      "url": "https://example.com/bf53cc9e"
+    },
+    "admin_assignee_id": 9698543,
+    "team_assignee_id": 0,
+    "open": false,
+    "state": "closed",
+    "read": false,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "priority": "none",
+    "sla_applied": null,
+    "statistics": {
+      "type": "conversation_statistics",
+      "time_to_assignment": 0,
+      "time_to_admin_reply": null,
+      "time_to_first_close": 899,
+      "time_to_last_close": 899,
+      "median_time_to_reply": null,
+      "first_contact_reply_at": 1785525177,
+      "first_assignment_at": 1785525177,
+      "first_admin_reply_at": null,
+      "first_close_at": 1785526076,
+      "last_assignment_at": 1785525177,
+      "last_assignment_admin_reply_at": null,
+      "last_contact_reply_at": 1785525221,
+      "last_admin_reply_at": null,
+      "last_close_at": 1785526076,
+      "last_closed_by_id": 9698543,
+      "count_reopens": 0,
+      "count_assignments": 1,
+      "count_conversation_parts": 25,
+      "assigned_team_first_response_time": [],
+      "assigned_team_first_response_time_in_office_hours": [],
+      "handling_time": 0,
+      "adjusted_handling_time": 0
+    },
+    "conversation_rating": null,
+    "teammates": {
+      "type": "admin.list",
+      "admins": []
+    },
+    "title": null,
+    "custom_attributes": {
+      "attr_049201f1": false,
+      "attr_a47aef37": false,
+      "attr_b611ff14": false,
+      "attr_39138e0b": false,
+      "attr_90840e55": false,
+      "attr_c7de5975": false,
+      "attr_eeefe01b": false,
+      "attr_d2020b9f": false,
+      "attr_5f050078": false,
+      "attr_00a081a7": 0,
+      "attr_d734a3d1": "sample-8c055477",
+      "attr_1a1322f7": "sample-ef512c88",
+      "attr_da13b607": "sample-5242f361",
+      "attr_328eea51": "sample-2e10786f",
+      "attr_3a77174b": "sample-8b024420",
+      "attr_3bbc5f2e": "sample-0d4848e8",
+      "attr_48d058ad": "sample-089caf2c",
+      "attr_4af93e06": "sample-68d037b3",
+      "attr_9ee9ab39": "sample-4d4a9747",
+      "attr_232251b7": "sample-ba39784b",
+      "attr_ff2d8c98": "sample-9f42ed19",
+      "attr_ad40e7ae": "sample-602ce1a7",
+      "attr_86d9d79f": "sample-9200200d",
+      "attr_f13d41c2": 9698543,
+      "attr_a3c15e5b": "sample-0ea45d06",
+      "attr_a4e62c47": "sample-bc42f0f6",
+      "attr_0c28bcb6": 5,
+      "attr_fd015930": "Sample long-form text 3789ddde. Synthetic replacement for anonymized source content."
+    },
+    "topics": {
+      "type": "topic.list",
+      "topics": [],
+      "total_count": 0
+    },
+    "ticket": null,
+    "linked_objects": {
+      "type": "list",
+      "data": [],
+      "total_count": 0,
+      "has_more": false
+    },
+    "ai_agent": {
+      "content_sources": {
+        "type": "content_source.list",
+        "content_sources": [
+          {
+            "url": "/path/14aa8e20",
+            "content_type": "article",
+            "title": "sample-38a8ec7c",
+            "locale": "en"
+          }
+        ],
+        "total_count": 1
+      },
+      "last_answer_type": "ai_answer",
+      "rating": null,
+      "rating_remark": null,
+      "created_at": null,
+      "updated_at": null,
+      "resolution_state": "assumed_resolution",
+      "source_type": "workflow",
+      "source_title": "sample-c4cebeca"
+    },
+    "ai_agent_participated": true,
+    "sales_agent": null,
+    "sales_agent_participated": false,
+    "company": {
+      "type": "company",
+      "id": "6a05f95dd18056926923b6bf",
+      "name": "sample-9d8c9adc",
+      "app_id": "sample-e1abb6df",
+      "company_id": "2650",
+      "created_at": 1778776413,
+      "updated_at": 1781546855,
+      "monthly_spend": 0,
+      "session_count": 0,
+      "user_count": 5,
+      "custom_attributes": {
+        "attr_9734af08": "1077",
+        "attr_cc057d01": true,
+        "attr_bef7a113": true,
+        "attr_93a91337": "28388",
+        "attr_17c294b0": "sample-31adc2ee",
+        "attr_8b4efcbf": "sample-d420cdb7",
+        "attr_5835f9e9": "sample-62f6d37d",
+        "attr_2e65254e": "sample-c124da17",
+        "attr_04183653": "18126",
+        "attr_10093f05": "1972888086",
+        "attr_bb0a3c63": "sample-6b02fa8c",
+        "attr_8fcfb311": true,
+        "attr_9bf1bc70": "sample-681b1920",
+        "attr_7741ded4": "sample-013d5c75",
+        "attr_029b7802": "sample-d15d6e48",
+        "attr_c01bc9e7": 0.0,
+        "attr_0802e449": false,
+        "attr_bd482a9a": false,
+        "attr_7e89736c": "sample-0b2f43b3",
+        "attr_3639fd09": "sample-c7070fa7",
+        "attr_c5cff15b": "sample-2d0eb0b3",
+        "attr_364f36f0": 1690817160,
+        "attr_4c47313e": true,
+        "attr_d63de89c": "user-eb869f9f@example.com",
+        "attr_894d2717": true
+      },
+      "tag_ids": []
+    },
+    "external_references": [],
+    "channel": {
+      "initial": "messenger",
+      "current": "messenger"
+    }
+  },
+  {
+    "type": "conversation",
+    "id": "215475295231053",
+    "created_at": 1785442903,
+    "updated_at": 1785526974,
+    "waiting_since": null,
+    "snoozed_until": null,
+    "source": {
+      "type": "admin_initiated",
+      "id": "215475295231053",
+      "delivered_as": "admin_initiated",
+      "subject": "",
+      "body": "",
+      "recipients": null,
+      "reply_to": null,
+      "author": {
+        "type": "admin",
+        "id": "9698543",
+        "name": "sample-b9704869",
+        "email": "user-78534330@example.com"
+      },
+      "attachments": [],
+      "url": null,
+      "redacted": false
+    },
+    "contacts": {
+      "type": "contact.list",
+      "contacts": [
+        {
+          "type": "contact",
+          "id": "6a304b0dff6c163f1d09fa65",
+          "external_id": null
+        }
+      ]
+    },
+    "first_contact_reply": null,
+    "admin_assignee_id": 10558853,
+    "team_assignee_id": 9872761,
+    "open": false,
+    "state": "closed",
+    "read": false,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "priority": "none",
+    "sla_applied": null,
+    "statistics": {
+      "type": "conversation_statistics",
+      "time_to_assignment": null,
+      "time_to_admin_reply": null,
+      "time_to_first_close": null,
+      "time_to_last_close": null,
+      "median_time_to_reply": null,
+      "first_contact_reply_at": null,
+      "first_assignment_at": null,
+      "first_admin_reply_at": null,
+      "first_close_at": null,
+      "last_assignment_at": null,
+      "last_assignment_admin_reply_at": null,
+      "last_contact_reply_at": null,
+      "last_admin_reply_at": null,
+      "last_close_at": null,
+      "last_closed_by_id": null,
+      "count_reopens": 0,
+      "count_assignments": 0,
+      "count_conversation_parts": 20,
+      "assigned_team_first_response_time": [],
+      "assigned_team_first_response_time_in_office_hours": [],
+      "handling_time": null,
+      "adjusted_handling_time": null
+    },
+    "conversation_rating": null,
+    "teammates": {
+      "type": "admin.list",
+      "admins": [
+        {
+          "type": "admin",
+          "id": "10558794"
+        },
+        {
+          "type": "admin",
+          "id": "10558853"
+        }
+      ]
+    },
+    "title": "sample-0cd17ab6",
+    "custom_attributes": {
+      "attr_049201f1": false,
+      "attr_a47aef37": false,
+      "attr_b611ff14": false,
+      "attr_39138e0b": false,
+      "attr_90840e55": false,
+      "attr_c7de5975": false,
+      "attr_eeefe01b": false,
+      "attr_d2020b9f": false,
+      "attr_5f050078": false,
+      "attr_00a081a7": 0,
+      "attr_e74b1246": 10558794,
+      "attr_cbba4f6c": "sample-bfc27b29"
+    },
+    "topics": {
+      "type": "topic.list",
+      "topics": [],
+      "total_count": 0
+    },
+    "ticket": {
+      "type": "ticket",
+      "id": 215475295231053,
+      "url": "https://example.com/7d67dde6",
+      "custom_attributes": {
+        "attr_2cf23da9": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_eff68b53": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_b808bb9b": {
+          "value": "sample-812fb2f0",
+          "type": "list"
+        },
+        "attr_32e1ad4d": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_52f809a4": {
+          "value": "sample-964206db",
+          "type": "string"
+        },
+        "attr_e51beb6d": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_8d32d054": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_26794d67": {
+          "value": "sample-5c37058c",
+          "type": "string"
+        },
+        "attr_8421dd59": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_0f20f021": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_eb174d6f": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_1d0bad61": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_b19cad9e": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_1a216578": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_7b18943b": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_45165bfd": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_b2ace756": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_f5418301": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_4bb50548": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_04451f8b": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_50113d3e": {
+          "value": "Sample long-form text ed869138. Synthetic replacement for anonymized source content.",
+          "type": "string"
+        },
+        "attr_d0dd71e2": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_574a7716": {
+          "value": "sample-123e00a3",
+          "type": "string"
+        },
+        "attr_c7e583c2": {
+          "value": "sample-e28709b3",
+          "type": "string"
+        }
+      },
+      "state": "resolved",
+      "ticket_type": "sample-9a337496",
+      "ticket_type_description": "",
+      "ticket_type_emoji": "sample-578ed34d",
+      "ticket_custom_state_admin_label": "Resolved",
+      "ticket_custom_state_user_label": "Resolved"
+    },
+    "linked_objects": {
+      "type": "list",
+      "data": [],
+      "total_count": 0,
+      "has_more": false
+    },
+    "ai_agent": null,
+    "ai_agent_participated": false,
+    "sales_agent": null,
+    "sales_agent_participated": false,
+    "company": {
+      "type": "company",
+      "id": "6a2f7d6341076a58d54df121",
+      "name": "sample-20a9cc4e",
+      "app_id": "sample-e1abb6df",
+      "company_id": "423434000093472657",
+      "created_at": 1781497187,
+      "updated_at": 1781549985,
+      "monthly_spend": 0,
+      "session_count": 0,
+      "user_count": 3,
+      "custom_attributes": {
+        "attr_3639fd09": "sample-c7070fa7"
+      },
+      "tag_ids": []
+    },
+    "external_references": [],
+    "channel": {
+      "initial": "email",
+      "current": "email"
+    }
+  },
+  {
+    "type": "conversation",
+    "id": "215475309961525",
+    "created_at": 1785525894,
+    "updated_at": 1785526963,
+    "waiting_since": null,
+    "snoozed_until": null,
+    "source": {
+      "type": "email",
+      "id": "3855593047",
+      "delivered_as": "customer_initiated",
+      "subject": "<p class=\"no-margin\">Sample content f50ea13b</p>",
+      "body": "<msg-2dc30094@example.com>",
+      "recipients": [
+        {
+          "type": "to",
+          "email": "user-78534330@example.com",
+          "drop_reason": null
+        },
+        {
+          "type": "to",
+          "email": "user-78534330@example.com",
+          "drop_reason": null
+        },
+        {
+          "type": "to",
+          "email": "user-78534330@example.com",
+          "drop_reason": null
+        },
+        {
+          "type": "cc",
+          "email": "user-78534330@example.com",
+          "drop_reason": null
+        }
+      ],
+      "reply_to": [],
+      "author": {
+        "type": "user",
+        "id": "6a3036d12bcdd2f9204ab7ed",
+        "name": "sample-fada4bd4",
+        "email": "user-78534330@example.com"
+      },
+      "attachments": [
+        {
+          "type": "upload",
+          "name": "sample-4e9225ae",
+          "url": "https://example.com/bf0a56cf",
+          "content_type": "application/pdf",
+          "filesize": 226790,
+          "width": null,
+          "height": null
+        },
+        {
+          "type": "upload",
+          "name": "sample-3adab50d",
+          "url": "https://example.com/80db4ba8",
+          "content_type": "image/png",
+          "filesize": 14935,
+          "width": "235",
+          "height": "33"
+        },
+        {
+          "type": "upload",
+          "name": "sample-d8e45f15",
+          "url": "https://example.com/118c605c",
+          "content_type": "image/png",
+          "filesize": 3937,
+          "width": "75",
+          "height": "12"
+        },
+        {
+          "type": "upload",
+          "name": "sample-7d5ad757",
+          "url": "https://example.com/a6e4f0c5",
+          "content_type": "image/png",
+          "filesize": 1437,
+          "width": "75",
+          "height": "12"
+        },
+        {
+          "type": "upload",
+          "name": "sample-9df626e1",
+          "url": "https://example.com/8e2ada04",
+          "content_type": "image/png",
+          "filesize": 3856,
+          "width": "75",
+          "height": "12"
+        },
+        {
+          "type": "upload",
+          "name": "sample-66271831",
+          "url": "https://example.com/d5cde332",
+          "content_type": "image/png",
+          "filesize": 3981,
+          "width": "75",
+          "height": "12"
+        },
+        {
+          "type": "upload",
+          "name": "sample-d77f2375",
+          "url": "https://example.com/9ea7e35e",
+          "content_type": "image/png",
+          "filesize": 3998,
+          "width": "75",
+          "height": "12"
+        }
+      ],
+      "url": null,
+      "redacted": false
+    },
+    "contacts": {
+      "type": "contact.list",
+      "contacts": [
+        {
+          "type": "contact",
+          "id": "6a3036d12bcdd2f9204ab7ed",
+          "external_id": null
+        },
+        {
+          "type": "contact",
+          "id": "6a2d42228bc0c445ac266072",
+          "external_id": null
+        },
+        {
+          "type": "contact",
+          "id": "6a6cf6886b3149aba98158fd",
+          "external_id": "sample-ba4ed8b9"
+        },
+        {
+          "type": "contact",
+          "id": "6a2d4a8a8466797460e9a4d7",
+          "external_id": null
+        }
+      ]
+    },
+    "first_contact_reply": {
+      "created_at": 1785525894,
+      "type": "email",
+      "url": null
+    },
+    "admin_assignee_id": 10912008,
+    "team_assignee_id": 9872761,
+    "open": false,
+    "state": "closed",
+    "read": false,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "priority": "none",
+    "sla_applied": null,
+    "statistics": {
+      "type": "conversation_statistics",
+      "time_to_assignment": 0,
+      "time_to_admin_reply": 1066,
+      "time_to_first_close": 1068,
+      "time_to_last_close": 1068,
+      "median_time_to_reply": 1065,
+      "first_contact_reply_at": 1785525895,
+      "first_assignment_at": 1785525895,
+      "first_admin_reply_at": 1785526961,
+      "first_close_at": 1785526963,
+      "last_assignment_at": 1785526187,
+      "last_assignment_admin_reply_at": 1785526961,
+      "last_contact_reply_at": 1785525896,
+      "last_admin_reply_at": 1785526961,
+      "last_close_at": 1785526963,
+      "last_closed_by_id": 10912008,
+      "count_reopens": 0,
+      "count_assignments": 3,
+      "count_conversation_parts": 11,
+      "assigned_team_first_response_time": [
+        {
+          "team_id": 9872761,
+          "team_name": "sample-56c490e8",
+          "response_time": 1061.0
+        }
+      ],
+      "assigned_team_first_response_time_in_office_hours": [
+        {
+          "team_id": 9872761,
+          "team_name": "sample-56c490e8",
+          "response_time": 1061
+        }
+      ],
+      "handling_time": 776,
+      "adjusted_handling_time": 269
+    },
+    "conversation_rating": null,
+    "teammates": {
+      "type": "admin.list",
+      "admins": [
+        {
+          "type": "admin",
+          "id": "10912008"
+        }
+      ]
+    },
+    "title": "sample-d39d6411",
+    "custom_attributes": {
+      "attr_049201f1": true,
+      "attr_a47aef37": false,
+      "attr_b611ff14": false,
+      "attr_39138e0b": false,
+      "attr_90840e55": false,
+      "attr_c7de5975": false,
+      "attr_eeefe01b": false,
+      "attr_d2020b9f": false,
+      "attr_5f050078": false,
+      "attr_00a081a7": 0,
+      "attr_d734a3d1": "sample-de507d80",
+      "attr_6e315166": "sample-5b61f5e6"
+    },
+    "topics": {
+      "type": "topic.list",
+      "topics": [],
+      "total_count": 0
+    },
+    "ticket": null,
+    "linked_objects": {
+      "type": "list",
+      "data": [],
+      "total_count": 0,
+      "has_more": false
+    },
+    "ai_agent": null,
+    "ai_agent_participated": false,
+    "sales_agent": null,
+    "sales_agent_participated": false,
+    "company": null,
+    "external_references": [],
+    "channel": {
+      "initial": "email",
+      "current": "email"
+    }
+  },
+  {
+    "type": "conversation",
+    "id": "215474799577576",
+    "created_at": 1782143048,
+    "updated_at": 1785526955,
+    "waiting_since": null,
+    "snoozed_until": null,
+    "source": {
+      "type": "admin_initiated",
+      "id": "215474799577576",
+      "delivered_as": "admin_initiated",
+      "subject": "",
+      "body": "",
+      "recipients": null,
+      "reply_to": null,
+      "author": {
+        "type": "admin",
+        "id": "9698543",
+        "name": "sample-b9704869",
+        "email": "user-78534330@example.com"
+      },
+      "attachments": [],
+      "url": null,
+      "redacted": false
+    },
+    "contacts": {
+      "type": "contact.list",
+      "contacts": [
+        {
+          "type": "contact",
+          "id": "6a219267ef811aab914717c4",
+          "external_id": "00002852173143"
+        },
+        {
+          "type": "contact",
+          "id": "6a1f0243de4f96e522d5f415",
+          "external_id": null
+        }
+      ]
+    },
+    "first_contact_reply": {
+      "created_at": 1782234267,
+      "type": "messenger",
+      "url": null
+    },
+    "admin_assignee_id": 10432660,
+    "team_assignee_id": 9872761,
+    "open": true,
+    "state": "open",
+    "read": false,
+    "tags": {
+      "type": "tag.list",
+      "tags": []
+    },
+    "priority": "none",
+    "sla_applied": null,
+    "statistics": {
+      "type": "conversation_statistics",
+      "time_to_assignment": 409667,
+      "time_to_admin_reply": 21612,
+      "time_to_first_close": 414043,
+      "time_to_last_close": 414043,
+      "median_time_to_reply": 21612,
+      "first_contact_reply_at": 1782234267,
+      "first_assignment_at": 1783691534,
+      "first_admin_reply_at": 1782309879,
+      "first_close_at": 1783695910,
+      "last_assignment_at": 1785503171,
+      "last_assignment_admin_reply_at": 1785503164,
+      "last_contact_reply_at": 1784244309,
+      "last_admin_reply_at": 1785503164,
+      "last_close_at": 1783695910,
+      "last_closed_by_id": 10558853,
+      "count_reopens": 1,
+      "count_assignments": 6,
+      "count_conversation_parts": 34,
+      "assigned_team_first_response_time": [
+        {
+          "team_id": 9872761,
+          "team_name": "sample-56c490e8",
+          "response_time": 4205.0
+        }
+      ],
+      "assigned_team_first_response_time_in_office_hours": [
+        {
+          "team_id": 9872761,
+          "team_name": "sample-56c490e8",
+          "response_time": 3902
+        }
+      ],
+      "handling_time": 2758132,
+      "adjusted_handling_time": 143819
+    },
+    "conversation_rating": null,
+    "teammates": {
+      "type": "admin.list",
+      "admins": [
+        {
+          "type": "admin",
+          "id": "10564552"
+        },
+        {
+          "type": "admin",
+          "id": "10587558"
+        },
+        {
+          "type": "admin",
+          "id": "10558853"
+        },
+        {
+          "type": "admin",
+          "id": "10432660"
+        }
+      ]
+    },
+    "title": "sample-5de139d4",
+    "custom_attributes": {
+      "attr_049201f1": true,
+      "attr_a47aef37": false,
+      "attr_b611ff14": false,
+      "attr_39138e0b": false,
+      "attr_90840e55": false,
+      "attr_c7de5975": false,
+      "attr_eeefe01b": false,
+      "attr_d2020b9f": false,
+      "attr_5f050078": false,
+      "attr_00a081a7": 0,
+      "attr_cbba4f6c": "sample-bfc27b29",
+      "attr_e74b1246": 10564552,
+      "attr_8513b60d": "+15550103057",
+      "attr_d734a3d1": "sample-de507d80"
+    },
+    "topics": {
+      "type": "topic.list",
+      "topics": [],
+      "total_count": 0
+    },
+    "ticket": {
+      "type": "ticket",
+      "id": 215474799577576,
+      "url": "https://example.com/16984c43",
+      "custom_attributes": {
+        "attr_2cf23da9": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_eff68b53": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_b808bb9b": {
+          "value": "sample-812fb2f0",
+          "type": "list"
+        },
+        "attr_cae98ad7": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_52f809a4": {
+          "value": "sample-05b734e2",
+          "type": "string"
+        },
+        "attr_e51beb6d": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_8d32d054": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_26794d67": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_29f7aec5": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_6ea68969": {
+          "value": null,
+          "type": "list"
+        },
+        "attr_e653d42f": {
+          "value": "sample-ebb903f7",
+          "type": "string"
+        },
+        "attr_f852e4da": {
+          "value": "sample-59e20d21",
+          "type": "string"
+        },
+        "attr_db50ef4b": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_666d2e2f": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_50113d3e": {
+          "value": "Sample long-form text f72e56df. Synthetic replacement for anonymized source content.",
+          "type": "string"
+        },
+        "attr_0063a18e": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_574a7716": {
+          "value": null,
+          "type": "string"
+        },
+        "attr_c7e583c2": {
+          "value": null,
+          "type": "string"
+        }
+      },
+      "state": "waiting_on_customer",
+      "ticket_type": "sample-86d58904",
+      "ticket_type_description": "",
+      "ticket_type_emoji": "sample-3286ed6e",
+      "ticket_custom_state_admin_label": "Waiting on customer",
+      "ticket_custom_state_user_label": "Waiting on you"
+    },
+    "linked_objects": {
+      "type": "list",
+      "data": [],
+      "total_count": 0,
+      "has_more": false
+    },
+    "ai_agent": null,
+    "ai_agent_participated": false,
+    "sales_agent": null,
+    "sales_agent_participated": false,
+    "company": {
+      "type": "company",
+      "id": "6a321418f97e0a6bc7906569",
+      "name": "sample-0316713f",
+      "app_id": "sample-e1abb6df",
+      "company_id": "423434000171664144",
+      "created_at": 1781666840,
+      "updated_at": 1781667024,
+      "monthly_spend": 0,
+      "session_count": 0,
+      "user_count": 1,
+      "custom_attributes": {
+        "attr_3639fd09": "sample-c7070fa7"
+      },
+      "tag_ids": []
+    },
+    "external_references": [],
+    "channel": {
+      "initial": "messenger",
+      "current": "email"
+    }
   }
 ]

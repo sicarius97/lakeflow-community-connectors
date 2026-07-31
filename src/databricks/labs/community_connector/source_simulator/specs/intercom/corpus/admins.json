@@ -1,143 +1,263 @@
 [
   {
-    "type": "juliet-916",
-    "id": "charlie--pk0",
-    "name": "oscar-458",
-    "email": "tango-354",
-    "job_title": "yankee-605",
+    "type": "admin",
+    "email": "user-78534330@example.com",
+    "id": "9698542",
+    "name": "sample-cb170fdd",
+    "job_title": "sample-6a715723",
     "away_mode_enabled": false,
-    "away_mode_reassign": true,
-    "away_status_reason_id": 22923,
+    "away_mode_reassign": false,
+    "has_inbox_seat": true,
+    "team_ids": [
+      10488223,
+      10841183
+    ],
+    "team_priority_level": {
+      "primary_team_ids": [
+        10488223,
+        10841183
+      ]
+    }
+  },
+  {
+    "type": "admin",
+    "email": "user-78534330@example.com",
+    "id": "9698543",
+    "name": "sample-b9704869",
+    "away_mode_enabled": false,
+    "away_mode_reassign": false,
     "has_inbox_seat": false,
     "team_ids": [],
-    "avatar": "yankee-341",
-    "team_priority_level": {
-      "primary_team_ids": [
-        60224,
-        16911
-      ],
-      "secondary_team_ids": [
-        78465
-      ]
-    },
-    "role": {
-      "id": "tango-483",
-      "name": "delta-260",
-      "description": "tango-422"
-    }
+    "team_priority_level": {}
   },
   {
-    "type": "mike-790",
-    "id": "mike-194-pk1",
-    "name": "india-738",
-    "email": "mike-536",
-    "job_title": "india-483",
-    "away_mode_enabled": true,
-    "away_mode_reassign": false,
-    "away_status_reason_id": 65465,
-    "has_inbox_seat": true,
-    "team_ids": [
-      85103,
-      68711
-    ],
-    "avatar": "india-675",
-    "team_priority_level": {
-      "primary_team_ids": [
-        28246,
-        45778
-      ],
-      "secondary_team_ids": [
-        25148
-      ]
-    },
-    "role": {
-      "id": "whiskey-961",
-      "name": "november-708",
-      "description": "bravo-701"
-    }
-  },
-  {
-    "type": "india-408",
-    "id": "november-pk2",
-    "name": "whiskey-133",
-    "email": "echo-922",
-    "job_title": "romeo-493",
-    "away_mode_enabled": true,
-    "away_mode_reassign": true,
-    "away_status_reason_id": 44506,
-    "has_inbox_seat": false,
-    "team_ids": [
-      10788,
-      59785
-    ],
-    "avatar": "lima-953",
-    "team_priority_level": {
-      "primary_team_ids": [],
-      "secondary_team_ids": []
-    },
-    "role": {
-      "id": "india-103",
-      "name": "quebec-929",
-      "description": "golf-770"
-    }
-  },
-  {
-    "type": "yankee-683",
-    "id": "india-39-pk3",
-    "name": "papa-789",
-    "email": "sierra-876",
-    "job_title": "mike-619",
+    "type": "admin",
+    "email": "user-78534330@example.com",
+    "id": "9849958",
+    "name": "sample-658e60ff",
     "away_mode_enabled": false,
     "away_mode_reassign": false,
-    "away_status_reason_id": 4215,
     "has_inbox_seat": true,
-    "team_ids": [
-      97907
-    ],
-    "avatar": "delta-739",
-    "team_priority_level": {
-      "primary_team_ids": [
-        91360
-      ],
-      "secondary_team_ids": [
-        27241,
-        41313
-      ]
-    },
+    "team_ids": [],
+    "team_priority_level": {},
     "role": {
-      "id": "charlie-173",
-      "name": "victor-130",
-      "description": "zulu-914"
+      "type": "role",
+      "id": "260996",
+      "name": "sample-4471438e"
     }
   },
   {
-    "type": "zulu-456",
-    "id": "uniform--pk4",
-    "name": "romeo-364",
-    "email": "whiskey-618",
-    "job_title": "kilo-151",
+    "type": "admin",
+    "email": "user-78534330@example.com",
+    "id": "9900809",
+    "name": "sample-1b3bfb46",
+    "job_title": "sample-745caab5",
     "away_mode_enabled": false,
-    "away_mode_reassign": true,
-    "away_status_reason_id": 20797,
-    "has_inbox_seat": false,
+    "away_mode_reassign": false,
+    "has_inbox_seat": true,
     "team_ids": [
-      57874
+      10488192,
+      10488199,
+      10587848,
+      10841183,
+      10566819,
+      10566817,
+      10566882,
+      10566893
     ],
-    "avatar": "xray-677",
     "team_priority_level": {
       "primary_team_ids": [
-        11352,
-        40708
-      ],
-      "secondary_team_ids": [
-        26318,
-        99993
+        10488192,
+        10488199,
+        10587848,
+        10841183,
+        10566819,
+        10566817,
+        10566882,
+        10566893
       ]
     },
     "role": {
-      "id": "xray-512",
-      "name": "golf-352",
-      "description": "november-348"
+      "type": "role",
+      "id": "260996",
+      "name": "sample-4471438e"
+    }
+  },
+  {
+    "type": "admin",
+    "email": "user-78534330@example.com",
+    "id": "10432660",
+    "name": "sample-69e5b428",
+    "job_title": "sample-cfa8a2b2",
+    "away_mode_enabled": false,
+    "away_mode_reassign": false,
+    "has_inbox_seat": true,
+    "team_ids": [
+      10488199,
+      9872761,
+      10841183
+    ],
+    "team_priority_level": {
+      "primary_team_ids": [
+        10488199,
+        9872761,
+        10841183
+      ]
+    },
+    "role": {
+      "type": "role",
+      "id": "260996",
+      "name": "sample-4471438e"
+    }
+  },
+  {
+    "type": "admin",
+    "email": "user-78534330@example.com",
+    "id": "10432813",
+    "name": "sample-83e258f4",
+    "job_title": "sample-2a7458fc",
+    "away_mode_enabled": false,
+    "away_mode_reassign": false,
+    "has_inbox_seat": true,
+    "team_ids": [
+      9872761,
+      10841183,
+      10566874,
+      10488226,
+      10566817,
+      10488192,
+      10488223,
+      10488199,
+      10566893,
+      10587848,
+      10566819,
+      10566882,
+      10488189
+    ],
+    "team_priority_level": {
+      "primary_team_ids": [
+        9872761,
+        10841183,
+        10566874,
+        10488226,
+        10566817,
+        10488192,
+        10488223,
+        10488199,
+        10566893,
+        10587848,
+        10566819,
+        10566882,
+        10488189
+      ]
+    },
+    "role": {
+      "type": "role",
+      "id": "260996",
+      "name": "sample-4471438e"
+    }
+  },
+  {
+    "type": "admin",
+    "email": "user-78534330@example.com",
+    "id": "10438485",
+    "name": "sample-b528c369",
+    "job_title": "sample-b386d83b",
+    "away_mode_enabled": false,
+    "away_mode_reassign": false,
+    "has_inbox_seat": true,
+    "team_ids": [
+      10488226,
+      10841183
+    ],
+    "team_priority_level": {
+      "primary_team_ids": [
+        10488226,
+        10841183
+      ]
+    },
+    "role": {
+      "type": "role",
+      "id": "260996",
+      "name": "sample-4471438e"
+    }
+  },
+  {
+    "type": "admin",
+    "email": "user-78534330@example.com",
+    "id": "10438767",
+    "name": "sample-91e105e2",
+    "job_title": "sample-15a282f7",
+    "away_mode_enabled": false,
+    "away_mode_reassign": false,
+    "has_inbox_seat": true,
+    "team_ids": [
+      10566817,
+      10488192,
+      10841183,
+      10566819,
+      10488199,
+      10566882
+    ],
+    "team_priority_level": {
+      "primary_team_ids": [
+        10566817,
+        10488192,
+        10841183,
+        10566819,
+        10488199,
+        10566882
+      ]
+    },
+    "role": {
+      "type": "role",
+      "id": "260996",
+      "name": "sample-4471438e"
+    }
+  },
+  {
+    "type": "admin",
+    "email": "user-78534330@example.com",
+    "id": "10439161",
+    "name": "sample-9a3687bc",
+    "away_mode_enabled": false,
+    "away_mode_reassign": false,
+    "has_inbox_seat": true,
+    "team_ids": [
+      10488233,
+      10841183
+    ],
+    "team_priority_level": {
+      "primary_team_ids": [
+        10488233,
+        10841183
+      ]
+    },
+    "role": {
+      "type": "role",
+      "id": "260996",
+      "name": "sample-4471438e"
+    }
+  },
+  {
+    "type": "admin",
+    "email": "user-78534330@example.com",
+    "id": "10439741",
+    "name": "sample-604c7cf7",
+    "away_mode_enabled": false,
+    "away_mode_reassign": false,
+    "has_inbox_seat": true,
+    "team_ids": [
+      10488192,
+      10566817,
+      10841183
+    ],
+    "team_priority_level": {
+      "primary_team_ids": [
+        10488192,
+        10566817,
+        10841183
+      ]
     }
   }
 ]

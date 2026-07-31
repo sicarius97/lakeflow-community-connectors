@@ -1,82 +1,180 @@
 [
   {
-    "type": "foxtrot-345",
-    "id": "whiskey--pk0",
+    "type": "admin_activity_log_event",
+    "id": "f1a3ba63-9dfb-4ea9-912f-7e76434fbdfa",
     "performed_by": {
-      "type": "mike-612",
-      "id": "delta-983",
-      "email": "quebec-970",
-      "ip": "kilo-181"
-    },
-    "metadata": {},
-    "created_at": 1704067200,
-    "activity_type": "whiskey-554",
-    "activity_description": "juliet-490"
-  },
-  {
-    "type": "charlie-598",
-    "id": "foxtrot--pk1",
-    "performed_by": {
-      "type": "lima-982",
-      "id": "sierra-230",
-      "email": "echo-319",
-      "ip": "sierra-832"
+      "type": "admin",
+      "id": "10438485",
+      "email": "user-78534330@example.com",
+      "ip": "203.0.113.190"
     },
     "metadata": {
-      "key_0": "delta-629"
+      "attr_56cf741c": 85216193,
+      "attr_5ae17d82": "api",
+      "attr_6c199fd3": 94472325,
+      "attr_fcd76606": "email"
     },
-    "created_at": 1704070800,
-    "activity_type": "kilo-856",
-    "activity_description": "mike-390"
+    "created_at": 1785526154,
+    "activity_type": "selection_set_creation",
+    "activity_description": "Sample long-form text cb3f0d2e. Synthetic replacement for anonymized source content."
   },
   {
-    "type": "romeo-341",
-    "id": "india-78-pk2",
+    "type": "admin_activity_log_event",
+    "id": "11d3e6f3-309d-42e3-a393-3a4d0a8b223d",
     "performed_by": {
-      "type": "papa-461",
-      "id": "india-747",
-      "email": "kilo-400",
-      "ip": "uniform-336"
+      "type": "admin",
+      "id": "10438485",
+      "email": "user-78534330@example.com",
+      "ip": "203.0.113.190"
     },
     "metadata": {
-      "key_0": "hotel-166",
-      "key_1": "golf-263"
+      "attr_56cf741c": 85214324,
+      "attr_5ae17d82": "api",
+      "attr_6c199fd3": 94471657,
+      "attr_fcd76606": "email"
     },
-    "created_at": 1704074400,
-    "activity_type": "india-431",
-    "activity_description": "papa-472"
+    "created_at": 1785525365,
+    "activity_type": "selection_set_creation",
+    "activity_description": "Sample long-form text 27610bb4. Synthetic replacement for anonymized source content."
   },
   {
-    "type": "delta-885",
-    "id": "victor-2-pk3",
+    "type": "admin_activity_log_event",
+    "id": "dc4da0dc-5dab-4b78-8bc8-8536c226f2cb",
     "performed_by": {
-      "type": "whiskey-860",
-      "id": "juliet-810",
-      "email": "kilo-760",
-      "ip": "november-567"
+      "type": "admin",
+      "id": "10565028",
+      "email": "user-78534330@example.com",
+      "ip": "203.0.113.28"
     },
     "metadata": {
-      "key_0": "alpha-586",
-      "key_1": "alpha-788"
+      "attr_3fd3938f": 215475309190951,
+      "attr_f7a3ff99": "sample-716d7ee2"
     },
-    "created_at": 1704078000,
-    "activity_type": "alpha-723",
-    "activity_description": "romeo-953"
+    "created_at": 1785522641,
+    "activity_type": "conversation_part_deletion",
+    "activity_description": "sample-dfed5d9f"
   },
   {
-    "type": "november-848",
-    "id": "hotel-77-pk4",
+    "type": "admin_activity_log_event",
+    "id": "cad0ac9f-c69e-4f22-915a-41ef81cc4bf8",
     "performed_by": {
-      "type": "lima-280",
-      "id": "sierra-693",
-      "email": "foxtrot-804",
-      "ip": "alpha-846"
+      "type": "admin",
+      "id": "9698542",
+      "email": "user-78534330@example.com",
+      "ip": "203.0.113.194"
     },
     "metadata": {
-      "key_0": "romeo-826"
+      "attr_a2c37178": {
+        "id": 62806049,
+        "name": "sample-c7120aef"
+      }
     },
-    "created_at": 1704081600,
-    "activity_type": "tango-193",
-    "activity_description": "november-114"
+    "created_at": 1785518580,
+    "activity_type": "workflow_update",
+    "activity_description": "Sample long-form text 23154c27. Synthetic replacement for anonymized source content."
+  },
+  {
+    "type": "admin_activity_log_event",
+    "id": "5f6316c5-f2cd-4a54-ad0a-f394db2d594b",
+    "performed_by": {
+      "type": "admin",
+      "id": "9698542",
+      "email": "user-78534330@example.com",
+      "ip": "203.0.113.194"
+    },
+    "metadata": {
+      "attr_a2c37178": {
+        "id": 62806049,
+        "name": "sample-c7120aef"
+      }
+    },
+    "created_at": 1785518507,
+    "activity_type": "workflow_update",
+    "activity_description": "Sample long-form text 23154c27. Synthetic replacement for anonymized source content."
+  },
+  {
+    "type": "admin_activity_log_event",
+    "id": "80dbb863-3180-4e82-b2ca-fac4aa645bef",
+    "performed_by": {
+      "type": "admin",
+      "id": "9698542",
+      "email": "user-78534330@example.com",
+      "ip": "203.0.113.194"
+    },
+    "metadata": {
+      "attr_a2c37178": {
+        "id": 64448838,
+        "name": "sample-390594b1"
+      }
+    },
+    "created_at": 1785517124,
+    "activity_type": "workflow_update",
+    "activity_description": "sample-8be79066"
+  },
+  {
+    "type": "admin_activity_log_event",
+    "id": "81530e1e-b5d1-41f2-8e9f-63208f8fb1ad",
+    "performed_by": {
+      "type": "admin",
+      "id": "10565697",
+      "email": "user-78534330@example.com",
+      "ip": "203.0.113.72"
+    },
+    "metadata": {
+      "attr_b050f059": "email_password_otp",
+      "attr_8141bab0": null
+    },
+    "created_at": 1785513753,
+    "activity_type": "admin_login_success",
+    "activity_description": "sample-fd8169f0"
+  },
+  {
+    "type": "admin_activity_log_event",
+    "id": "e102d2e0-4e2a-4b28-9ead-fcb121ee4462",
+    "performed_by": {
+      "type": "admin",
+      "id": "10565334",
+      "email": "user-78534330@example.com",
+      "ip": "203.0.113.194"
+    },
+    "metadata": {
+      "attr_b050f059": "email_password_otp"
+    },
+    "created_at": 1785513694,
+    "activity_type": "admin_sign_in_method_expired",
+    "activity_description": "Sample long-form text 248ed9bf. Synthetic replacement for anonymized source content."
+  },
+  {
+    "type": "admin_activity_log_event",
+    "id": "0d4fa216-7203-4703-81c7-b183cc2a9b72",
+    "performed_by": {
+      "type": "admin",
+      "id": "11037024",
+      "email": "user-78534330@example.com",
+      "ip": "203.0.113.194"
+    },
+    "metadata": {
+      "attr_b050f059": "email_password_otp",
+      "attr_8141bab0": null
+    },
+    "created_at": 1785513497,
+    "activity_type": "admin_login_success",
+    "activity_description": "sample-a38178cc"
+  },
+  {
+    "type": "admin_activity_log_event",
+    "id": "5364968c-be53-402b-9551-4091a9db0fbb",
+    "performed_by": {
+      "type": "admin",
+      "id": "11037024",
+      "email": "user-78534330@example.com",
+      "ip": "203.0.113.194"
+    },
+    "metadata": {
+      "attr_b050f059": "email_password_otp"
+    },
+    "created_at": 1785513067,
+    "activity_type": "admin_sign_in_method_expired",
+    "activity_description": "Sample long-form text 77cd946a. Synthetic replacement for anonymized source content."
   }
 ]

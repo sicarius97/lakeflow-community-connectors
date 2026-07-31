@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "endpoints": [
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/admins",
+      "count": 3,
+      "param_shapes": [
+        [
+          "per_page"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/admins/activity_logs",
+      "count": 2,
+      "param_shapes": [
+        [
+          "created_at_after",
+          "created_at_before",
+          "per_page"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/articles",
+      "count": 3,
+      "param_shapes": [
+        [
+          "per_page"
+        ]
+      ]
+    },
+    {
+      "method": "POST",
+      "url": "https://api.intercom.io/companies/list",
+      "count": 6,
+      "param_shapes": [
+        []
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/companies/scroll",
+      "count": 2,
+      "param_shapes": [
+        [],
+        [
+          "scroll_param"
+        ]
+      ]
+    },
+    {
+      "method": "POST",
+      "url": "https://api.intercom.io/contacts/search",
+      "count": 2,
+      "param_shapes": [
+        []
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/conversations/215474991812027",
+      "count": 2,
+      "param_shapes": [
+        []
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/conversations/215475309678992",
+      "count": 1,
+      "param_shapes": [
+        []
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/conversations/215475310383398",
+      "count": 1,
+      "param_shapes": [
+        []
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/conversations/215475310602320",
+      "count": 2,
+      "param_shapes": [
+        []
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/conversations/215475310794831",
+      "count": 2,
+      "param_shapes": [
+        []
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/conversations/215475310812784",
+      "count": 2,
+      "param_shapes": [
+        []
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/conversations/deleted",
+      "count": 1,
+      "param_shapes": [
+        [
+          "page",
+          "per_page"
+        ]
+      ]
+    },
+    {
+      "method": "POST",
+      "url": "https://api.intercom.io/conversations/search",
+      "count": 4,
+      "param_shapes": [
+        []
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/data_attributes",
+      "count": 6,
+      "param_shapes": [
+        [
+          "model"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/help_center/collections",
+      "count": 3,
+      "param_shapes": [
+        [
+          "per_page"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/segments",
+      "count": 3,
+      "param_shapes": [
+        [
+          "per_page"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/tags",
+      "count": 3,
+      "param_shapes": [
+        [
+          "per_page"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/teams",
+      "count": 3,
+      "param_shapes": [
+        [
+          "per_page"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "url": "https://api.intercom.io/ticket_types",
+      "count": 3,
+      "param_shapes": [
+        [
+          "per_page"
+        ]
+      ]
+    },
+    {
+      "method": "POST",
+      "url": "https://api.intercom.io/tickets/search",
+      "count": 2,
+      "param_shapes": [
+        []
+      ]
+    }
+  ]
+}

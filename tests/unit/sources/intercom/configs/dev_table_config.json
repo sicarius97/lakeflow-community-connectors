@@ -1,0 +1,62 @@
+{
+  "_comment": "Record-mode scope limiter. This is a REAL production Intercom workspace, so every table is bounded: a recent start_timestamp, a single partition per batch, and max_pages=1 so no search paginates past one page of 150. conversation_parts is the expensive one (one GET /conversations/{id} per conversation in the window), so its window is the tightest. companies / articles / help_center_collections have no server-side cursor filter, so start_timestamp would only drop records client-side after the same full scan was paid for -- they are bounded with max_pages instead.",
+
+  "contacts": {
+    "start_timestamp": "1782933848",
+    "window_days": "30",
+    "max_partitions_per_batch": "1",
+    "max_pages": "1"
+  },
+  "conversations": {
+    "start_timestamp": "1782933848",
+    "window_days": "30",
+    "max_partitions_per_batch": "1",
+    "max_pages": "1"
+  },
+  "conversation_parts": {
+    "start_timestamp": "1785266648",
+    "window_days": "3",
+    "max_partitions_per_batch": "1",
+    "max_pages": "1"
+  },
+  "tickets": {
+    "start_timestamp": "1777749848",
+    "window_days": "90",
+    "max_partitions_per_batch": "1",
+    "max_pages": "1"
+  },
+  "activity_logs": {
+    "start_timestamp": "1782933848",
+    "window_days": "30",
+    "max_partitions_per_batch": "1",
+    "max_pages": "1"
+  },
+
+  "companies": {
+    "max_pages": "2"
+  },
+  "articles": {
+    "max_pages": "2"
+  },
+  "help_center_collections": {
+    "max_pages": "2"
+  },
+  "admins": {
+    "max_pages": "1"
+  },
+  "teams": {
+    "max_pages": "1"
+  },
+  "tags": {
+    "max_pages": "1"
+  },
+  "segments": {
+    "max_pages": "1"
+  },
+  "data_attributes": {
+    "max_pages": "1"
+  },
+  "ticket_types": {
+    "max_pages": "1"
+  }
+}
